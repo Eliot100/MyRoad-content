@@ -1,0 +1,66 @@
+{
+  "retrieved": "2026-11-16",
+  "policy": "Pointers and checksums only. Lexical Band III may not be copied into a database.",
+  "english": {
+    "moduleE": {
+      "code": "16471",
+      "year": "תשפ\"ו 2026",
+      "updated": "2025-08",
+      "included": [
+        "Band I",
+        "Band II",
+        "Band III core 1 list A",
+        "Band III core 1 list B",
+        "Band III core 1 list C",
+        "Band III core 1 list D"
+      ],
+      "excluded": [
+        "Band III core 2"
+      ],
+      "previousYear": "תשפ\"ה included lists A-C only. List D was outside the paper.",
+      "mikud2026": {
+        "url": "https://meyda.education.gov.il/files/portal_talmidim/mikud/2026/english.pdf",
+        "sha256": "c52b7e60e8fba199b3c4d573c77bc795b1b7feae9eb3700248e70256176993ea",
+        "pages": 8
+      },
+      "mikud2025": {
+        "url": "https://meyda.education.gov.il/files/portal_talmidim/mikud/2025/english-2025.pdf",
+        "sha256": "51522ebd6dc9193e5eef9e47057dc1bca714069744a77ab31b19b992b0ad05f8",
+        "pages": 7
+      }
+    },
+    "moduleG": {
+      "code": "16582",
+      "closedVocabularyList": false,
+      "tests": "article or report, then an opinion"
+    },
+    "broaderThanTheExamSlice": {
+      "targetItems": 5400,
+      "level": "B2, 5-point Bagrut",
+      "means": "Band I + Band II + Band III plus teacher and textbook extension",
+      "curriculum": "https://meyda.education.gov.il/files/Mazkirut_Pedagogit/English/Curriculum2020.pdf",
+      "lexicalBandIII": {
+        "url": "https://meyda.education.gov.il/files/Mazkirut_Pedagogit/English/CurriculumFilesAugust21/LexicalBand3.pdf",
+        "sha256": "954c6bf9d4c8497e8e78d875bfee44cd83ec5ba15e88102db4097d5dce2de782",
+        "pages": 62,
+        "dated": "2020-11"
+      },
+      "coreList2018": {
+        "url": "https://meyda.education.gov.il/files/Mazkirut_Pedagogit/English/band33July18.pdf",
+        "sha256": "70436508439e7629bc7e3344542e57366a9828cb2ce5263122ca9d0d8df5426e",
+        "pages": 40
+      }
+    }
+  },
+  "arabic": {
+    "bank": {
+      "url": "https://meyda.education.gov.il/files/Mazkirut_Pedagogit/ArabSafa/MaagarMilim.pdf",
+      "sha256": "33618d1270d377976c229becd6f1cf86979549bad9295b4918891af5bfabd84f",
+      "pages": 27,
+      "dated": "2015-05",
+      "covers": "grades 7 through 12, cumulative"
+    },
+    "portal": "https://pop.education.gov.il/tchumey_daat/arabic-for-hebrew-speakers/high-school/teaching-materials/vocabulary-10th-grade/",
+    "fiveUnits": "The whole grades 7-12 bank, taught in sentences, then extended with press and literature."
+  }
+}
