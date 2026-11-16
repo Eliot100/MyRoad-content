@@ -1,0 +1,2192 @@
+{
+  "seasons": [
+    "חורף",
+    "קיץ",
+    "מועד ב"
+  ],
+  "subjects": [
+    {
+      "id": "english",
+      "title": "אנגלית 5 יחידות",
+      "papers": [
+        {
+          "id": "en-e",
+          "code": "016471",
+          "title": "מודול E",
+          "detail": "קריאה ואוצר מילים. 27% מהציון הסופי.",
+          "weight": 0.27,
+          "examShare": 0.7,
+          "sitting": "cycle",
+          "skills": [
+            {
+              "id": "en-e-read",
+              "title": "קריאה מהקטע",
+              "lesson": "התשובה יושבת בקטע. לא מוסיפים ידע מבחוץ, ולא בוחרים משפט שנשמע נכון אבל לא כתוב.",
+              "weight": 0.7,
+              "questions": [
+                {
+                  "id": "en-e-r1",
+                  "prompt": "Dana missed the last bus, so she walked home in the rain. Why did she walk?",
+                  "choices": [
+                    {
+                      "id": "a",
+                      "label": "She missed the last bus."
+                    },
+                    {
+                      "id": "b",
+                      "label": "She likes rain."
+                    },
+                    {
+                      "id": "c",
+                      "label": "The bus was new."
+                    },
+                    {
+                      "id": "d",
+                      "label": "Her home is the school."
+                    }
+                  ],
+                  "correctId": "a",
+                  "solution": "so קושר סיבה. היא הלכה כי פספסה את האוטובוס האחרון. השאר לא כתובים."
+                },
+                {
+                  "id": "en-e-r2",
+                  "prompt": "The library closes at six. Rami arrived at seven, so he could not borrow the book. What stopped him?",
+                  "choices": [
+                    {
+                      "id": "a",
+                      "label": "He arrived after the library closed."
+                    },
+                    {
+                      "id": "b",
+                      "label": "The book was too heavy."
+                    },
+                    {
+                      "id": "c",
+                      "label": "He does not like reading."
+                    },
+                    {
+                      "id": "d",
+                      "label": "The library opens at seven."
+                    }
+                  ],
+                  "correctId": "a",
+                  "solution": "הוא הגיע בשבע, אחרי הסגירה בשש. לכן לא יכול היה לשאול את הספר."
+                },
+                {
+                  "id": "en-e-r3",
+                  "prompt": "\"Noa lent her coat to Eli because he was cold.\" Who was cold?",
+                  "choices": [
+                    {
+                      "id": "a",
+                      "label": "Eli"
+                    },
+                    {
+                      "id": "b",
+                      "label": "Noa"
+                    },
+                    {
+                      "id": "c",
+                      "label": "The coat"
+                    },
+                    {
+                      "id": "d",
+                      "label": "Nobody"
+                    }
+                  ],
+                  "correctId": "a",
+                  "solution": "because מסביר למה היא השאילה. Eli הוא מי שהיה לו קר. Noa היא מי שהשאילה."
+                }
+              ]
+            },
+            {
+              "id": "en-e-vocab",
+              "title": "אוצר בהקשר",
+              "lesson": "המשמעות נקבעת מהמשפט, לא מרשימה. מחליפים את המילה ובודקים שהמשפט עדיין נכון.",
+              "weight": 0.3,
+              "questions": [
+                {
+                  "id": "en-e-v1",
+                  "prompt": "The instructions were vague, so the students asked for a clearer explanation. Vague means…",
+                  "choices": [
+                    {
+                      "id": "a",
+                      "label": "not clear"
+                    },
+                    {
+                      "id": "b",
+                      "label": "angry"
+                    },
+                    {
+                      "id": "c",
+                      "label": "very long"
+                    },
+                    {
+                      "id": "d",
+                      "label": "funny"
+                    }
+                  ],
+                  "correctId": "a",
+                  "solution": "הם ביקשו הסבר ברור יותר, לכן vague כאן הוא לא ברור."
+                },
+                {
+                  "id": "en-e-v2",
+                  "prompt": "Please submit the form before Friday. Submit means…",
+                  "choices": [
+                    {
+                      "id": "a",
+                      "label": "hand it in"
+                    },
+                    {
+                      "id": "b",
+                      "label": "throw it away"
+                    },
+                    {
+                      "id": "c",
+                      "label": "read it aloud"
+                    },
+                    {
+                      "id": "d",
+                      "label": "hide it"
+                    }
+                  ],
+                  "correctId": "a",
+                  "solution": "submit a form הוא להגיש. לא לזרוק ולא להסתיר."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "en-f",
+          "code": "F",
+          "title": "מודול F · ספרות",
+          "detail": "ציון בית ספרי מלא, 26% מהציון. הלוג והדוחות הם הציון.",
+          "weight": 0.26,
+          "examShare": 1,
+          "sitting": "school",
+          "skills": [
+            {
+              "id": "en-f-story",
+              "title": "סיפור בלוג",
+              "lesson": "רושמים מה קרה לדמות, ואז למה פעלה כך. בלי זה אין על מה לתת ציון בלוג.",
+              "weight": 0.45,
+              "questions": [
+                {
+                  "id": "en-f-s1",
+                  "prompt": "מה חייב להופיע ברישום על סיפור כדי שיהיה ציון, לא רק שם הסיפור?",
+                  "choices": [
+                    {
+                      "id": "a",
+                      "label": "מה הדמות עשתה, ולמה"
+                    },
+                    {
+                      "id": "b",
+                      "label": "רק שם הסופר"
+                    },
+                    {
+                      "id": "c",
+                      "label": "רשימת מילים חדשות"
+                    },
+                    {
+                      "id": "d",
+                      "label": "האם הסיפור קצר"
+                    }
+                  ],
+                  "correctId": "a",
+                  "solution": "הלוג נמדד על הבנת המעשה והמניע, לא על שם או על אורך."
+                },
+                {
+                  "id": "en-f-s2",
+                  "prompt": "דמות מחזירה ארנק מלא. איזה משפט מתאים ללוג?",
+                  "choices": [
+                    {
+                      "id": "a",
+                      "label": "היא החזירה את הארנק כי הוא לא שלה."
+                    },
+                    {
+                      "id": "b",
+                      "label": "הסיפור ארוך."
+                    },
+                    {
+                      "id": "c",
+                      "label": "יש בסיפור מילים קשות."
+                    },
+                    {
+                      "id": "d",
+                      "label": "הסופר גר בעיר."
+                    }
+                  ],
+                  "correctId": "a",
+                  "solution": "המשפט קושר מעשה (החזירה) לסיבה (לא שלה). השאר לא על הדמות."
+                }
+              ]
+            },
+            {
+              "id": "en-f-poem",
+              "title": "שיר בלוג",
+              "lesson": "מפרידים בין מה שכתוב לבין הדימוי. הציון יורד כשמעתיקים שורה בלי לומר מה היא עושה.",
+              "weight": 0.35,
+              "questions": [
+                {
+                  "id": "en-f-p1",
+                  "prompt": "בשיר, \"the city is a cage\". מה רושמים בלוג?",
+                  "choices": [
+                    {
+                      "id": "a",
+                      "label": "העיר מתוארת כמו כלוב, כלומר אין ממנה יציאה."
+                    },
+                    {
+                      "id": "b",
+                      "label": "העיר היא כלוב אמיתי מעץ."
+                    },
+                    {
+                      "id": "c",
+                      "label": "יש בשיר חרוז."
+                    },
+                    {
+                      "id": "d",
+                      "label": "השיר קצר."
+                    }
+                  ],
+                  "correctId": "a",
+                  "solution": "דימוי לא אומר שהעיר עשויה מברזל. הוא אומר תחושה: סגירות."
+                },
+                {
+                  "id": "en-f-p2",
+                  "prompt": "מה לא נותן נקודות בלוג על שיר?",
+                  "choices": [
+                    {
+                      "id": "a",
+                      "label": "להעתיק שורה בלי להסביר אותה"
+                    },
+                    {
+                      "id": "b",
+                      "label": "לומר מה הדימוי עושה"
+                    },
+                    {
+                      "id": "c",
+                      "label": "לקשר דימוי לתחושת הדובר"
+                    },
+                    {
+                      "id": "d",
+                      "label": "לכתוב את זה במילים שלך"
+                    }
+                  ],
+                  "correctId": "a",
+                  "solution": "העתקה בלי הסבר לא מראה הבנה, והלוג נמדד על ההבנה."
+                }
+              ]
+            },
+            {
+              "id": "en-f-report",
+              "title": "דוח קריאה",
+              "lesson": "דוח הוא טענה על הספר ועוד סיבה אחת מהעלילה. לא תקציר של כל פרק.",
+              "weight": 0.2,
+              "questions": [
+                {
+                  "id": "en-f-d1",
+                  "prompt": "איזה דוח עומד במבנה שמקבל ציון?",
+                  "choices": [
+                    {
+                      "id": "a",
+                      "label": "הספר מראה שחברות דורשת מחיר, כי הגיבורה מוותרת על הנסיעה."
+                    },
+                    {
+                      "id": "b",
+                      "label": "הספר מתחיל ביום ראשון ומסתיים בשישי."
+                    },
+                    {
+                      "id": "c",
+                      "label": "יש בספר 200 עמודים."
+                    },
+                    {
+                      "id": "d",
+                      "label": "קראתי בערב."
+                    }
+                  ],
+                  "correctId": "a",
+                  "solution": "טענה ועוד ראיה מהעלילה. תקציר כרונולוגי ומספר עמודים לא עונים על המשימה."
+                },
+                {
+                  "id": "en-f-d2",
+                  "prompt": "דוח קריאה חלש בדרך כלל כי…",
+                  "choices": [
+                    {
+                      "id": "a",
+                      "label": "הוא מספר את העלילה בלי טענה"
+                    },
+                    {
+                      "id": "b",
+                      "label": "הוא קצר ממאתיים מילים תמיד"
+                    },
+                    {
+                      "id": "c",
+                      "label": "הוא כתוב בעבר"
+                    },
+                    {
+                      "id": "d",
+                      "label": "יש בו שם של דמות"
+                    }
+                  ],
+                  "correctId": "a",
+                  "solution": "בלי טענה אין מה להעריך. אורך לבד לא עושה דוח."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "en-g",
+          "code": "016582",
+          "title": "מודול G",
+          "detail": "קריאה ארוכה וכתיבה של 120 עד 140 מילים. 27% מהציון.",
+          "weight": 0.27,
+          "examShare": 0.7,
+          "sitting": "cycle",
+          "skills": [
+            {
+              "id": "en-g-read",
+              "title": "קריאה ארוכה",
+              "lesson": "בטקסט ארוך עונים רק על מה שנשאל, ומצטטים את המשפט שמוכיח. משפט יפה ממקום אחר בקטע מוריד נקודות.",
+              "weight": 0.6,
+              "questions": [
+                {
+                  "id": "en-g-r1",
+                  "prompt": "השאלה: Why did the town close the bridge? בקטע כתוב שהגשר נסגר אחרי סדק, וגם שהעיר בנתה פארק. מה עונים?",
+                  "choices": [
+                    {
+                      "id": "a",
+                      "label": "Because a crack was found."
+                    },
+                    {
+                      "id": "b",
+                      "label": "Because the town built a park."
+                    },
+                    {
+                      "id": "c",
+                      "label": "Because bridges are old."
+                    },
+                    {
+                      "id": "d",
+                      "label": "Because people like walking."
+                    }
+                  ],
+                  "correctId": "a",
+                  "solution": "הסיבה שכתובה לסגירה היא הסדק. הפארק כתוב, אבל הוא לא הסיבה שנשאלה."
+                },
+                {
+                  "id": "en-g-r2",
+                  "prompt": "מה מוריד נקודות בתשובה על קטע ארוך?",
+                  "choices": [
+                    {
+                      "id": "a",
+                      "label": "משפט נכון מהקטע, שלא עונה על השאלה"
+                    },
+                    {
+                      "id": "b",
+                      "label": "ציטוט קצר שמוכיח את התשובה"
+                    },
+                    {
+                      "id": "c",
+                      "label": "תשובה במילים שלך ואז ראיה"
+                    },
+                    {
+                      "id": "d",
+                      "label": "מענה רק למה שנשאל"
+                    }
+                  ],
+                  "correctId": "a",
+                  "solution": "במודול G נותנים נקודות על התאמה לשאלה, לא על כל משפט נכון מהטקסט."
+                }
+              ]
+            },
+            {
+              "id": "en-g-write",
+              "title": "כתיבה 120–140",
+              "lesson": "המחוון מחפש מענה למשימה, שתי סיבות, וסיום. רשימת מילים יפות בלי עמדה לא מקבלת את נקודות התוכן.",
+              "weight": 0.4,
+              "questions": [
+                {
+                  "id": "en-g-w1",
+                  "prompt": "המשימה: Should students have a longer break? איזו פתיחה עונה על המשימה?",
+                  "choices": [
+                    {
+                      "id": "a",
+                      "label": "Students should have a longer break, for two reasons."
+                    },
+                    {
+                      "id": "b",
+                      "label": "Breaks are a word from band III."
+                    },
+                    {
+                      "id": "c",
+                      "label": "School starts in the morning."
+                    },
+                    {
+                      "id": "d",
+                      "label": "I know many English words."
+                    }
+                  ],
+                  "correctId": "a",
+                  "solution": "הפתיחה חייבת לענות כן או לא על השאלה. אוצר מילים בלי עמדה לא עונה."
+                },
+                {
+                  "id": "en-g-w2",
+                  "prompt": "פסקה עם עמדה וסיבה אחת, בלי סיבה שנייה ובלי סיום. מה חסר לציון התוכן?",
+                  "choices": [
+                    {
+                      "id": "a",
+                      "label": "סיבה שנייה ומשפט סיום"
+                    },
+                    {
+                      "id": "b",
+                      "label": "עוד חמש מילים קשות"
+                    },
+                    {
+                      "id": "c",
+                      "label": "כותרת באנגלית"
+                    },
+                    {
+                      "id": "d",
+                      "label": "תאריך"
+                    }
+                  ],
+                  "correctId": "a",
+                  "solution": "המבנה שנמדד הוא עמדה, שתי סיבות, וסיום. מילים קשות לא מחליפות סיבה."
+                },
+                {
+                  "id": "en-g-w3",
+                  "prompt": "כמה מילים המשימה במודול G מבקשת בערך?",
+                  "choices": [
+                    {
+                      "id": "a",
+                      "label": "120 עד 140"
+                    },
+                    {
+                      "id": "b",
+                      "label": "20 עד 30"
+                    },
+                    {
+                      "id": "c",
+                      "label": "400"
+                    },
+                    {
+                      "id": "d",
+                      "label": "אין הגבלה"
+                    }
+                  ],
+                  "correctId": "a",
+                  "solution": "המטלה היא חיבור קצר בטווח הזה. קצר מדי או ארוך מדי פוגע בהתאמה למשימה."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "en-oral",
+          "code": "COBE",
+          "title": "בעל פה",
+          "detail": "מענה ושאלת המשך. 20% מהציון.",
+          "weight": 0.2,
+          "examShare": 0.7,
+          "sitting": "cycle",
+          "skills": [
+            {
+              "id": "en-oral-answer",
+              "title": "מענה לשאלה",
+              "lesson": "קודם עונים על מה שנשאל, במשפט מלא. אחר כך פרט אחד. שתיקה או נושא אחר מורידים את הציון.",
+              "weight": 0.6,
+              "questions": [
+                {
+                  "id": "en-oral-a1",
+                  "prompt": "השאלה: What do you do after school? איזו תשובה עונה?",
+                  "choices": [
+                    {
+                      "id": "a",
+                      "label": "I do my homework, and then I walk my dog."
+                    },
+                    {
+                      "id": "b",
+                      "label": "School is a building."
+                    },
+                    {
+                      "id": "c",
+                      "label": "Yes."
+                    },
+                    {
+                      "id": "d",
+                      "label": "I don't understand English."
+                    }
+                  ],
+                  "correctId": "a",
+                  "solution": "יש מענה ישיר (שיעורי בית) ופרט אחד (הכלב). Yes לבד לא עונה על what."
+                },
+                {
+                  "id": "en-oral-a2",
+                  "prompt": "נשאלת על תחביב וענית על מזג האוויר. מה קורה לציון?",
+                  "choices": [
+                    {
+                      "id": "a",
+                      "label": "יורד, כי לא נענית לשאלה"
+                    },
+                    {
+                      "id": "b",
+                      "label": "עולה, כי דיברת"
+                    },
+                    {
+                      "id": "c",
+                      "label": "לא משתנה"
+                    },
+                    {
+                      "id": "d",
+                      "label": "עולה אם המשפט ארוך"
+                    }
+                  ],
+                  "correctId": "a",
+                  "solution": "בעל פה נמדד על מענה לשאלה שנשאלה, לא על דיבור כלשהו."
+                }
+              ]
+            },
+            {
+              "id": "en-oral-turn",
+              "title": "שאלת המשך",
+              "lesson": "שיח הוא לא רק תשובות. שאלה אחת אל הבוחן מראה שאתה בשיחה.",
+              "weight": 0.4,
+              "questions": [
+                {
+                  "id": "en-oral-t1",
+                  "prompt": "הבוחן אמר שהוא רץ בבוקר. מה מקדם את השיח?",
+                  "choices": [
+                    {
+                      "id": "a",
+                      "label": "How often do you run?"
+                    },
+                    {
+                      "id": "b",
+                      "label": "Okay."
+                    },
+                    {
+                      "id": "c",
+                      "label": "Running is a noun."
+                    },
+                    {
+                      "id": "d",
+                      "label": "I have finished."
+                    }
+                  ],
+                  "correctId": "a",
+                  "solution": "שאלת המשך על מה שהוא אמר פותחת תור נוסף. Okay סוגר."
+                },
+                {
+                  "id": "en-oral-t2",
+                  "prompt": "מתי לא שואלים שאלת המשך?",
+                  "choices": [
+                    {
+                      "id": "a",
+                      "label": "לפני שענית על מה שנשאלת"
+                    },
+                    {
+                      "id": "b",
+                      "label": "אחרי משפט תשובה מלא"
+                    },
+                    {
+                      "id": "c",
+                      "label": "כשהבוחן סיפר פרט"
+                    },
+                    {
+                      "id": "d",
+                      "label": "כשנגמר הרעיון שלך"
+                    }
+                  ],
+                  "correctId": "a",
+                  "solution": "קודם המענה. שאלה במקום תשובה לא סוגרת את מה שנשאל."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math",
+      "title": "מתמטיקה 5 יחידות",
+      "papers": [
+        {
+          "id": "ma-581",
+          "code": "35571",
+          "title": "שאלון 35571",
+          "detail": "60% מהציון. כל נושא כאן הוא שאלה של 20 נקודות שאפשר לבחור.",
+          "weight": 0.6,
+          "examShare": 0.7,
+          "sitting": "cycle",
+          "skills": [
+            {
+              "id": "ma-alg",
+              "title": "אלגברה",
+              "lesson": "משוואה לינארית: מעבירים את החופשי, מחלקים במקדם, ובודקים בהצבה.",
+              "weight": 0.2,
+              "questions": [
+                {
+                  "id": "ma-alg-1",
+                  "prompt": "פתרו: 3x + 5 = 17. מהו x?",
+                  "choices": [
+                    {
+                      "id": "a",
+                      "label": "4"
+                    },
+                    {
+                      "id": "b",
+                      "label": "12"
+                    },
+                    {
+                      "id": "c",
+                      "label": "6"
+                    },
+                    {
+                      "id": "d",
+                      "label": "22"
+                    }
+                  ],
+                  "correctId": "a",
+                  "solution": "3x = 12, לכן x = 4. הצבה: 12 + 5 = 17."
+                },
+                {
+                  "id": "ma-alg-2",
+                  "prompt": "פתרו: 2(x − 1) = 10. מהו x?",
+                  "choices": [
+                    {
+                      "id": "a",
+                      "label": "6"
+                    },
+                    {
+                      "id": "b",
+                      "label": "4"
+                    },
+                    {
+                      "id": "c",
+                      "label": "5"
+                    },
+                    {
+                      "id": "d",
+                      "label": "11"
+                    }
+                  ],
+                  "correctId": "a",
+                  "solution": "קודם 2x − 2 = 10, אחר כך 2x = 12, x = 6."
+                },
+                {
+                  "id": "ma-alg-3",
+                  "prompt": "במלבן האורך גדול ב-3 מהרוחב, וההיקף 26. מה הרוחב?",
+                  "choices": [
+                    {
+                      "id": "a",
+                      "label": "5"
+                    },
+                    {
+                      "id": "b",
+                      "label": "3"
+                    },
+                    {
+                      "id": "c",
+                      "label": "8"
+                    },
+                    {
+                      "id": "d",
+                      "label": "13"
+                    }
+                  ],
+                  "correctId": "a",
+                  "solution": "2(w + w + 3) = 26, אז 2w + 3 = 13, 2w = 10, w = 5. האורך 8."
+                }
+              ]
+            },
+            {
+              "id": "ma-prob",
+              "title": "הסתברות",
+              "lesson": "מונים את המקרים המתאימים ומחלקים בכל המקרים השווים. לא מחלקים במספר הצבעים.",
+              "weight": 0.2,
+              "questions": [
+                {
+                  "id": "ma-prob-1",
+                  "prompt": "בשק 3 כדורים אדומים וכדור כחול אחד. מה ההסתברות לאדום?",
+                  "choices": [
+                    {
+                      "id": "a",
+                      "label": "3/4"
+                    },
+                    {
+                      "id": "b",
+                      "label": "1/2"
+                    },
+                    {
+                      "id": "c",
+                      "label": "1/3"
+                    },
+                    {
+                      "id": "d",
+                      "label": "1/4"
+                    }
+                  ],
+                  "correctId": "a",
+                  "solution": "3 מתוך 4 כדורים. לא 1/2, כי לא שני צבעים שווים."
+                },
+                {
+                  "id": "ma-prob-2",
+                  "prompt": "מטילים קובייה הוגנת. מה ההסתברות למספר זוגי?",
+                  "choices": [
+                    {
+                      "id": "a",
+                      "label": "1/2"
+                    },
+                    {
+                      "id": "b",
+                      "label": "1/6"
+                    },
+                    {
+                      "id": "c",
+                      "label": "1/3"
+                    },
+                    {
+                      "id": "d",
+                      "label": "2/3"
+                    }
+                  ],
+                  "correctId": "a",
+                  "solution": "הזוגיים הם 2, 4, 6. שלושה מתוך שישה."
+                },
+                {
+                  "id": "ma-prob-3",
+                  "prompt": "שני מאורעות זרים. P(A)=0.2 ו-P(B)=0.5. מה P(A או B)?",
+                  "choices": [
+                    {
+                      "id": "a",
+                      "label": "0.7"
+                    },
+                    {
+                      "id": "b",
+                      "label": "0.1"
+                    },
+                    {
+                      "id": "c",
+                      "label": "0.3"
+                    },
+                    {
+                      "id": "d",
+                      "label": "1"
+                    }
+                  ],
+                  "correctId": "a",
+                  "solution": "במאורעות זרים מחברים. 0.2+0.5=0.7."
+                }
+              ]
+            },
+            {
+              "id": "ma-geo",
+              "title": "גיאומטריה במישור",
+              "lesson": "לפני נוסחה רושמים את הנתון שמצדיק אותה. במשולש ישר זווית, היתר מול הישרה.",
+              "weight": 0.2,
+              "questions": [
+                {
+                  "id": "ma-geo-1",
+                  "prompt": "ניצבים 3 ו-4. מה אורך היתר?",
+                  "choices": [
+                    {
+                      "id": "a",
+                      "label": "5"
+                    },
+                    {
+                      "id": "b",
+                      "label": "7"
+                    },
+                    {
+                      "id": "c",
+                      "label": "12"
+                    },
+                    {
+                      "id": "d",
+                      "label": "1"
+                    }
+                  ],
+                  "correctId": "a",
+                  "solution": "לפי פיתגורס: 9+16=25, היתר 5."
+                },
+                {
+                  "id": "ma-geo-2",
+                  "prompt": "במשולש ישר זווית הניצבים שווים והיתר √2. מה אורך ניצב?",
+                  "choices": [
+                    {
+                      "id": "a",
+                      "label": "1"
+                    },
+                    {
+                      "id": "b",
+                      "label": "√2"
+                    },
+                    {
+                      "id": "c",
+                      "label": "2"
+                    },
+                    {
+                      "id": "d",
+                      "label": "0.5"
+                    }
+                  ],
+                  "correctId": "a",
+                  "solution": "1²+1²=2. כל ניצב הוא 1."
+                },
+                {
+                  "id": "ma-geo-3",
+                  "prompt": "זווית צמודה ל-70°. מה גודלה?",
+                  "choices": [
+                    {
+                      "id": "a",
+                      "label": "110°"
+                    },
+                    {
+                      "id": "b",
+                      "label": "70°"
+                    },
+                    {
+                      "id": "c",
+                      "label": "20°"
+                    },
+                    {
+                      "id": "d",
+                      "label": "90°"
+                    }
+                  ],
+                  "correctId": "a",
+                  "solution": "צמודות משלימות ל-180. 180−70=110."
+                }
+              ]
+            },
+            {
+              "id": "ma-trig",
+              "title": "טריגונומטריה במישור",
+              "lesson": "סינוס הוא מול חלקי יתר, לא ליד חלקי יתר. את הערכים הסטנדרטיים לא מנחשים.",
+              "weight": 0.2,
+              "questions": [
+                {
+                  "id": "ma-trig-1",
+                  "prompt": "במשולש ישר זווית, מול הזווית 5 ויתר 13. מה הסינוס?",
+                  "choices": [
+                    {
+                      "id": "a",
+                      "label": "5/13"
+                    },
+                    {
+                      "id": "b",
+                      "label": "12/13"
+                    },
+                    {
+                      "id": "c",
+                      "label": "5/12"
+                    },
+                    {
+                      "id": "d",
+                      "label": "13/5"
+                    }
+                  ],
+                  "correctId": "a",
+                  "solution": "סינוס = ניצב מול הזווית חלקי היתר."
+                },
+                {
+                  "id": "ma-trig-2",
+                  "prompt": "מהו sin 30°?",
+                  "choices": [
+                    {
+                      "id": "a",
+                      "label": "1/2"
+                    },
+                    {
+                      "id": "b",
+                      "label": "√3/2"
+                    },
+                    {
+                      "id": "c",
+                      "label": "1"
+                    },
+                    {
+                      "id": "d",
+                      "label": "0"
+                    }
+                  ],
+                  "correctId": "a",
+                  "solution": "במשולש 30-60-90 הניצב מול 30 הוא חצי מהיתר."
+                },
+                {
+                  "id": "ma-trig-3",
+                  "prompt": "cos 60° שווה ל…",
+                  "choices": [
+                    {
+                      "id": "a",
+                      "label": "1/2"
+                    },
+                    {
+                      "id": "b",
+                      "label": "√3/2"
+                    },
+                    {
+                      "id": "c",
+                      "label": "0"
+                    },
+                    {
+                      "id": "d",
+                      "label": "√2/2"
+                    }
+                  ],
+                  "correctId": "a",
+                  "solution": "קוסינוס 60 שווה לסינוס 30, כלומר 1/2."
+                }
+              ]
+            },
+            {
+              "id": "ma-calc",
+              "title": "נגזרת וקיצון",
+              "lesson": "נגזרת אפס מוצאת חשודים. סוג הנקודה נקבע מהסימן של הנגזרת, לא מהנגזרת לבדה.",
+              "weight": 0.2,
+              "questions": [
+                {
+                  "id": "ma-calc-1",
+                  "prompt": "f(x)=x²−4x. מהי f′(x)?",
+                  "choices": [
+                    {
+                      "id": "a",
+                      "label": "2x−4"
+                    },
+                    {
+                      "id": "b",
+                      "label": "x²−4"
+                    },
+                    {
+                      "id": "c",
+                      "label": "2x"
+                    },
+                    {
+                      "id": "d",
+                      "label": "2x+4"
+                    }
+                  ],
+                  "correctId": "a",
+                  "solution": "נגזרת x² היא 2x, נגזרת −4x היא −4."
+                },
+                {
+                  "id": "ma-calc-2",
+                  "prompt": "ל-f(x)=x²−4x, איפה שיפוע אפס?",
+                  "choices": [
+                    {
+                      "id": "a",
+                      "label": "x=2"
+                    },
+                    {
+                      "id": "b",
+                      "label": "x=0"
+                    },
+                    {
+                      "id": "c",
+                      "label": "x=4"
+                    },
+                    {
+                      "id": "d",
+                      "label": "x=−2"
+                    }
+                  ],
+                  "correctId": "a",
+                  "solution": "2x−4=0, לכן x=2."
+                },
+                {
+                  "id": "ma-calc-3",
+                  "prompt": "הנגזרת שלילית לפני x=2 וחיובית אחריו. מה יש ב-x=2?",
+                  "choices": [
+                    {
+                      "id": "a",
+                      "label": "מינימום"
+                    },
+                    {
+                      "id": "b",
+                      "label": "מקסימום"
+                    },
+                    {
+                      "id": "c",
+                      "label": "נקודת פיתול בלי קיצון"
+                    },
+                    {
+                      "id": "d",
+                      "label": "אין נקודה"
+                    }
+                  ],
+                  "correctId": "a",
+                  "solution": "הנגזרת עוברת ממינוס לפלוס, לכן המינימום שם."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ma-582",
+          "code": "35572",
+          "title": "שאלון 35572",
+          "detail": "40% מהציון. אנליטית, וקטורים, מרוכבים, ומעריכית.",
+          "weight": 0.4,
+          "examShare": 0.7,
+          "sitting": "cycle",
+          "skills": [
+            {
+              "id": "ma-an",
+              "title": "גיאומטריה אנליטית",
+              "lesson": "שיפוע הוא הפרש y חלקי הפרש x, בסדר קבוע. ישרים מאונכים: מכפלת שיפועים −1.",
+              "weight": 0.25,
+              "questions": [
+                {
+                  "id": "ma-an-1",
+                  "prompt": "שיפוע בין (0,0) ל-(2,6)?",
+                  "choices": [
+                    {
+                      "id": "a",
+                      "label": "3"
+                    },
+                    {
+                      "id": "b",
+                      "label": "2"
+                    },
+                    {
+                      "id": "c",
+                      "label": "8"
+                    },
+                    {
+                      "id": "d",
+                      "label": "1/3"
+                    }
+                  ],
+                  "correctId": "a",
+                  "solution": "(6−0)/(2−0)=3."
+                },
+                {
+                  "id": "ma-an-2",
+                  "prompt": "ישר עם שיפוע 2. שיפוע מאונך לו?",
+                  "choices": [
+                    {
+                      "id": "a",
+                      "label": "−1/2"
+                    },
+                    {
+                      "id": "b",
+                      "label": "2"
+                    },
+                    {
+                      "id": "c",
+                      "label": "−2"
+                    },
+                    {
+                      "id": "d",
+                      "label": "1/2"
+                    }
+                  ],
+                  "correctId": "a",
+                  "solution": "מכפלת שיפועים מאונכים היא −1. 2 כפול −1/2 = −1."
+                }
+              ]
+            },
+            {
+              "id": "ma-vec",
+              "title": "וקטורים",
+              "lesson": "מחברים רכיב רכיב. האורך הוא שורש סכום הריבועים, לא סכום הרכיבים.",
+              "weight": 0.25,
+              "questions": [
+                {
+                  "id": "ma-vec-1",
+                  "prompt": "(1, 0) + (0, 2) =",
+                  "choices": [
+                    {
+                      "id": "a",
+                      "label": "(1, 2)"
+                    },
+                    {
+                      "id": "b",
+                      "label": "(1, 0)"
+                    },
+                    {
+                      "id": "c",
+                      "label": "(0, 2)"
+                    },
+                    {
+                      "id": "d",
+                      "label": "(2, 2)"
+                    }
+                  ],
+                  "correctId": "a",
+                  "solution": "רכיב ראשון 1+0, רכיב שני 0+2."
+                },
+                {
+                  "id": "ma-vec-2",
+                  "prompt": "אורך הווקטור (3, 4)?",
+                  "choices": [
+                    {
+                      "id": "a",
+                      "label": "5"
+                    },
+                    {
+                      "id": "b",
+                      "label": "7"
+                    },
+                    {
+                      "id": "c",
+                      "label": "12"
+                    },
+                    {
+                      "id": "d",
+                      "label": "1"
+                    }
+                  ],
+                  "correctId": "a",
+                  "solution": "√(9+16)=√25=5."
+                }
+              ]
+            },
+            {
+              "id": "ma-comp",
+              "title": "מספרים מרוכבים",
+              "lesson": "i² = −1. לא משאירים i² בתשובה, ולא מחליפים את i ב-1.",
+              "weight": 0.25,
+              "questions": [
+                {
+                  "id": "ma-comp-1",
+                  "prompt": "מהו i²?",
+                  "choices": [
+                    {
+                      "id": "a",
+                      "label": "−1"
+                    },
+                    {
+                      "id": "b",
+                      "label": "1"
+                    },
+                    {
+                      "id": "c",
+                      "label": "i"
+                    },
+                    {
+                      "id": "d",
+                      "label": "0"
+                    }
+                  ],
+                  "correctId": "a",
+                  "solution": "לפי ההגדרה i² = −1."
+                },
+                {
+                  "id": "ma-comp-2",
+                  "prompt": "(1+i)² =",
+                  "choices": [
+                    {
+                      "id": "a",
+                      "label": "2i"
+                    },
+                    {
+                      "id": "b",
+                      "label": "1+i"
+                    },
+                    {
+                      "id": "c",
+                      "label": "1−i"
+                    },
+                    {
+                      "id": "d",
+                      "label": "2"
+                    }
+                  ],
+                  "correctId": "a",
+                  "solution": "(1+i)² = 1 + 2i + i² = 1 + 2i − 1 = 2i."
+                }
+              ]
+            },
+            {
+              "id": "ma-exp",
+              "title": "מעריכית ולוגריתם",
+              "lesson": "לוגריתם שואל לאיזה חזקה. log₂(8) הוא 3 כי 2³=8. לא מחלקים.",
+              "weight": 0.25,
+              "questions": [
+                {
+                  "id": "ma-exp-1",
+                  "prompt": "מהו log₂(8)?",
+                  "choices": [
+                    {
+                      "id": "a",
+                      "label": "3"
+                    },
+                    {
+                      "id": "b",
+                      "label": "4"
+                    },
+                    {
+                      "id": "c",
+                      "label": "2"
+                    },
+                    {
+                      "id": "d",
+                      "label": "16"
+                    }
+                  ],
+                  "correctId": "a",
+                  "solution": "2³=8, לכן הלוגריתם הוא 3."
+                },
+                {
+                  "id": "ma-exp-2",
+                  "prompt": "אוכלוסייה מוכפלת כל שעה. אחרי 3 שעות היא…",
+                  "choices": [
+                    {
+                      "id": "a",
+                      "label": "פי 8"
+                    },
+                    {
+                      "id": "b",
+                      "label": "פי 6"
+                    },
+                    {
+                      "id": "c",
+                      "label": "פי 3"
+                    },
+                    {
+                      "id": "d",
+                      "label": "פי 9"
+                    }
+                  ],
+                  "correctId": "a",
+                  "solution": "הכפלה שלוש פעמים: 2³=8, לא 2×3."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physics",
+      "title": "פיזיקה 5 יחידות",
+      "papers": [
+        {
+          "id": "ph-mech",
+          "code": "036361",
+          "title": "מכניקה",
+          "detail": "30% מהציון. קודם נוסחה שמתאימה לנתונים, ורק אז מספר.",
+          "weight": 0.3,
+          "examShare": 0.7,
+          "sitting": "cycle",
+          "skills": [
+            {
+              "id": "ph-kin",
+              "title": "תנועה",
+              "lesson": "במהירות קבועה הדרך היא מהירות כפול זמן. אם יש תאוצה, לא משתמשים בנוסחה הזו.",
+              "weight": 0.5,
+              "questions": [
+                {
+                  "id": "ph-kin-1",
+                  "prompt": "גוף נע 90 מטר ב-15 שניות במהירות קבועה. מה המהירות?",
+                  "choices": [
+                    {
+                      "id": "a",
+                      "label": "6 מטר לשנייה"
+                    },
+                    {
+                      "id": "b",
+                      "label": "105"
+                    },
+                    {
+                      "id": "c",
+                      "label": "75"
+                    },
+                    {
+                      "id": "d",
+                      "label": "1350"
+                    }
+                  ],
+                  "correctId": "a",
+                  "solution": "v = s/t = 90/15 = 6. היחידה מטר לשנייה."
+                },
+                {
+                  "id": "ph-kin-2",
+                  "prompt": "מהירות 4 מטר לשנייה, בלי תאוצה, במשך 5 שניות. מה הדרך?",
+                  "choices": [
+                    {
+                      "id": "a",
+                      "label": "20 מטר"
+                    },
+                    {
+                      "id": "b",
+                      "label": "9 מטר"
+                    },
+                    {
+                      "id": "c",
+                      "label": "0.8 מטר"
+                    },
+                    {
+                      "id": "d",
+                      "label": "4 מטר"
+                    }
+                  ],
+                  "correctId": "a",
+                  "solution": "s = vt = 4×5 = 20. בלי תאוצה אין איבר נוסף."
+                }
+              ]
+            },
+            {
+              "id": "ph-newton",
+              "title": "כוח ותאוצה",
+              "lesson": "החוק השני: הכוח השקול שווה מסה כפול תאוצה. בלי שקול לא מציבים את כל הכוחות בנפרד.",
+              "weight": 0.5,
+              "questions": [
+                {
+                  "id": "ph-new-1",
+                  "prompt": "מסה 2 ק\"ג, תאוצה 3 מטר לשנייה בריבוע. מה הכוח השקול?",
+                  "choices": [
+                    {
+                      "id": "a",
+                      "label": "6 ניוטון"
+                    },
+                    {
+                      "id": "b",
+                      "label": "5"
+                    },
+                    {
+                      "id": "c",
+                      "label": "1.5"
+                    },
+                    {
+                      "id": "d",
+                      "label": "6 ק\"ג"
+                    }
+                  ],
+                  "correctId": "a",
+                  "solution": "F = ma = 2×3 = 6 ניוטון."
+                },
+                {
+                  "id": "ph-new-2",
+                  "prompt": "שני כוחות הפוכים, 10 ניוטון ו-4 ניוטון. מה השקול?",
+                  "choices": [
+                    {
+                      "id": "a",
+                      "label": "6 ניוטון"
+                    },
+                    {
+                      "id": "b",
+                      "label": "14 ניוטון"
+                    },
+                    {
+                      "id": "c",
+                      "label": "40 ניוטון"
+                    },
+                    {
+                      "id": "d",
+                      "label": "0"
+                    }
+                  ],
+                  "correctId": "a",
+                  "solution": "הפוכים: מחסרים. 10−4=6 בכיוון הגדול."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ph-elec",
+          "code": "036371",
+          "title": "חשמל",
+          "detail": "30% מהציון. חוק אום, ונגדים בטור.",
+          "weight": 0.3,
+          "examShare": 0.7,
+          "sitting": "cycle",
+          "skills": [
+            {
+              "id": "ph-ohm",
+              "title": "חוק אום",
+              "lesson": "מתח שווה זרם כפול התנגדות. מציבים ביחידות: וולט, אמפר, אוהם.",
+              "weight": 0.5,
+              "questions": [
+                {
+                  "id": "ph-ohm-1",
+                  "prompt": "מתח 12 וולט, התנגדות 4 אוהם. מה הזרם?",
+                  "choices": [
+                    {
+                      "id": "a",
+                      "label": "3 אמפר"
+                    },
+                    {
+                      "id": "b",
+                      "label": "48 אמפר"
+                    },
+                    {
+                      "id": "c",
+                      "label": "8 אמפר"
+                    },
+                    {
+                      "id": "d",
+                      "label": "16 אמפר"
+                    }
+                  ],
+                  "correctId": "a",
+                  "solution": "I = V/R = 12/4 = 3."
+                },
+                {
+                  "id": "ph-ohm-2",
+                  "prompt": "זרם 2 אמפר דרך 5 אוהם. מה המתח?",
+                  "choices": [
+                    {
+                      "id": "a",
+                      "label": "10 וולט"
+                    },
+                    {
+                      "id": "b",
+                      "label": "2.5 וולט"
+                    },
+                    {
+                      "id": "c",
+                      "label": "7 וולט"
+                    },
+                    {
+                      "id": "d",
+                      "label": "3 וולט"
+                    }
+                  ],
+                  "correctId": "a",
+                  "solution": "V = IR = 2×5 = 10."
+                }
+              ]
+            },
+            {
+              "id": "ph-series",
+              "title": "נגדים בטור",
+              "lesson": "בטור ההתנגדות הכוללת היא סכום. לא ממוצע, ולא כמו במקביל.",
+              "weight": 0.5,
+              "questions": [
+                {
+                  "id": "ph-ser-1",
+                  "prompt": "שני נגדים בטור, 3 אוהם ו-5 אוהם. מה הסך?",
+                  "choices": [
+                    {
+                      "id": "a",
+                      "label": "8 אוהם"
+                    },
+                    {
+                      "id": "b",
+                      "label": "1.875 אוהם"
+                    },
+                    {
+                      "id": "c",
+                      "label": "4 אוהם"
+                    },
+                    {
+                      "id": "d",
+                      "label": "15 אוהם"
+                    }
+                  ],
+                  "correctId": "a",
+                  "solution": "בטור מחברים: 3+5=8."
+                },
+                {
+                  "id": "ph-ser-2",
+                  "prompt": "בטור, הזרם בכל נגד…",
+                  "choices": [
+                    {
+                      "id": "a",
+                      "label": "זהה"
+                    },
+                    {
+                      "id": "b",
+                      "label": "מתחלק שווה"
+                    },
+                    {
+                      "id": "c",
+                      "label": "אפס באחד מהם"
+                    },
+                    {
+                      "id": "d",
+                      "label": "גדול יותר בנגד הקטן"
+                    }
+                  ],
+                  "correctId": "a",
+                  "solution": "בטור אותם מטענים עוברים בשני הנגדים, לכן אותו זרם."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ph-rad",
+          "code": "קרינה",
+          "title": "קרינה וחומר",
+          "detail": "20% מהציון. אנרגיית פוטון תלויה בתדירות, לא בעוצמה.",
+          "weight": 0.2,
+          "examShare": 0.7,
+          "sitting": "cycle",
+          "skills": [
+            {
+              "id": "ph-photon",
+              "title": "פוטון",
+              "lesson": "אנרגיית פוטון היא קבוע פלאנק כפול התדירות. אור חזק יותר הוא יותר פוטונים, לא פוטון עתיר יותר.",
+              "weight": 0.5,
+              "questions": [
+                {
+                  "id": "ph-ph-1",
+                  "prompt": "מה מעלה את אנרגיית הפוטון הבודד?",
+                  "choices": [
+                    {
+                      "id": "a",
+                      "label": "תדירות גבוהה יותר"
+                    },
+                    {
+                      "id": "b",
+                      "label": "אור חזק יותר"
+                    },
+                    {
+                      "id": "c",
+                      "label": "יותר פוטונים"
+                    },
+                    {
+                      "id": "d",
+                      "label": "מרחק גדול יותר"
+                    }
+                  ],
+                  "correctId": "a",
+                  "solution": "E = hf. העוצמה משנה את מספר הפוטונים, לא את האנרגיה של אחד."
+                },
+                {
+                  "id": "ph-ph-2",
+                  "prompt": "מכפילים את התדירות ומשאירים את העוצמה. אנרגיית פוטון…",
+                  "choices": [
+                    {
+                      "id": "a",
+                      "label": "מוכפלת"
+                    },
+                    {
+                      "id": "b",
+                      "label": "לא משתנה"
+                    },
+                    {
+                      "id": "c",
+                      "label": "יורדת לחצי"
+                    },
+                    {
+                      "id": "d",
+                      "label": "מתאפסת"
+                    }
+                  ],
+                  "correctId": "a",
+                  "solution": "E יחסי ל-f, לכן הכפלה של התדירות מכפילה את האנרגיה."
+                }
+              ]
+            },
+            {
+              "id": "ph-atom",
+              "title": "מעבר באטום",
+              "lesson": "פליטת אור קורית כשהאלקטרון יורד רמה. בליעת אור כשהוא עולה. לא להפך.",
+              "weight": 0.5,
+              "questions": [
+                {
+                  "id": "ph-at-1",
+                  "prompt": "מתי אטום פולט פוטון?",
+                  "choices": [
+                    {
+                      "id": "a",
+                      "label": "כשאלקטרון יורד מרמה גבוהה לנמוכה"
+                    },
+                    {
+                      "id": "b",
+                      "label": "כשהוא עולה רמה"
+                    },
+                    {
+                      "id": "c",
+                      "label": "כשהגרעין נח"
+                    },
+                    {
+                      "id": "d",
+                      "label": "כשהטמפרטורה אפס"
+                    }
+                  ],
+                  "correctId": "a",
+                  "solution": "הפרש האנרגיה בירידה יוצא כפוטון."
+                },
+                {
+                  "id": "ph-at-2",
+                  "prompt": "פוטון שנבלע מעביר אלקטרון…",
+                  "choices": [
+                    {
+                      "id": "a",
+                      "label": "לרמה גבוהה יותר"
+                    },
+                    {
+                      "id": "b",
+                      "label": "לרמה נמוכה יותר"
+                    },
+                    {
+                      "id": "c",
+                      "label": "אל מחוץ לנוסחה בלי אנרגיה"
+                    },
+                    {
+                      "id": "d",
+                      "label": "אל הגרעין תמיד"
+                    }
+                  ],
+                  "correctId": "a",
+                  "solution": "בליעה מוסיפה אנרגיה, לכן המעבר הוא כלפי מעלה, אם האנרגיה מתאימה להפרש."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ph-lab",
+          "code": "מעבדה",
+          "title": "מעבדה וחקר",
+          "detail": "20% מהציון. נמדד איך מודדים ומסיקים, לא שינון ניסוי מוכן.",
+          "weight": 0.2,
+          "examShare": 1,
+          "sitting": "school",
+          "skills": [
+            {
+              "id": "ph-measure",
+              "title": "מדידה",
+              "lesson": "תוצאה בלי יחידה ובלי חזרה לא נכנסת לציון. חוזרים על המדידה לפני שמחשבים ממוצע.",
+              "weight": 0.5,
+              "questions": [
+                {
+                  "id": "ph-me-1",
+                  "prompt": "איזו תוצאה אפשר להכניס לטבלה?",
+                  "choices": [
+                    {
+                      "id": "a",
+                      "label": "12.4 ס\"מ, נמדד שלוש פעמים"
+                    },
+                    {
+                      "id": "b",
+                      "label": "בערך 12"
+                    },
+                    {
+                      "id": "c",
+                      "label": "ארוך"
+                    },
+                    {
+                      "id": "d",
+                      "label": "12 בלי יחידה"
+                    }
+                  ],
+                  "correctId": "a",
+                  "solution": "יש מספר, יחידה, וחזרה. השאר לא מדידה."
+                },
+                {
+                  "id": "ph-me-2",
+                  "prompt": "שתי מדידות: 10.0 ו-10.4 ס\"מ. מה הממוצע?",
+                  "choices": [
+                    {
+                      "id": "a",
+                      "label": "10.2 ס\"מ"
+                    },
+                    {
+                      "id": "b",
+                      "label": "10.4 ס\"מ"
+                    },
+                    {
+                      "id": "c",
+                      "label": "20.4 ס\"מ"
+                    },
+                    {
+                      "id": "d",
+                      "label": "0.4 ס\"מ"
+                    }
+                  ],
+                  "correctId": "a",
+                  "solution": "(10.0+10.4)/2 = 10.2. לא בוחרים את הגדולה ולא מחברים."
+                }
+              ]
+            },
+            {
+              "id": "ph-conclude",
+              "title": "מסקנה מהנתונים",
+              "lesson": "המסקנה אומרת רק מה שהטבלה מראה. לא מוסיפים חוק שלא נבדק.",
+              "weight": 0.5,
+              "questions": [
+                {
+                  "id": "ph-co-1",
+                  "prompt": "ככל שהמסה עלתה, התאוצה ירדה, והכוח נשאר קבוע. איזו מסקנה מותרת?",
+                  "choices": [
+                    {
+                      "id": "a",
+                      "label": "בתנאים האלה, תאוצה גדולה יותר כשהמסה קטנה יותר."
+                    },
+                    {
+                      "id": "b",
+                      "label": "כל הכוחות בטבע קבועים."
+                    },
+                    {
+                      "id": "c",
+                      "label": "מסה לא משפיעה."
+                    },
+                    {
+                      "id": "d",
+                      "label": "הניסוי מוכיח את כל המכניקה."
+                    }
+                  ],
+                  "correctId": "a",
+                  "solution": "המסקנה נשארת בתוך הנתונים: כוח קבוע, מסה ותאוצה הפוכות."
+                },
+                {
+                  "id": "ph-co-2",
+                  "prompt": "נקודה אחת מחוץ לקו הישר. מה עושים לפני מסקנה?",
+                  "choices": [
+                    {
+                      "id": "a",
+                      "label": "בודקים אם זו טעות מדידה, לא מוחקים בלי סיבה"
+                    },
+                    {
+                      "id": "b",
+                      "label": "מוחקים אותה כדי שהגרף יהיה יפה"
+                    },
+                    {
+                      "id": "c",
+                      "label": "משנים את הנוסחה"
+                    },
+                    {
+                      "id": "d",
+                      "label": "מתעלמים מכל הטבלה"
+                    }
+                  ],
+                  "correctId": "a",
+                  "solution": "חורג נבדק. מחיקה כדי ליישר גרף מזייפת את הציון של החקר."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "arabic",
+      "title": "ערבית 5 יחידות",
+      "papers": [
+        {
+          "id": "ar-1",
+          "code": "יחידה 1",
+          "title": "שאלון בסיס",
+          "detail": "יחידה אחת מתוך חמש, 20% מהציון. כתב ומילים.",
+          "weight": 0.2,
+          "examShare": 0.7,
+          "sitting": "cycle",
+          "skills": [
+            {
+              "id": "ar-script",
+              "title": "כתב וכיוון",
+              "lesson": "קוראים וכותבים מימין לשמאל. אות בסוף מילה לא נראית כמו אות בתחילתה.",
+              "weight": 0.5,
+              "questions": [
+                {
+                  "id": "ar-sc-1",
+                  "prompt": "באיזה כיוון קוראים מילה בערבית?",
+                  "choices": [
+                    {
+                      "id": "a",
+                      "label": "מימין לשמאל"
+                    },
+                    {
+                      "id": "b",
+                      "label": "משמאל לימין"
+                    },
+                    {
+                      "id": "c",
+                      "label": "מלמעלה למטה תמיד"
+                    },
+                    {
+                      "id": "d",
+                      "label": "אין כיוון"
+                    }
+                  ],
+                  "correctId": "a",
+                  "solution": "שורת ערבית נפתחת בימין. זה הדבר הראשון שהשאלון בודק."
+                },
+                {
+                  "id": "ar-sc-2",
+                  "prompt": "مرحبا היא…",
+                  "choices": [
+                    {
+                      "id": "a",
+                      "label": "ברכת שלום"
+                    },
+                    {
+                      "id": "b",
+                      "label": "שם של ספר"
+                    },
+                    {
+                      "id": "c",
+                      "label": "מספר"
+                    },
+                    {
+                      "id": "d",
+                      "label": "שאלה"
+                    }
+                  ],
+                  "correctId": "a",
+                  "solution": "مرحبا היא ברכה קצרה, לא שם עצם ולא פועל."
+                }
+              ]
+            },
+            {
+              "id": "ar-words",
+              "title": "מילים ראשונות",
+              "lesson": "קודם מזהים את המילה מהמשפט, לא לפי צליל דומה בעברית.",
+              "weight": 0.5,
+              "questions": [
+                {
+                  "id": "ar-wo-1",
+                  "prompt": "ما هذا؟ كتاب. מה זה?",
+                  "choices": [
+                    {
+                      "id": "a",
+                      "label": "ספר"
+                    },
+                    {
+                      "id": "b",
+                      "label": "בית"
+                    },
+                    {
+                      "id": "c",
+                      "label": "מים"
+                    },
+                    {
+                      "id": "d",
+                      "label": "יום"
+                    }
+                  ],
+                  "correctId": "a",
+                  "solution": "كتاب הוא ספר. השאלה ما هذا שואלת מה זה."
+                },
+                {
+                  "id": "ar-wo-2",
+                  "prompt": "מים בערבית, ברשימת המילים הבסיסית של הדרך, הם…",
+                  "choices": [
+                    {
+                      "id": "a",
+                      "label": "ماء"
+                    },
+                    {
+                      "id": "b",
+                      "label": "كتاب"
+                    },
+                    {
+                      "id": "c",
+                      "label": "مرحبا"
+                    },
+                    {
+                      "id": "d",
+                      "label": "بيت"
+                    }
+                  ],
+                  "correctId": "a",
+                  "solution": "ماء הוא מים. بيت הוא בית, كتاب הוא ספר."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ar-3",
+          "code": "השלמה ל-3",
+          "title": "השלמה לשלוש יחידות",
+          "detail": "עוד שתי יחידות, 40% מהציון. פועל ומשפט.",
+          "weight": 0.4,
+          "examShare": 0.7,
+          "sitting": "cycle",
+          "skills": [
+            {
+              "id": "ar-verb",
+              "title": "פועל בעבר",
+              "lesson": "كتب הוא עבר, כתב. يكتب הוא הווה. לא מערבבים זמן כששואלים מה כבר קרה.",
+              "weight": 0.6,
+              "questions": [
+                {
+                  "id": "ar-ve-1",
+                  "prompt": "كتب الولد درساً. מה עשה הילד?",
+                  "choices": [
+                    {
+                      "id": "a",
+                      "label": "כתב שיעור"
+                    },
+                    {
+                      "id": "b",
+                      "label": "כותב עכשיו"
+                    },
+                    {
+                      "id": "c",
+                      "label": "יכתוב מחר"
+                    },
+                    {
+                      "id": "d",
+                      "label": "קרא ספר"
+                    }
+                  ],
+                  "correctId": "a",
+                  "solution": "كتب הוא עבר. הילד כתב שיעור."
+                },
+                {
+                  "id": "ar-ve-2",
+                  "prompt": "איזו צורה מתאימה לפעולה שקורית עכשיו?",
+                  "choices": [
+                    {
+                      "id": "a",
+                      "label": "يكتب"
+                    },
+                    {
+                      "id": "b",
+                      "label": "كتب"
+                    },
+                    {
+                      "id": "c",
+                      "label": "كتاب"
+                    },
+                    {
+                      "id": "d",
+                      "label": "مرحبا"
+                    }
+                  ],
+                  "correctId": "a",
+                  "solution": "הקידומת ي מסמנת הווה/עתיד קרוב בגוף הוא. كتب הוא עבר."
+                }
+              ]
+            },
+            {
+              "id": "ar-sent",
+              "title": "משפט קצר",
+              "lesson": "משפט שלם: מי עשה, ומה עשה. מילה בודדת לא סוגרת סעיף הבנה.",
+              "weight": 0.4,
+              "questions": [
+                {
+                  "id": "ar-se-1",
+                  "prompt": "איזה משפט שלם?",
+                  "choices": [
+                    {
+                      "id": "a",
+                      "label": "الولد كتب."
+                    },
+                    {
+                      "id": "b",
+                      "label": "كتاب"
+                    },
+                    {
+                      "id": "c",
+                      "label": "الولد"
+                    },
+                    {
+                      "id": "d",
+                      "label": "كتب בלי נושא, כשתבקשו משפט"
+                    }
+                  ],
+                  "correctId": "a",
+                  "solution": "יש נושא (הילד) ונשוא (כתב). מילה אחת אינה משפט כשהסעיף דורש משפט."
+                },
+                {
+                  "id": "ar-se-2",
+                  "prompt": "תרגום נכון של הילדה קראה:",
+                  "choices": [
+                    {
+                      "id": "a",
+                      "label": "قرأت البنت"
+                    },
+                    {
+                      "id": "b",
+                      "label": "كتب الولد"
+                    },
+                    {
+                      "id": "c",
+                      "label": "هذا كتاب"
+                    },
+                    {
+                      "id": "d",
+                      "label": "مرحبا"
+                    }
+                  ],
+                  "correctId": "a",
+                  "solution": "قرأت הוא עבר בגוף היא, البنت היא הילדה."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ar-5",
+          "code": "השלמה ל-5",
+          "title": "השלמה לחמש יחידות",
+          "detail": "40% מהציון. בקטע: קריאה 70, לשון עיתונות 20, הבעה 10.",
+          "weight": 0.4,
+          "examShare": 0.7,
+          "sitting": "cycle",
+          "skills": [
+            {
+              "id": "ar-read",
+              "title": "הבנת הנקרא",
+              "lesson": "70 נקודות בשאלון הזה. עונים מתוך הקטע, ומתרגמים את המשפט שמוכיח, לא את כל העמוד.",
+              "weight": 0.7,
+              "questions": [
+                {
+                  "id": "ar-re-1",
+                  "prompt": "בקטע: أغلقت المدرسة أبوابها بسبب الثلج. למה נסגר בית הספר?",
+                  "choices": [
+                    {
+                      "id": "a",
+                      "label": "בגלל השלג"
+                    },
+                    {
+                      "id": "b",
+                      "label": "בגלל חופשה"
+                    },
+                    {
+                      "id": "c",
+                      "label": "בגלל מבחן"
+                    },
+                    {
+                      "id": "d",
+                      "label": "לא כתוב"
+                    }
+                  ],
+                  "correctId": "a",
+                  "solution": "بسبب מסמן סיבה. الثلج הוא שלג. שאר הסיבות לא בקטע."
+                },
+                {
+                  "id": "ar-re-2",
+                  "prompt": "מה מקבל את נקודות ההבנה?",
+                  "choices": [
+                    {
+                      "id": "a",
+                      "label": "תשובה שמביאה את הסיבה מהקטע"
+                    },
+                    {
+                      "id": "b",
+                      "label": "תרגום של כותרת אחרת"
+                    },
+                    {
+                      "id": "c",
+                      "label": "מילה בודדת בלי קשר לשאלה"
+                    },
+                    {
+                      "id": "d",
+                      "label": "ניחוש מעברית"
+                    }
+                  ],
+                  "correctId": "a",
+                  "solution": "70 הנקודות ניתנות על הבנה של מה שכתוב, לא על ניחוש."
+                }
+              ]
+            },
+            {
+              "id": "ar-press",
+              "title": "לשון העיתונות",
+              "lesson": "20 נקודות. כותרת מדווחת על אירוע. ברכה או פתגם אינם כותרת חדשות.",
+              "weight": 0.2,
+              "questions": [
+                {
+                  "id": "ar-pr-1",
+                  "prompt": "איזו שורה היא כותרת חדשות?",
+                  "choices": [
+                    {
+                      "id": "a",
+                      "label": "أغلقت المدرسة بسبب الثلج"
+                    },
+                    {
+                      "id": "b",
+                      "label": "مرحبا"
+                    },
+                    {
+                      "id": "c",
+                      "label": "كيف حالك"
+                    },
+                    {
+                      "id": "d",
+                      "label": "شكراً"
+                    }
+                  ],
+                  "correctId": "a",
+                  "solution": "הכותרת מדווחת אירוע וסיבה. ברכה אינה ידיעה."
+                },
+                {
+                  "id": "ar-pr-2",
+                  "prompt": "מילה שנפוצה בידיעה ולא בברכה:",
+                  "choices": [
+                    {
+                      "id": "a",
+                      "label": "بسبب"
+                    },
+                    {
+                      "id": "b",
+                      "label": "مرحبا"
+                    },
+                    {
+                      "id": "c",
+                      "label": "شكراً"
+                    },
+                    {
+                      "id": "d",
+                      "label": "كيف"
+                    }
+                  ],
+                  "correctId": "a",
+                  "solution": "بسبب (בגלל) מקשר עובדה לסיבה, וזה מה שכותרת עושה."
+                }
+              ]
+            },
+            {
+              "id": "ar-write",
+              "title": "הבעה קצרה",
+              "lesson": "10 נקודות, בערך 35 מילים. משפט עמדה ועוד סיבה אחת. לא רשימת ברכות.",
+              "weight": 0.1,
+              "questions": [
+                {
+                  "id": "ar-wr-1",
+                  "prompt": "מה עומד במשימת ההבעה של ההשלמה לחמש?",
+                  "choices": [
+                    {
+                      "id": "a",
+                      "label": "עמדה קצרה ועוד סיבה אחת, סביב 35 מילים"
+                    },
+                    {
+                      "id": "b",
+                      "label": "ברכה של מילה אחת"
+                    },
+                    {
+                      "id": "c",
+                      "label": "תרגום של כל הבחינה"
+                    },
+                    {
+                      "id": "d",
+                      "label": "רשימת אותיות"
+                    }
+                  ],
+                  "correctId": "a",
+                  "solution": "הסעיף קטן בנקודות אבל דורש משפט עמדה וסיבה, לא מילה בודדת."
+                },
+                {
+                  "id": "ar-wr-2",
+                  "prompt": "כתבתם רק شكراً. מה הציון בסעיף ההבעה?",
+                  "choices": [
+                    {
+                      "id": "a",
+                      "label": "כמעט אפס, כי אין עמדה ואין סיבה"
+                    },
+                    {
+                      "id": "b",
+                      "label": "מלא, כי יש ערבית"
+                    },
+                    {
+                      "id": "c",
+                      "label": "חצי, כי המילה נכונה"
+                    },
+                    {
+                      "id": "d",
+                      "label": "מלא אם הכתב יפה"
+                    }
+                  ],
+                  "correctId": "a",
+                  "solution": "המשימה היא הבעה על נושא. נימוס לבדו לא עונה עליה."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
