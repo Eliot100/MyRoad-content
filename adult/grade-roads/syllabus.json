@@ -1,0 +1,393 @@
+[
+  {
+    "id": "english",
+    "title": "אנגלית 5 יחידות",
+    "papers": [
+      {
+        "id": "en-e",
+        "code": "016471",
+        "title": "מודול E",
+        "detail": "קריאה ואוצר מילים. 27% מהציון.",
+        "weight": 0.27,
+        "examShare": 0.7,
+        "sitting": "cycle",
+        "skills": [
+          {
+            "id": "en-e-read",
+            "title": "קריאה מהקטע",
+            "lesson": "עונים רק על מה שנשאל. משפט נכון ממקום אחר בקטע לא מקבל את הנקודות.",
+            "weight": 0.55,
+            "practice": "en-e-read"
+          },
+          {
+            "id": "en-e-vocab",
+            "title": "אוצר מילים",
+            "lesson": "הבנק לא נגמר. המשמעות נבדקת גם לבד וגם בתוך משפט.",
+            "weight": 0.45,
+            "practice": "en-e-vocab"
+          }
+        ]
+      },
+      {
+        "id": "en-f",
+        "code": "F",
+        "title": "מודול F · ספרות",
+        "detail": "ציון בית ספרי. 26% מהציון. לוג ודוח, לא תקציר.",
+        "weight": 0.26,
+        "examShare": 1,
+        "sitting": "school",
+        "skills": [
+          {
+            "id": "en-f-lit",
+            "title": "לוג ודוח",
+            "lesson": "סיפור: מעשה וסיבה. שיר: מה הדימוי עושה. דוח: טענה ועוד ראיה.",
+            "weight": 1,
+            "practice": "en-f-lit"
+          }
+        ]
+      },
+      {
+        "id": "en-g",
+        "code": "016582",
+        "title": "מודול G",
+        "detail": "קריאה ארוכה וכתיבה. 27% מהציון.",
+        "weight": 0.27,
+        "examShare": 0.7,
+        "sitting": "cycle",
+        "skills": [
+          {
+            "id": "en-g-read",
+            "title": "קריאה ארוכה",
+            "lesson": "בטקסט ארוך מצטטים את המשפט שעונה, לא משפט יפה אחר.",
+            "weight": 0.6,
+            "practice": "en-g-read"
+          },
+          {
+            "id": "en-g-write",
+            "title": "כתיבה 120–140",
+            "lesson": "הציון עולה על עמדה, שתי סיבות וסיום. אין כאן תיבת הגשה, כי אין בדיקה של חיבור חופשי.",
+            "weight": 0.4,
+            "practice": "en-g-write"
+          }
+        ]
+      },
+      {
+        "id": "en-oral",
+        "code": "COBE",
+        "title": "בעל פה",
+        "detail": "הבנת הנשמע ושיח. 20% מהציון. שאלות סגורות, בלי מחברת.",
+        "weight": 0.2,
+        "examShare": 0.7,
+        "sitting": "cycle",
+        "skills": [
+          {
+            "id": "en-oral-listen",
+            "title": "הבנת הנשמע",
+            "lesson": "בוחרים לפי מה שנאמר. אין מה להגיש בכתב.",
+            "weight": 0.5,
+            "practice": "en-oral-listen"
+          },
+          {
+            "id": "en-oral-talk",
+            "title": "מענה ושאלה",
+            "lesson": "קודם עונים על מה שנשאל, אחר כך פרט או שאלת המשך.",
+            "weight": 0.5,
+            "practice": "en-oral-talk"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "math",
+    "title": "מתמטיקה 5 יחידות",
+    "papers": [
+      {
+        "id": "ma-581",
+        "code": "35571",
+        "title": "שאלון 35571",
+        "detail": "60% מהבחינה. המחולל מייצר תרגיל חדש בכל רמה, כולל שרשרת.",
+        "weight": 0.6,
+        "examShare": 0.7,
+        "sitting": "cycle",
+        "skills": [
+          {
+            "id": "ma-seq",
+            "title": "סדרות",
+            "lesson": "חשבונית: איבר ואז סכום. הנדסית: כופלים, לא מחברים.",
+            "weight": 0.28,
+            "practice": "ma-seq"
+          },
+          {
+            "id": "ma-trig",
+            "title": "טריגונומטריה",
+            "lesson": "קודם יתר וניצב, אחר כך היחס. פיתגורס לפני מספר.",
+            "weight": 0.28,
+            "practice": "ma-trig"
+          },
+          {
+            "id": "ma-quad",
+            "title": "פרבולה",
+            "lesson": "קודקוד מהכתיב, שורשים מסכום ומכפלה.",
+            "weight": 0.24,
+            "practice": "ma-quad"
+          },
+          {
+            "id": "ma-cap-581",
+            "title": "שאלה מורכבת",
+            "lesson": "איבר מהסדרה הופך למקדם, ורק אז גוזרים. זה התרגיל שמכסה את החומר יחד.",
+            "weight": 0.2,
+            "practice": "ma-cap-581"
+          }
+        ]
+      },
+      {
+        "id": "ma-582",
+        "code": "35572",
+        "title": "שאלון 35572",
+        "detail": "40% מהבחינה. נגזרת, אינטגרל, חזקה והסתברות.",
+        "weight": 0.4,
+        "examShare": 0.7,
+        "sitting": "cycle",
+        "skills": [
+          {
+            "id": "ma-deriv",
+            "title": "נגזרת",
+            "lesson": "שיפוע הוא הנגזרת, לא ערך הפונקציה.",
+            "weight": 0.26,
+            "practice": "ma-deriv"
+          },
+          {
+            "id": "ma-int",
+            "title": "אינטגרל",
+            "lesson": "קודם פונקציה קדומה, אחר כך הצבה בגבולות.",
+            "weight": 0.22,
+            "practice": "ma-int"
+          },
+          {
+            "id": "ma-exp",
+            "title": "חזקה ולוגריתם",
+            "lesson": "הלוגריתם שואל לאיזו חזקה. גידול הוא כפל, לא חיבור.",
+            "weight": 0.18,
+            "practice": "ma-exp"
+          },
+          {
+            "id": "ma-prob",
+            "title": "הסתברות",
+            "lesson": "מתאימים חלקי כל המקרים. בלי החזרה המונה קטן.",
+            "weight": 0.16,
+            "practice": "ma-prob"
+          },
+          {
+            "id": "ma-cap-582",
+            "title": "שאלה מורכבת",
+            "lesson": "שרשרת של שני נושאים מהשאלון, עם פתרון מלא של שני הצעדים.",
+            "weight": 0.18,
+            "practice": "ma-cap-582"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "physics",
+    "title": "פיזיקה 5 יחידות",
+    "papers": [
+      {
+        "id": "ph-mech",
+        "code": "036361",
+        "title": "מכניקה",
+        "detail": "30% מהציון. קודם הנוסחה שמתאימה לנתונים.",
+        "weight": 0.3,
+        "examShare": 0.7,
+        "sitting": "cycle",
+        "skills": [
+          {
+            "id": "ph-kin",
+            "title": "תנועה",
+            "lesson": "בלי תאוצה: דרך היא מהירות כפול זמן. עם תאוצה ממנוחה חסר החצי.",
+            "weight": 0.34,
+            "practice": "ph-kin"
+          },
+          {
+            "id": "ph-newton",
+            "title": "כוח",
+            "lesson": "השקול שווה מסה כפול תאוצה. כוחות הפוכים מחסרים.",
+            "weight": 0.33,
+            "practice": "ph-newton"
+          },
+          {
+            "id": "ph-energy",
+            "title": "אנרגיה",
+            "lesson": "גובה הופך למהירות בלי חיכוך. המסה מצטמצמת.",
+            "weight": 0.33,
+            "practice": "ph-energy"
+          }
+        ]
+      },
+      {
+        "id": "ph-elec",
+        "code": "036371",
+        "title": "חשמל",
+        "detail": "30% מהציון.",
+        "weight": 0.3,
+        "examShare": 0.7,
+        "sitting": "cycle",
+        "skills": [
+          {
+            "id": "ph-ohm",
+            "title": "חוק אום",
+            "lesson": "מתח חלקי התנגדות הוא הזרם.",
+            "weight": 0.5,
+            "practice": "ph-ohm"
+          },
+          {
+            "id": "ph-circuit",
+            "title": "טור ומקביל",
+            "lesson": "בטור הזרם זהה וההתנגדויות נסכמות. במקביל הנוסחה אחרת.",
+            "weight": 0.5,
+            "practice": "ph-circuit"
+          }
+        ]
+      },
+      {
+        "id": "ph-rad",
+        "code": "קרינה",
+        "title": "קרינה וחומר",
+        "detail": "20% מהציון.",
+        "weight": 0.2,
+        "examShare": 0.7,
+        "sitting": "cycle",
+        "skills": [
+          {
+            "id": "ph-photon",
+            "title": "פוטון",
+            "lesson": "האנרגיה תלויה בתדירות. עוצמה משנה את מספר הפוטונים.",
+            "weight": 0.55,
+            "practice": "ph-photon"
+          },
+          {
+            "id": "ph-atom",
+            "title": "רמות באטום",
+            "lesson": "ירידה פולטת. עלייה בולעת, ורק אם האנרגיה שווה להפרש.",
+            "weight": 0.45,
+            "practice": "ph-atom"
+          }
+        ]
+      },
+      {
+        "id": "ph-lab",
+        "code": "מעבדה",
+        "title": "מעבדה וחקר",
+        "detail": "20% מהציון. נמדד איך מודדים ומסיקים.",
+        "weight": 0.2,
+        "examShare": 1,
+        "sitting": "school",
+        "skills": [
+          {
+            "id": "ph-lab",
+            "title": "מדידה וגרף",
+            "lesson": "מספר, יחידה, חזרה, ואז שיפוע כהפרש חלקי הפרש.",
+            "weight": 0.55,
+            "practice": "ph-lab"
+          },
+          {
+            "id": "ph-cap",
+            "title": "שרשרת",
+            "lesson": "כוח נותן תאוצה, והתאוצה נותנת דרך. לא מדלגים.",
+            "weight": 0.45,
+            "practice": "ph-cap"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "arabic",
+    "title": "ערבית 5 יחידות",
+    "papers": [
+      {
+        "id": "ar-1",
+        "code": "יחידה 1",
+        "title": "שאלון בסיס",
+        "detail": "20% מהציון. אוצר וכתב.",
+        "weight": 0.2,
+        "examShare": 0.7,
+        "sitting": "cycle",
+        "skills": [
+          {
+            "id": "ar-vocab-1",
+            "title": "אוצר בסיס",
+            "lesson": "מילים ראשונות, לא רשימה סגורה. כל תרגיל נדגם מהבנק.",
+            "weight": 1,
+            "practice": "ar-vocab-1"
+          }
+        ]
+      },
+      {
+        "id": "ar-3",
+        "code": "השלמה ל-3",
+        "title": "השלמה לשלוש יחידות",
+        "detail": "40% מהציון. פועל, התאמה ואוצר.",
+        "weight": 0.4,
+        "examShare": 0.7,
+        "sitting": "cycle",
+        "skills": [
+          {
+            "id": "ar-vocab-3",
+            "title": "אוצר",
+            "lesson": "מילות קישור וזמן, מתוך הבנק.",
+            "weight": 0.3,
+            "practice": "ar-vocab-3"
+          },
+          {
+            "id": "ar-verb",
+            "title": "פועל",
+            "lesson": "עבר, הווה, וגוף היא. הטבלה קבועה, התרגיל משתנה.",
+            "weight": 0.4,
+            "practice": "ar-verb"
+          },
+          {
+            "id": "ar-agree",
+            "title": "התאמת תואר",
+            "lesson": "התואר אחרי השם ומתאים לו.",
+            "weight": 0.3,
+            "practice": "ar-agree"
+          }
+        ]
+      },
+      {
+        "id": "ar-5",
+        "code": "השלמה ל-5",
+        "title": "השלמה לחמש יחידות",
+        "detail": "40% מהציון. קריאה, עיתונות ואוצר גבוה.",
+        "weight": 0.4,
+        "examShare": 0.7,
+        "sitting": "cycle",
+        "skills": [
+          {
+            "id": "ar-read",
+            "title": "הבנת הנקרא",
+            "lesson": "הנקודות הגדולות בשאלון. עונים מתוך הקטע.",
+            "weight": 0.45,
+            "practice": "ar-read"
+          },
+          {
+            "id": "ar-press",
+            "title": "לשון העיתונות",
+            "lesson": "כותרת מדווחת על אירוע. מילת דיווח מצמידה מקור.",
+            "weight": 0.25,
+            "practice": "ar-press"
+          },
+          {
+            "id": "ar-vocab-5",
+            "title": "אוצר השאלון",
+            "lesson": "מילים שמופיעות בקטע עיתונאי, מהבנק המלא.",
+            "weight": 0.3,
+            "practice": "ar-vocab-5"
+          }
+        ]
+      }
+    ]
+  }
+]

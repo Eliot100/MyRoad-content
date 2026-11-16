@@ -1,0 +1,562 @@
+[
+  {
+    "id": "e1",
+    "word": "arrive",
+    "he": "להגיע",
+    "level": 1,
+    "topic": "daily"
+  },
+  {
+    "id": "e2",
+    "word": "borrow",
+    "he": "לשאול (חפץ)",
+    "level": 1,
+    "topic": "daily"
+  },
+  {
+    "id": "e3",
+    "word": "choose",
+    "he": "לבחור",
+    "level": 1,
+    "topic": "daily"
+  },
+  {
+    "id": "e4",
+    "word": "dangerous",
+    "he": "מסוכן",
+    "level": 1,
+    "topic": "daily"
+  },
+  {
+    "id": "e5",
+    "word": "empty",
+    "he": "ריק",
+    "level": 1,
+    "topic": "daily"
+  },
+  {
+    "id": "e6",
+    "word": "famous",
+    "he": "מפורסם",
+    "level": 1,
+    "topic": "people"
+  },
+  {
+    "id": "e7",
+    "word": "happen",
+    "he": "לקרות",
+    "level": 1,
+    "topic": "daily"
+  },
+  {
+    "id": "e8",
+    "word": "invite",
+    "he": "להזמין",
+    "level": 1,
+    "topic": "people"
+  },
+  {
+    "id": "e9",
+    "word": "journey",
+    "he": "מסע",
+    "level": 1,
+    "topic": "daily"
+  },
+  {
+    "id": "e10",
+    "word": "local",
+    "he": "מקומי",
+    "level": 1,
+    "topic": "places"
+  },
+  {
+    "id": "e11",
+    "word": "noise",
+    "he": "רעש",
+    "level": 1,
+    "topic": "daily"
+  },
+  {
+    "id": "e12",
+    "word": "offer",
+    "he": "להציע",
+    "level": 1,
+    "topic": "people"
+  },
+  {
+    "id": "e13",
+    "word": "prepare",
+    "he": "להכין",
+    "level": 1,
+    "topic": "school"
+  },
+  {
+    "id": "e14",
+    "word": "quiet",
+    "he": "שקט",
+    "level": 1,
+    "topic": "daily"
+  },
+  {
+    "id": "e15",
+    "word": "repair",
+    "he": "לתקן",
+    "level": 1,
+    "topic": "daily"
+  },
+  {
+    "id": "e16",
+    "word": "similar",
+    "he": "דומה",
+    "level": 2,
+    "topic": "academic"
+  },
+  {
+    "id": "e17",
+    "word": "avoid",
+    "he": "להימנע",
+    "level": 2,
+    "topic": "actions"
+  },
+  {
+    "id": "e18",
+    "word": "benefit",
+    "he": "תועלת",
+    "level": 2,
+    "topic": "academic"
+  },
+  {
+    "id": "e19",
+    "word": "cause",
+    "he": "סיבה",
+    "level": 2,
+    "topic": "academic"
+  },
+  {
+    "id": "e20",
+    "word": "damage",
+    "he": "נזק",
+    "level": 2,
+    "topic": "science"
+  },
+  {
+    "id": "e21",
+    "word": "decrease",
+    "he": "לרדת",
+    "level": 2,
+    "topic": "science"
+  },
+  {
+    "id": "e22",
+    "word": "discover",
+    "he": "לגלות",
+    "level": 2,
+    "topic": "science"
+  },
+  {
+    "id": "e23",
+    "word": "effort",
+    "he": "מאמץ",
+    "level": 2,
+    "topic": "school"
+  },
+  {
+    "id": "e24",
+    "word": "except",
+    "he": "חוץ מ",
+    "level": 2,
+    "topic": "academic"
+  },
+  {
+    "id": "e25",
+    "word": "increase",
+    "he": "לעלות",
+    "level": 2,
+    "topic": "science"
+  },
+  {
+    "id": "e26",
+    "word": "mention",
+    "he": "להזכיר",
+    "level": 2,
+    "topic": "academic"
+  },
+  {
+    "id": "e27",
+    "word": "protect",
+    "he": "להגן",
+    "level": 2,
+    "topic": "science"
+  },
+  {
+    "id": "e28",
+    "word": "reduce",
+    "he": "להפחית",
+    "level": 2,
+    "topic": "science"
+  },
+  {
+    "id": "e29",
+    "word": "require",
+    "he": "לדרוש",
+    "level": 2,
+    "topic": "academic"
+  },
+  {
+    "id": "e30",
+    "word": "result",
+    "he": "תוצאה",
+    "level": 2,
+    "topic": "academic"
+  },
+  {
+    "id": "e31",
+    "word": "ancient",
+    "he": "עתיק",
+    "level": 3,
+    "topic": "culture"
+  },
+  {
+    "id": "e32",
+    "word": "approach",
+    "he": "גישה",
+    "level": 3,
+    "topic": "academic"
+  },
+  {
+    "id": "e33",
+    "word": "assume",
+    "he": "להניח",
+    "level": 3,
+    "topic": "academic"
+  },
+  {
+    "id": "e34",
+    "word": "available",
+    "he": "זמין",
+    "level": 3,
+    "topic": "daily"
+  },
+  {
+    "id": "e35",
+    "word": "aware",
+    "he": "מודע",
+    "level": 3,
+    "topic": "people"
+  },
+  {
+    "id": "e36",
+    "word": "community",
+    "he": "קהילה",
+    "level": 3,
+    "topic": "society"
+  },
+  {
+    "id": "e37",
+    "word": "compare",
+    "he": "להשוות",
+    "level": 3,
+    "topic": "academic"
+  },
+  {
+    "id": "e38",
+    "word": "consider",
+    "he": "לשקול",
+    "level": 3,
+    "topic": "academic"
+  },
+  {
+    "id": "e39",
+    "word": "convince",
+    "he": "לשכנע",
+    "level": 3,
+    "topic": "people"
+  },
+  {
+    "id": "e40",
+    "word": "despite",
+    "he": "למרות",
+    "level": 3,
+    "topic": "academic"
+  },
+  {
+    "id": "e41",
+    "word": "evidence",
+    "he": "ראיה",
+    "level": 3,
+    "topic": "academic"
+  },
+  {
+    "id": "e42",
+    "word": "experience",
+    "he": "ניסיון",
+    "level": 3,
+    "topic": "people"
+  },
+  {
+    "id": "e43",
+    "word": "influence",
+    "he": "השפעה",
+    "level": 3,
+    "topic": "society"
+  },
+  {
+    "id": "e44",
+    "word": "prevent",
+    "he": "למנוע",
+    "level": 3,
+    "topic": "science"
+  },
+  {
+    "id": "e45",
+    "word": "provide",
+    "he": "לספק",
+    "level": 3,
+    "topic": "academic"
+  },
+  {
+    "id": "e46",
+    "word": "achieve",
+    "he": "להשיג",
+    "level": 4,
+    "topic": "academic"
+  },
+  {
+    "id": "e47",
+    "word": "affect",
+    "he": "להשפיע",
+    "level": 4,
+    "topic": "academic"
+  },
+  {
+    "id": "e48",
+    "word": "consequence",
+    "he": "תוצאה (של מעשה)",
+    "level": 4,
+    "topic": "academic"
+  },
+  {
+    "id": "e49",
+    "word": "contribute",
+    "he": "לתרום",
+    "level": 4,
+    "topic": "society"
+  },
+  {
+    "id": "e50",
+    "word": "decline",
+    "he": "ירידה / לסרב",
+    "level": 4,
+    "topic": "academic"
+  },
+  {
+    "id": "e51",
+    "word": "demonstrate",
+    "he": "להדגים",
+    "level": 4,
+    "topic": "academic"
+  },
+  {
+    "id": "e52",
+    "word": "establish",
+    "he": "לבסס",
+    "level": 4,
+    "topic": "academic"
+  },
+  {
+    "id": "e53",
+    "word": "examine",
+    "he": "לבחון",
+    "level": 4,
+    "topic": "academic"
+  },
+  {
+    "id": "e54",
+    "word": "factor",
+    "he": "גורם",
+    "level": 4,
+    "topic": "academic"
+  },
+  {
+    "id": "e55",
+    "word": "identify",
+    "he": "לזהות",
+    "level": 4,
+    "topic": "academic"
+  },
+  {
+    "id": "e56",
+    "word": "impact",
+    "he": "השפעה חזקה",
+    "level": 4,
+    "topic": "society"
+  },
+  {
+    "id": "e57",
+    "word": "indicate",
+    "he": "להצביע על",
+    "level": 4,
+    "topic": "academic"
+  },
+  {
+    "id": "e58",
+    "word": "maintain",
+    "he": "לשמור על",
+    "level": 4,
+    "topic": "academic"
+  },
+  {
+    "id": "e59",
+    "word": "occur",
+    "he": "להתרחש",
+    "level": 4,
+    "topic": "academic"
+  },
+  {
+    "id": "e60",
+    "word": "significant",
+    "he": "משמעותי",
+    "level": 4,
+    "topic": "academic"
+  },
+  {
+    "id": "e61",
+    "word": "circumstance",
+    "he": "נסיבות",
+    "level": 5,
+    "topic": "academic"
+  },
+  {
+    "id": "e62",
+    "word": "controversial",
+    "he": "שנוי במחלוקת",
+    "level": 5,
+    "topic": "society"
+  },
+  {
+    "id": "e63",
+    "word": "emphasize",
+    "he": "להדגיש",
+    "level": 5,
+    "topic": "academic"
+  },
+  {
+    "id": "e64",
+    "word": "hypothesis",
+    "he": "השערה",
+    "level": 5,
+    "topic": "science"
+  },
+  {
+    "id": "e65",
+    "word": "implication",
+    "he": "השלכה",
+    "level": 5,
+    "topic": "academic"
+  },
+  {
+    "id": "e66",
+    "word": "inevitable",
+    "he": "בלתי נמנע",
+    "level": 5,
+    "topic": "academic"
+  },
+  {
+    "id": "e67",
+    "word": "interpret",
+    "he": "לפרש",
+    "level": 5,
+    "topic": "academic"
+  },
+  {
+    "id": "e68",
+    "word": "justify",
+    "he": "להצדיק",
+    "level": 5,
+    "topic": "academic"
+  },
+  {
+    "id": "e69",
+    "word": "perspective",
+    "he": "נקודת מבט",
+    "level": 5,
+    "topic": "academic"
+  },
+  {
+    "id": "e70",
+    "word": "reluctant",
+    "he": "מסתייג",
+    "level": 5,
+    "topic": "people"
+  },
+  {
+    "id": "e71",
+    "word": "subsequent",
+    "he": "שאחרי",
+    "level": 5,
+    "topic": "academic"
+  },
+  {
+    "id": "e72",
+    "word": "undermine",
+    "he": "לערער",
+    "level": 5,
+    "topic": "academic"
+  },
+  {
+    "id": "e73",
+    "word": "vague",
+    "he": "מעורפל",
+    "level": 5,
+    "topic": "academic"
+  },
+  {
+    "id": "e74",
+    "word": "submit",
+    "he": "להגיש",
+    "level": 3,
+    "topic": "school"
+  },
+  {
+    "id": "e75",
+    "word": "purpose",
+    "he": "מטרה",
+    "level": 3,
+    "topic": "academic"
+  },
+  {
+    "id": "e76",
+    "word": "contrast",
+    "he": "ניגוד",
+    "level": 4,
+    "topic": "academic"
+  },
+  {
+    "id": "e77",
+    "word": "reliable",
+    "he": "אמין",
+    "level": 4,
+    "topic": "academic"
+  },
+  {
+    "id": "e78",
+    "word": "sufficient",
+    "he": "מספיק",
+    "level": 5,
+    "topic": "academic"
+  },
+  {
+    "id": "e79",
+    "word": "bias",
+    "he": "הטיה",
+    "level": 5,
+    "topic": "society"
+  },
+  {
+    "id": "e80",
+    "word": "literal",
+    "he": "מילולי",
+    "level": 5,
+    "topic": "academic"
+  }
+]

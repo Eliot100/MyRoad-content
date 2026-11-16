@@ -1,0 +1,450 @@
+[
+  {
+    "id": "a1",
+    "ar": "كتاب",
+    "he": "ספר",
+    "level": 1,
+    "topic": "objects"
+  },
+  {
+    "id": "a2",
+    "ar": "بيت",
+    "he": "בית",
+    "level": 1,
+    "topic": "places"
+  },
+  {
+    "id": "a3",
+    "ar": "ماء",
+    "he": "מים",
+    "level": 1,
+    "topic": "objects"
+  },
+  {
+    "id": "a4",
+    "ar": "ولد",
+    "he": "ילד",
+    "level": 1,
+    "topic": "people"
+  },
+  {
+    "id": "a5",
+    "ar": "بنت",
+    "he": "ילדה",
+    "level": 1,
+    "topic": "people"
+  },
+  {
+    "id": "a6",
+    "ar": "مدرسة",
+    "he": "בית ספר",
+    "level": 1,
+    "topic": "places"
+  },
+  {
+    "id": "a7",
+    "ar": "يوم",
+    "he": "יום",
+    "level": 1,
+    "topic": "time"
+  },
+  {
+    "id": "a8",
+    "ar": "ليل",
+    "he": "לילה",
+    "level": 1,
+    "topic": "time"
+  },
+  {
+    "id": "a9",
+    "ar": "كبير",
+    "he": "גדול",
+    "level": 1,
+    "topic": "describe"
+  },
+  {
+    "id": "a10",
+    "ar": "صغير",
+    "he": "קטן",
+    "level": 1,
+    "topic": "describe"
+  },
+  {
+    "id": "a11",
+    "ar": "جديد",
+    "he": "חדש",
+    "level": 1,
+    "topic": "describe"
+  },
+  {
+    "id": "a12",
+    "ar": "قديم",
+    "he": "ישן",
+    "level": 1,
+    "topic": "describe"
+  },
+  {
+    "id": "a13",
+    "ar": "أم",
+    "he": "אם",
+    "level": 1,
+    "topic": "people"
+  },
+  {
+    "id": "a14",
+    "ar": "أب",
+    "he": "אב",
+    "level": 1,
+    "topic": "people"
+  },
+  {
+    "id": "a15",
+    "ar": "صديق",
+    "he": "חבר",
+    "level": 1,
+    "topic": "people"
+  },
+  {
+    "id": "a16",
+    "ar": "مدينة",
+    "he": "עיר",
+    "level": 2,
+    "topic": "places"
+  },
+  {
+    "id": "a17",
+    "ar": "شارع",
+    "he": "רחוב",
+    "level": 2,
+    "topic": "places"
+  },
+  {
+    "id": "a18",
+    "ar": "سوق",
+    "he": "שוק",
+    "level": 2,
+    "topic": "places"
+  },
+  {
+    "id": "a19",
+    "ar": "طعام",
+    "he": "אוכל",
+    "level": 2,
+    "topic": "objects"
+  },
+  {
+    "id": "a20",
+    "ar": "وقت",
+    "he": "זמן",
+    "level": 2,
+    "topic": "time"
+  },
+  {
+    "id": "a21",
+    "ar": "سؤال",
+    "he": "שאלה",
+    "level": 2,
+    "topic": "school"
+  },
+  {
+    "id": "a22",
+    "ar": "جواب",
+    "he": "תשובה",
+    "level": 2,
+    "topic": "school"
+  },
+  {
+    "id": "a23",
+    "ar": "قصة",
+    "he": "סיפור",
+    "level": 2,
+    "topic": "school"
+  },
+  {
+    "id": "a24",
+    "ar": "لغة",
+    "he": "שפה",
+    "level": 2,
+    "topic": "school"
+  },
+  {
+    "id": "a25",
+    "ar": "بسبب",
+    "he": "בגלל",
+    "level": 2,
+    "topic": "link"
+  },
+  {
+    "id": "a26",
+    "ar": "لكن",
+    "he": "אבל",
+    "level": 2,
+    "topic": "link"
+  },
+  {
+    "id": "a27",
+    "ar": "ثم",
+    "he": "אחר כך",
+    "level": 2,
+    "topic": "link"
+  },
+  {
+    "id": "a28",
+    "ar": "قبل",
+    "he": "לפני",
+    "level": 2,
+    "topic": "time"
+  },
+  {
+    "id": "a29",
+    "ar": "بعد",
+    "he": "אחרי",
+    "level": 2,
+    "topic": "time"
+  },
+  {
+    "id": "a30",
+    "ar": "كثير",
+    "he": "הרבה",
+    "level": 2,
+    "topic": "describe"
+  },
+  {
+    "id": "a31",
+    "ar": "عمل",
+    "he": "עבודה / מעשה",
+    "level": 3,
+    "topic": "society"
+  },
+  {
+    "id": "a32",
+    "ar": "مشكلة",
+    "he": "בעיה",
+    "level": 3,
+    "topic": "society"
+  },
+  {
+    "id": "a33",
+    "ar": "حل",
+    "he": "פתרון",
+    "level": 3,
+    "topic": "society"
+  },
+  {
+    "id": "a34",
+    "ar": "خبر",
+    "he": "ידיעה",
+    "level": 3,
+    "topic": "press"
+  },
+  {
+    "id": "a35",
+    "ar": "صحيفة",
+    "he": "עיתון",
+    "level": 3,
+    "topic": "press"
+  },
+  {
+    "id": "a36",
+    "ar": "عنوان",
+    "he": "כותרת",
+    "level": 3,
+    "topic": "press"
+  },
+  {
+    "id": "a37",
+    "ar": "حدث",
+    "he": "אירוע",
+    "level": 3,
+    "topic": "press"
+  },
+  {
+    "id": "a38",
+    "ar": "سبب",
+    "he": "סיבה",
+    "level": 3,
+    "topic": "link"
+  },
+  {
+    "id": "a39",
+    "ar": "نتيجة",
+    "he": "תוצאה",
+    "level": 3,
+    "topic": "link"
+  },
+  {
+    "id": "a40",
+    "ar": "رأي",
+    "he": "דעה",
+    "level": 3,
+    "topic": "press"
+  },
+  {
+    "id": "a41",
+    "ar": "جملة",
+    "he": "משפט",
+    "level": 3,
+    "topic": "grammar"
+  },
+  {
+    "id": "a42",
+    "ar": "فعل",
+    "he": "פועל",
+    "level": 3,
+    "topic": "grammar"
+  },
+  {
+    "id": "a43",
+    "ar": "اسم",
+    "he": "שם עצם",
+    "level": 3,
+    "topic": "grammar"
+  },
+  {
+    "id": "a44",
+    "ar": "صفة",
+    "he": "תואר",
+    "level": 3,
+    "topic": "grammar"
+  },
+  {
+    "id": "a45",
+    "ar": "جمهور",
+    "he": "קהל",
+    "level": 4,
+    "topic": "press"
+  },
+  {
+    "id": "a46",
+    "ar": "مصدر",
+    "he": "מקור",
+    "level": 4,
+    "topic": "press"
+  },
+  {
+    "id": "a47",
+    "ar": "تقرير",
+    "he": "דיווח",
+    "level": 4,
+    "topic": "press"
+  },
+  {
+    "id": "a48",
+    "ar": "قرار",
+    "he": "החלטה",
+    "level": 4,
+    "topic": "society"
+  },
+  {
+    "id": "a49",
+    "ar": "تأثير",
+    "he": "השפעה",
+    "level": 4,
+    "topic": "society"
+  },
+  {
+    "id": "a50",
+    "ar": "سكان",
+    "he": "תושבים",
+    "level": 4,
+    "topic": "society"
+  },
+  {
+    "id": "a51",
+    "ar": "ثلج",
+    "he": "שלג",
+    "level": 2,
+    "topic": "nature"
+  },
+  {
+    "id": "a52",
+    "ar": "جسر",
+    "he": "גשר",
+    "level": 3,
+    "topic": "places"
+  },
+  {
+    "id": "a53",
+    "ar": "حكومة",
+    "he": "ממשלה",
+    "level": 4,
+    "topic": "society"
+  },
+  {
+    "id": "a54",
+    "ar": "تعليم",
+    "he": "חינוך",
+    "level": 4,
+    "topic": "school"
+  },
+  {
+    "id": "a55",
+    "ar": "عبارة",
+    "he": "ביטוי",
+    "level": 4,
+    "topic": "grammar"
+  },
+  {
+    "id": "a56",
+    "ar": "وفق",
+    "he": "לפי",
+    "level": 5,
+    "topic": "press"
+  },
+  {
+    "id": "a57",
+    "ar": "أشار",
+    "he": "ציין",
+    "level": 5,
+    "topic": "press"
+  },
+  {
+    "id": "a58",
+    "ar": "أوضح",
+    "he": "הבהיר",
+    "level": 5,
+    "topic": "press"
+  },
+  {
+    "id": "a59",
+    "ar": "رغم",
+    "he": "למרות",
+    "level": 5,
+    "topic": "link"
+  },
+  {
+    "id": "a60",
+    "ar": "لذلك",
+    "he": "לכן",
+    "level": 4,
+    "topic": "link"
+  },
+  {
+    "id": "a61",
+    "ar": "مضمون",
+    "he": "תוכן",
+    "level": 5,
+    "topic": "school"
+  },
+  {
+    "id": "a62",
+    "ar": "فقرة",
+    "he": "פסקה",
+    "level": 4,
+    "topic": "school"
+  },
+  {
+    "id": "a63",
+    "ar": "ترجمة",
+    "he": "תרגום",
+    "level": 3,
+    "topic": "school"
+  },
+  {
+    "id": "a64",
+    "ar": "معنى",
+    "he": "משמעות",
+    "level": 3,
+    "topic": "grammar"
+  }
+]

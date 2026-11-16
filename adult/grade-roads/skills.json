@@ -1,0 +1,1450 @@
+[
+  {
+    "id": "en-e-read",
+    "title": "קריאה",
+    "kind": "generator",
+    "target": 24,
+    "topics": [
+      {
+        "id": "cause",
+        "title": "סיבה מפורשת"
+      },
+      {
+        "id": "pronoun",
+        "title": "כינוי"
+      },
+      {
+        "id": "not-the-distractor",
+        "title": "פרט שלא נשאל"
+      },
+      {
+        "id": "inference",
+        "title": "היסק"
+      }
+    ],
+    "levels": [
+      {
+        "level": 1,
+        "teaches": "צעד אחד, מספרים נוחים"
+      },
+      {
+        "level": 2,
+        "teaches": "אותו נושא, בלי רמז מיותר"
+      },
+      {
+        "level": 3,
+        "teaches": "המהלך שהשאלון באמת נותן עליו נקודות"
+      },
+      {
+        "level": 4,
+        "teaches": "מסיח שנראה נכון"
+      },
+      {
+        "level": 5,
+        "teaches": "שרשרת: שני צעדים מהחומר"
+      }
+    ]
+  },
+  {
+    "id": "en-e-vocab",
+    "title": "אוצר מילים",
+    "kind": "vocab",
+    "target": 48,
+    "topics": [
+      {
+        "id": "daily",
+        "title": "יומיום"
+      },
+      {
+        "id": "people",
+        "title": "אנשים ופעולות"
+      },
+      {
+        "id": "school",
+        "title": "לימודים"
+      },
+      {
+        "id": "places",
+        "title": "מקום"
+      },
+      {
+        "id": "science",
+        "title": "סיבה ותוצאה"
+      },
+      {
+        "id": "academic",
+        "title": "שפת שאלון"
+      },
+      {
+        "id": "society",
+        "title": "חברה"
+      },
+      {
+        "id": "culture",
+        "title": "תרבות"
+      }
+    ],
+    "levels": [
+      {
+        "level": 1,
+        "teaches": "צעד אחד, מספרים נוחים"
+      },
+      {
+        "level": 2,
+        "teaches": "אותו נושא, בלי רמז מיותר"
+      },
+      {
+        "level": 3,
+        "teaches": "המהלך שהשאלון באמת נותן עליו נקודות"
+      },
+      {
+        "level": 4,
+        "teaches": "מסיח שנראה נכון"
+      },
+      {
+        "level": 5,
+        "teaches": "שרשרת: שני צעדים מהחומר"
+      }
+    ]
+  },
+  {
+    "id": "en-f-lit",
+    "title": "ספרות",
+    "kind": "generator",
+    "target": 20,
+    "topics": [
+      {
+        "id": "story-log",
+        "title": "לוג סיפור"
+      },
+      {
+        "id": "poem",
+        "title": "לוג שיר"
+      },
+      {
+        "id": "report",
+        "title": "דוח קריאה"
+      }
+    ],
+    "levels": [
+      {
+        "level": 1,
+        "teaches": "צעד אחד, מספרים נוחים"
+      },
+      {
+        "level": 2,
+        "teaches": "אותו נושא, בלי רמז מיותר"
+      },
+      {
+        "level": 3,
+        "teaches": "המהלך שהשאלון באמת נותן עליו נקודות"
+      },
+      {
+        "level": 4,
+        "teaches": "מסיח שנראה נכון"
+      },
+      {
+        "level": 5,
+        "teaches": "שרשרת: שני צעדים מהחומר"
+      }
+    ]
+  },
+  {
+    "id": "en-g-read",
+    "title": "קריאה ארוכה",
+    "kind": "generator",
+    "target": 24,
+    "topics": [
+      {
+        "id": "two-paragraphs",
+        "title": "שתי פסקאות"
+      },
+      {
+        "id": "writer-view",
+        "title": "עמדת כותב"
+      },
+      {
+        "id": "evidence",
+        "title": "ראיה"
+      },
+      {
+        "id": "purpose",
+        "title": "תפקיד משפט"
+      }
+    ],
+    "levels": [
+      {
+        "level": 1,
+        "teaches": "צעד אחד, מספרים נוחים"
+      },
+      {
+        "level": 2,
+        "teaches": "אותו נושא, בלי רמז מיותר"
+      },
+      {
+        "level": 3,
+        "teaches": "המהלך שהשאלון באמת נותן עליו נקודות"
+      },
+      {
+        "level": 4,
+        "teaches": "מסיח שנראה נכון"
+      },
+      {
+        "level": 5,
+        "teaches": "שרשרת: שני צעדים מהחומר"
+      }
+    ]
+  },
+  {
+    "id": "en-g-write",
+    "title": "כתיבה",
+    "kind": "generator",
+    "target": 20,
+    "topics": [
+      {
+        "id": "task",
+        "title": "מענה למשימה"
+      },
+      {
+        "id": "reasons",
+        "title": "שתי סיבות"
+      },
+      {
+        "id": "length",
+        "title": "אורך"
+      },
+      {
+        "id": "link",
+        "title": "קישור"
+      },
+      {
+        "id": "close",
+        "title": "סיום"
+      }
+    ],
+    "levels": [
+      {
+        "level": 1,
+        "teaches": "צעד אחד, מספרים נוחים"
+      },
+      {
+        "level": 2,
+        "teaches": "אותו נושא, בלי רמז מיותר"
+      },
+      {
+        "level": 3,
+        "teaches": "המהלך שהשאלון באמת נותן עליו נקודות"
+      },
+      {
+        "level": 4,
+        "teaches": "מסיח שנראה נכון"
+      },
+      {
+        "level": 5,
+        "teaches": "שרשרת: שני צעדים מהחומר"
+      }
+    ]
+  },
+  {
+    "id": "en-oral-listen",
+    "title": "הבנת הנשמע",
+    "kind": "generator",
+    "target": 20,
+    "topics": [
+      {
+        "id": "detail",
+        "title": "פרט"
+      },
+      {
+        "id": "plan",
+        "title": "תוכנית"
+      },
+      {
+        "id": "opinion",
+        "title": "עמדה"
+      },
+      {
+        "id": "imply",
+        "title": "רמיזה"
+      },
+      {
+        "id": "speaker-purpose",
+        "title": "כוונת הדובר"
+      }
+    ],
+    "levels": [
+      {
+        "level": 1,
+        "teaches": "צעד אחד, מספרים נוחים"
+      },
+      {
+        "level": 2,
+        "teaches": "אותו נושא, בלי רמז מיותר"
+      },
+      {
+        "level": 3,
+        "teaches": "המהלך שהשאלון באמת נותן עליו נקודות"
+      },
+      {
+        "level": 4,
+        "teaches": "מסיח שנראה נכון"
+      },
+      {
+        "level": 5,
+        "teaches": "שרשרת: שני צעדים מהחומר"
+      }
+    ]
+  },
+  {
+    "id": "en-oral-talk",
+    "title": "שיח",
+    "kind": "generator",
+    "target": 16,
+    "topics": [
+      {
+        "id": "answer",
+        "title": "מענה"
+      },
+      {
+        "id": "on-topic",
+        "title": "על השאלה"
+      },
+      {
+        "id": "detail",
+        "title": "פרט"
+      },
+      {
+        "id": "follow",
+        "title": "שאלת המשך"
+      },
+      {
+        "id": "order",
+        "title": "סדר"
+      }
+    ],
+    "levels": [
+      {
+        "level": 1,
+        "teaches": "צעד אחד, מספרים נוחים"
+      },
+      {
+        "level": 2,
+        "teaches": "אותו נושא, בלי רמז מיותר"
+      },
+      {
+        "level": 3,
+        "teaches": "המהלך שהשאלון באמת נותן עליו נקודות"
+      },
+      {
+        "level": 4,
+        "teaches": "מסיח שנראה נכון"
+      },
+      {
+        "level": 5,
+        "teaches": "שרשרת: שני צעדים מהחומר"
+      }
+    ]
+  },
+  {
+    "id": "ma-seq",
+    "title": "סדרות",
+    "kind": "generator",
+    "target": 30,
+    "topics": [
+      {
+        "id": "arith-term",
+        "title": "איבר חשבוני"
+      },
+      {
+        "id": "arith-sum",
+        "title": "סכום"
+      },
+      {
+        "id": "geom-term",
+        "title": "איבר הנדסי"
+      },
+      {
+        "id": "arith-two-step",
+        "title": "שני צעדים"
+      }
+    ],
+    "levels": [
+      {
+        "level": 1,
+        "teaches": "צעד אחד, מספרים נוחים"
+      },
+      {
+        "level": 2,
+        "teaches": "אותו נושא, בלי רמז מיותר"
+      },
+      {
+        "level": 3,
+        "teaches": "המהלך שהשאלון באמת נותן עליו נקודות"
+      },
+      {
+        "level": 4,
+        "teaches": "מסיח שנראה נכון"
+      },
+      {
+        "level": 5,
+        "teaches": "שרשרת: שני צעדים מהחומר"
+      }
+    ]
+  },
+  {
+    "id": "ma-trig",
+    "title": "טריגונומטריה",
+    "kind": "generator",
+    "target": 30,
+    "topics": [
+      {
+        "id": "pythagoras",
+        "title": "פיתגורס"
+      },
+      {
+        "id": "sin-def",
+        "title": "סינוס"
+      },
+      {
+        "id": "special-angles",
+        "title": "זוויות מיוחדות"
+      },
+      {
+        "id": "trig-two-step",
+        "title": "שני צעדים"
+      }
+    ],
+    "levels": [
+      {
+        "level": 1,
+        "teaches": "צעד אחד, מספרים נוחים"
+      },
+      {
+        "level": 2,
+        "teaches": "אותו נושא, בלי רמז מיותר"
+      },
+      {
+        "level": 3,
+        "teaches": "המהלך שהשאלון באמת נותן עליו נקודות"
+      },
+      {
+        "level": 4,
+        "teaches": "מסיח שנראה נכון"
+      },
+      {
+        "level": 5,
+        "teaches": "שרשרת: שני צעדים מהחומר"
+      }
+    ]
+  },
+  {
+    "id": "ma-quad",
+    "title": "פרבולה",
+    "kind": "generator",
+    "target": 24,
+    "topics": [
+      {
+        "id": "quad-value",
+        "title": "הצבה"
+      },
+      {
+        "id": "quad-vertex",
+        "title": "קודקוד"
+      },
+      {
+        "id": "quad-roots",
+        "title": "שורשים"
+      }
+    ],
+    "levels": [
+      {
+        "level": 1,
+        "teaches": "צעד אחד, מספרים נוחים"
+      },
+      {
+        "level": 2,
+        "teaches": "אותו נושא, בלי רמז מיותר"
+      },
+      {
+        "level": 3,
+        "teaches": "המהלך שהשאלון באמת נותן עליו נקודות"
+      },
+      {
+        "level": 4,
+        "teaches": "מסיח שנראה נכון"
+      },
+      {
+        "level": 5,
+        "teaches": "שרשרת: שני צעדים מהחומר"
+      }
+    ]
+  },
+  {
+    "id": "ma-deriv",
+    "title": "נגזרת",
+    "kind": "generator",
+    "target": 30,
+    "topics": [
+      {
+        "id": "deriv-point",
+        "title": "שיפוע בנקודה"
+      },
+      {
+        "id": "critical",
+        "title": "קיצון"
+      },
+      {
+        "id": "deriv-roots",
+        "title": "אפסי נגזרת"
+      },
+      {
+        "id": "value-vs-slope",
+        "title": "ערך מול שיפוע"
+      }
+    ],
+    "levels": [
+      {
+        "level": 1,
+        "teaches": "צעד אחד, מספרים נוחים"
+      },
+      {
+        "level": 2,
+        "teaches": "אותו נושא, בלי רמז מיותר"
+      },
+      {
+        "level": 3,
+        "teaches": "המהלך שהשאלון באמת נותן עליו נקודות"
+      },
+      {
+        "level": 4,
+        "teaches": "מסיח שנראה נכון"
+      },
+      {
+        "level": 5,
+        "teaches": "שרשרת: שני צעדים מהחומר"
+      }
+    ]
+  },
+  {
+    "id": "ma-int",
+    "title": "אינטגרל",
+    "kind": "generator",
+    "target": 24,
+    "topics": [
+      {
+        "id": "def-integral",
+        "title": "אינטגרל מסוים"
+      },
+      {
+        "id": "area-motion",
+        "title": "שטח כהעתק"
+      }
+    ],
+    "levels": [
+      {
+        "level": 1,
+        "teaches": "צעד אחד, מספרים נוחים"
+      },
+      {
+        "level": 2,
+        "teaches": "אותו נושא, בלי רמז מיותר"
+      },
+      {
+        "level": 3,
+        "teaches": "המהלך שהשאלון באמת נותן עליו נקודות"
+      },
+      {
+        "level": 4,
+        "teaches": "מסיח שנראה נכון"
+      },
+      {
+        "level": 5,
+        "teaches": "שרשרת: שני צעדים מהחומר"
+      }
+    ]
+  },
+  {
+    "id": "ma-exp",
+    "title": "חזקה ולוג",
+    "kind": "generator",
+    "target": 24,
+    "topics": [
+      {
+        "id": "exp-value",
+        "title": "חזקה"
+      },
+      {
+        "id": "log",
+        "title": "לוגריתם"
+      },
+      {
+        "id": "exp-growth",
+        "title": "גידול"
+      }
+    ],
+    "levels": [
+      {
+        "level": 1,
+        "teaches": "צעד אחד, מספרים נוחים"
+      },
+      {
+        "level": 2,
+        "teaches": "אותו נושא, בלי רמז מיותר"
+      },
+      {
+        "level": 3,
+        "teaches": "המהלך שהשאלון באמת נותן עליו נקודות"
+      },
+      {
+        "level": 4,
+        "teaches": "מסיח שנראה נכון"
+      },
+      {
+        "level": 5,
+        "teaches": "שרשרת: שני צעדים מהחומר"
+      }
+    ]
+  },
+  {
+    "id": "ma-prob",
+    "title": "הסתברות",
+    "kind": "generator",
+    "target": 24,
+    "topics": [
+      {
+        "id": "simple-p",
+        "title": "הסתברות אחידה"
+      },
+      {
+        "id": "no-replace",
+        "title": "בלי החזרה"
+      }
+    ],
+    "levels": [
+      {
+        "level": 1,
+        "teaches": "צעד אחד, מספרים נוחים"
+      },
+      {
+        "level": 2,
+        "teaches": "אותו נושא, בלי רמז מיותר"
+      },
+      {
+        "level": 3,
+        "teaches": "המהלך שהשאלון באמת נותן עליו נקודות"
+      },
+      {
+        "level": 4,
+        "teaches": "מסיח שנראה נכון"
+      },
+      {
+        "level": 5,
+        "teaches": "שרשרת: שני צעדים מהחומר"
+      }
+    ]
+  },
+  {
+    "id": "ma-cap-581",
+    "title": "שאלה מורכבת 581",
+    "kind": "generator",
+    "target": 16,
+    "topics": [
+      {
+        "id": "capstone",
+        "title": "סדרה ואז נגזרת"
+      }
+    ],
+    "levels": [
+      {
+        "level": 1,
+        "teaches": "חימום בסדרה"
+      },
+      {
+        "level": 5,
+        "teaches": "איבר מהסדרה הופך למקדם, ואז שיפוע"
+      }
+    ]
+  },
+  {
+    "id": "ma-cap-582",
+    "title": "שאלה מורכבת 582",
+    "kind": "generator",
+    "target": 16,
+    "topics": [
+      {
+        "id": "capstone",
+        "title": "סדרה ואז נגזרת"
+      },
+      {
+        "id": "value-vs-slope",
+        "title": "ערך מול שיפוע"
+      }
+    ],
+    "levels": [
+      {
+        "level": 1,
+        "teaches": "צעד אחד, מספרים נוחים"
+      },
+      {
+        "level": 2,
+        "teaches": "אותו נושא, בלי רמז מיותר"
+      },
+      {
+        "level": 3,
+        "teaches": "המהלך שהשאלון באמת נותן עליו נקודות"
+      },
+      {
+        "level": 4,
+        "teaches": "מסיח שנראה נכון"
+      },
+      {
+        "level": 5,
+        "teaches": "שרשרת: שני צעדים מהחומר"
+      }
+    ]
+  },
+  {
+    "id": "ph-kin",
+    "title": "תנועה",
+    "kind": "generator",
+    "target": 24,
+    "topics": [
+      {
+        "id": "const-v",
+        "title": "מהירות קבועה"
+      },
+      {
+        "id": "accel-v",
+        "title": "מהירות עם תאוצה"
+      },
+      {
+        "id": "accel-s",
+        "title": "דרך עם תאוצה"
+      }
+    ],
+    "levels": [
+      {
+        "level": 1,
+        "teaches": "צעד אחד, מספרים נוחים"
+      },
+      {
+        "level": 2,
+        "teaches": "אותו נושא, בלי רמז מיותר"
+      },
+      {
+        "level": 3,
+        "teaches": "המהלך שהשאלון באמת נותן עליו נקודות"
+      },
+      {
+        "level": 4,
+        "teaches": "מסיח שנראה נכון"
+      },
+      {
+        "level": 5,
+        "teaches": "שרשרת: שני צעדים מהחומר"
+      }
+    ]
+  },
+  {
+    "id": "ph-newton",
+    "title": "כוחות",
+    "kind": "generator",
+    "target": 24,
+    "topics": [
+      {
+        "id": "f-ma",
+        "title": "החוק השני"
+      },
+      {
+        "id": "net-force",
+        "title": "שקול"
+      }
+    ],
+    "levels": [
+      {
+        "level": 1,
+        "teaches": "צעד אחד, מספרים נוחים"
+      },
+      {
+        "level": 2,
+        "teaches": "אותו נושא, בלי רמז מיותר"
+      },
+      {
+        "level": 3,
+        "teaches": "המהלך שהשאלון באמת נותן עליו נקודות"
+      },
+      {
+        "level": 4,
+        "teaches": "מסיח שנראה נכון"
+      },
+      {
+        "level": 5,
+        "teaches": "שרשרת: שני צעדים מהחומר"
+      }
+    ]
+  },
+  {
+    "id": "ph-energy",
+    "title": "אנרגיה",
+    "kind": "generator",
+    "target": 20,
+    "topics": [
+      {
+        "id": "mgh",
+        "title": "גובה ומהירות"
+      },
+      {
+        "id": "kinetic",
+        "title": "קינטית"
+      }
+    ],
+    "levels": [
+      {
+        "level": 1,
+        "teaches": "צעד אחד, מספרים נוחים"
+      },
+      {
+        "level": 2,
+        "teaches": "אותו נושא, בלי רמז מיותר"
+      },
+      {
+        "level": 3,
+        "teaches": "המהלך שהשאלון באמת נותן עליו נקודות"
+      },
+      {
+        "level": 4,
+        "teaches": "מסיח שנראה נכון"
+      },
+      {
+        "level": 5,
+        "teaches": "שרשרת: שני צעדים מהחומר"
+      }
+    ]
+  },
+  {
+    "id": "ph-ohm",
+    "title": "חוק אום",
+    "kind": "generator",
+    "target": 20,
+    "topics": [
+      {
+        "id": "ohm",
+        "title": "חוק אום"
+      },
+      {
+        "id": "series",
+        "title": "טור"
+      }
+    ],
+    "levels": [
+      {
+        "level": 1,
+        "teaches": "צעד אחד, מספרים נוחים"
+      },
+      {
+        "level": 2,
+        "teaches": "אותו נושא, בלי רמז מיותר"
+      },
+      {
+        "level": 3,
+        "teaches": "המהלך שהשאלון באמת נותן עליו נקודות"
+      },
+      {
+        "level": 4,
+        "teaches": "מסיח שנראה נכון"
+      },
+      {
+        "level": 5,
+        "teaches": "שרשרת: שני צעדים מהחומר"
+      }
+    ]
+  },
+  {
+    "id": "ph-circuit",
+    "title": "מעגל",
+    "kind": "generator",
+    "target": 20,
+    "topics": [
+      {
+        "id": "series-current",
+        "title": "זרם בטור"
+      },
+      {
+        "id": "parallel",
+        "title": "מקביל"
+      }
+    ],
+    "levels": [
+      {
+        "level": 1,
+        "teaches": "צעד אחד, מספרים נוחים"
+      },
+      {
+        "level": 2,
+        "teaches": "אותו נושא, בלי רמז מיותר"
+      },
+      {
+        "level": 3,
+        "teaches": "המהלך שהשאלון באמת נותן עליו נקודות"
+      },
+      {
+        "level": 4,
+        "teaches": "מסיח שנראה נכון"
+      },
+      {
+        "level": 5,
+        "teaches": "שרשרת: שני צעדים מהחומר"
+      }
+    ]
+  },
+  {
+    "id": "ph-photon",
+    "title": "פוטון",
+    "kind": "generator",
+    "target": 20,
+    "topics": [
+      {
+        "id": "photon-e",
+        "title": "אנרגיית פוטון"
+      },
+      {
+        "id": "e-lambda",
+        "title": "אורך גל"
+      },
+      {
+        "id": "photoelectric",
+        "title": "פוטואלקטרי"
+      }
+    ],
+    "levels": [
+      {
+        "level": 1,
+        "teaches": "צעד אחד, מספרים נוחים"
+      },
+      {
+        "level": 2,
+        "teaches": "אותו נושא, בלי רמז מיותר"
+      },
+      {
+        "level": 3,
+        "teaches": "המהלך שהשאלון באמת נותן עליו נקודות"
+      },
+      {
+        "level": 4,
+        "teaches": "מסיח שנראה נכון"
+      },
+      {
+        "level": 5,
+        "teaches": "שרשרת: שני צעדים מהחומר"
+      }
+    ]
+  },
+  {
+    "id": "ph-atom",
+    "title": "אטום",
+    "kind": "generator",
+    "target": 16,
+    "topics": [
+      {
+        "id": "emission",
+        "title": "פליטה"
+      },
+      {
+        "id": "absorption",
+        "title": "בליעה"
+      }
+    ],
+    "levels": [
+      {
+        "level": 1,
+        "teaches": "צעד אחד, מספרים נוחים"
+      },
+      {
+        "level": 2,
+        "teaches": "אותו נושא, בלי רמז מיותר"
+      },
+      {
+        "level": 3,
+        "teaches": "המהלך שהשאלון באמת נותן עליו נקודות"
+      },
+      {
+        "level": 4,
+        "teaches": "מסיח שנראה נכון"
+      },
+      {
+        "level": 5,
+        "teaches": "שרשרת: שני צעדים מהחומר"
+      }
+    ]
+  },
+  {
+    "id": "ph-lab",
+    "title": "מעבדה",
+    "kind": "generator",
+    "target": 20,
+    "topics": [
+      {
+        "id": "measure",
+        "title": "מדידה"
+      },
+      {
+        "id": "mean",
+        "title": "ממוצע"
+      },
+      {
+        "id": "slope",
+        "title": "שיפוע"
+      }
+    ],
+    "levels": [
+      {
+        "level": 1,
+        "teaches": "צעד אחד, מספרים נוחים"
+      },
+      {
+        "level": 2,
+        "teaches": "אותו נושא, בלי רמז מיותר"
+      },
+      {
+        "level": 3,
+        "teaches": "המהלך שהשאלון באמת נותן עליו נקודות"
+      },
+      {
+        "level": 4,
+        "teaches": "מסיח שנראה נכון"
+      },
+      {
+        "level": 5,
+        "teaches": "שרשרת: שני צעדים מהחומר"
+      }
+    ]
+  },
+  {
+    "id": "ph-cap",
+    "title": "שרשרת מכניקה",
+    "kind": "generator",
+    "target": 16,
+    "topics": [
+      {
+        "id": "mech-chain",
+        "title": "כוח, תאוצה, דרך"
+      }
+    ],
+    "levels": [
+      {
+        "level": 1,
+        "teaches": "צעד אחד, מספרים נוחים"
+      },
+      {
+        "level": 2,
+        "teaches": "אותו נושא, בלי רמז מיותר"
+      },
+      {
+        "level": 3,
+        "teaches": "המהלך שהשאלון באמת נותן עליו נקודות"
+      },
+      {
+        "level": 4,
+        "teaches": "מסיח שנראה נכון"
+      },
+      {
+        "level": 5,
+        "teaches": "שרשרת: שני צעדים מהחומר"
+      }
+    ]
+  },
+  {
+    "id": "ar-vocab-1",
+    "title": "אוצר בסיס",
+    "kind": "vocab",
+    "target": 36,
+    "topics": [
+      {
+        "id": "objects",
+        "title": "חפצים"
+      },
+      {
+        "id": "people",
+        "title": "אנשים"
+      },
+      {
+        "id": "places",
+        "title": "מקומות"
+      },
+      {
+        "id": "time",
+        "title": "זמן"
+      },
+      {
+        "id": "describe",
+        "title": "תיאור"
+      },
+      {
+        "id": "school",
+        "title": "לימודים"
+      },
+      {
+        "id": "link",
+        "title": "מילות קישור"
+      },
+      {
+        "id": "nature",
+        "title": "טבע"
+      },
+      {
+        "id": "press",
+        "title": "עיתונות"
+      },
+      {
+        "id": "society",
+        "title": "חברה"
+      },
+      {
+        "id": "grammar",
+        "title": "לשון"
+      }
+    ],
+    "levels": [
+      {
+        "level": 1,
+        "teaches": "צעד אחד, מספרים נוחים"
+      },
+      {
+        "level": 2,
+        "teaches": "אותו נושא, בלי רמז מיותר"
+      },
+      {
+        "level": 3,
+        "teaches": "המהלך שהשאלון באמת נותן עליו נקודות"
+      },
+      {
+        "level": 4,
+        "teaches": "מסיח שנראה נכון"
+      },
+      {
+        "level": 5,
+        "teaches": "שרשרת: שני צעדים מהחומר"
+      }
+    ]
+  },
+  {
+    "id": "ar-vocab-3",
+    "title": "אוצר ביניים",
+    "kind": "vocab",
+    "target": 36,
+    "topics": [
+      {
+        "id": "objects",
+        "title": "חפצים"
+      },
+      {
+        "id": "people",
+        "title": "אנשים"
+      },
+      {
+        "id": "places",
+        "title": "מקומות"
+      },
+      {
+        "id": "time",
+        "title": "זמן"
+      },
+      {
+        "id": "describe",
+        "title": "תיאור"
+      },
+      {
+        "id": "school",
+        "title": "לימודים"
+      },
+      {
+        "id": "link",
+        "title": "מילות קישור"
+      },
+      {
+        "id": "nature",
+        "title": "טבע"
+      },
+      {
+        "id": "press",
+        "title": "עיתונות"
+      },
+      {
+        "id": "society",
+        "title": "חברה"
+      },
+      {
+        "id": "grammar",
+        "title": "לשון"
+      }
+    ],
+    "levels": [
+      {
+        "level": 1,
+        "teaches": "צעד אחד, מספרים נוחים"
+      },
+      {
+        "level": 2,
+        "teaches": "אותו נושא, בלי רמז מיותר"
+      },
+      {
+        "level": 3,
+        "teaches": "המהלך שהשאלון באמת נותן עליו נקודות"
+      },
+      {
+        "level": 4,
+        "teaches": "מסיח שנראה נכון"
+      },
+      {
+        "level": 5,
+        "teaches": "שרשרת: שני צעדים מהחומר"
+      }
+    ]
+  },
+  {
+    "id": "ar-vocab-5",
+    "title": "אוצר שאלון",
+    "kind": "vocab",
+    "target": 40,
+    "topics": [
+      {
+        "id": "objects",
+        "title": "חפצים"
+      },
+      {
+        "id": "people",
+        "title": "אנשים"
+      },
+      {
+        "id": "places",
+        "title": "מקומות"
+      },
+      {
+        "id": "time",
+        "title": "זמן"
+      },
+      {
+        "id": "describe",
+        "title": "תיאור"
+      },
+      {
+        "id": "school",
+        "title": "לימודים"
+      },
+      {
+        "id": "link",
+        "title": "מילות קישור"
+      },
+      {
+        "id": "nature",
+        "title": "טבע"
+      },
+      {
+        "id": "press",
+        "title": "עיתונות"
+      },
+      {
+        "id": "society",
+        "title": "חברה"
+      },
+      {
+        "id": "grammar",
+        "title": "לשון"
+      }
+    ],
+    "levels": [
+      {
+        "level": 1,
+        "teaches": "צעד אחד, מספרים נוחים"
+      },
+      {
+        "level": 2,
+        "teaches": "אותו נושא, בלי רמז מיותר"
+      },
+      {
+        "level": 3,
+        "teaches": "המהלך שהשאלון באמת נותן עליו נקודות"
+      },
+      {
+        "level": 4,
+        "teaches": "מסיח שנראה נכון"
+      },
+      {
+        "level": 5,
+        "teaches": "שרשרת: שני צעדים מהחומר"
+      }
+    ]
+  },
+  {
+    "id": "ar-verb",
+    "title": "פועל",
+    "kind": "generator",
+    "target": 28,
+    "topics": [
+      {
+        "id": "past",
+        "title": "עבר"
+      },
+      {
+        "id": "present",
+        "title": "הווה"
+      },
+      {
+        "id": "she-past",
+        "title": "גוף היא"
+      },
+      {
+        "id": "tense-choice",
+        "title": "בחירת זמן"
+      }
+    ],
+    "levels": [
+      {
+        "level": 1,
+        "teaches": "צעד אחד, מספרים נוחים"
+      },
+      {
+        "level": 2,
+        "teaches": "אותו נושא, בלי רמז מיותר"
+      },
+      {
+        "level": 3,
+        "teaches": "המהלך שהשאלון באמת נותן עליו נקודות"
+      },
+      {
+        "level": 4,
+        "teaches": "מסיח שנראה נכון"
+      },
+      {
+        "level": 5,
+        "teaches": "שרשרת: שני צעדים מהחומר"
+      }
+    ]
+  },
+  {
+    "id": "ar-agree",
+    "title": "התאמה",
+    "kind": "generator",
+    "target": 20,
+    "topics": [
+      {
+        "id": "adj",
+        "title": "תואר"
+      },
+      {
+        "id": "adj-error",
+        "title": "טעות"
+      }
+    ],
+    "levels": [
+      {
+        "level": 1,
+        "teaches": "צעד אחד, מספרים נוחים"
+      },
+      {
+        "level": 2,
+        "teaches": "אותו נושא, בלי רמז מיותר"
+      },
+      {
+        "level": 3,
+        "teaches": "המהלך שהשאלון באמת נותן עליו נקודות"
+      },
+      {
+        "level": 4,
+        "teaches": "מסיח שנראה נכון"
+      },
+      {
+        "level": 5,
+        "teaches": "שרשרת: שני צעדים מהחומר"
+      }
+    ]
+  },
+  {
+    "id": "ar-read",
+    "title": "הבנת הנקרא",
+    "kind": "generator",
+    "target": 24,
+    "topics": [
+      {
+        "id": "fact",
+        "title": "עובדה"
+      },
+      {
+        "id": "cause",
+        "title": "סיבה"
+      },
+      {
+        "id": "link",
+        "title": "קישור"
+      },
+      {
+        "id": "paragraph",
+        "title": "פסקה"
+      }
+    ],
+    "levels": [
+      {
+        "level": 1,
+        "teaches": "צעד אחד, מספרים נוחים"
+      },
+      {
+        "level": 2,
+        "teaches": "אותו נושא, בלי רמז מיותר"
+      },
+      {
+        "level": 3,
+        "teaches": "המהלך שהשאלון באמת נותן עליו נקודות"
+      },
+      {
+        "level": 4,
+        "teaches": "מסיח שנראה נכון"
+      },
+      {
+        "level": 5,
+        "teaches": "שרשרת: שני צעדים מהחומר"
+      }
+    ]
+  },
+  {
+    "id": "ar-press",
+    "title": "עיתונות",
+    "kind": "generator",
+    "target": 20,
+    "topics": [
+      {
+        "id": "headline",
+        "title": "כותרת"
+      },
+      {
+        "id": "press-score",
+        "title": "מה נמדד"
+      },
+      {
+        "id": "press-link",
+        "title": "מילת דיווח"
+      }
+    ],
+    "levels": [
+      {
+        "level": 1,
+        "teaches": "צעד אחד, מספרים נוחים"
+      },
+      {
+        "level": 2,
+        "teaches": "אותו נושא, בלי רמז מיותר"
+      },
+      {
+        "level": 3,
+        "teaches": "המהלך שהשאלון באמת נותן עליו נקודות"
+      },
+      {
+        "level": 4,
+        "teaches": "מסיח שנראה נכון"
+      },
+      {
+        "level": 5,
+        "teaches": "שרשרת: שני צעדים מהחומר"
+      }
+    ]
+  }
+]
