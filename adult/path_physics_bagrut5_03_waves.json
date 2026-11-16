@@ -1,0 +1,361 @@
+{
+  "id": "path_physics_bagrut5_03_waves",
+  "titles": {
+    "he": "גלים ואופטיקה",
+    "en": "Waves and optics",
+    "ar": "موجات وبصريات"
+  },
+  "blurbs": {
+    "he": "אופטיקה גיאומטרית וגלים חד־ממדיים, כפי שמופיעים בתוכנית 5 יחידות.",
+    "en": "Geometric optics and one-dimensional waves.",
+    "ar": "بصريات هندسية وموجات."
+  },
+  "subject": "physics",
+  "group_ids": [
+    "adult"
+  ],
+  "emoji": "∿",
+  "explain_locale": "he",
+  "content_locale": "he",
+  "estimated_minutes": 200,
+  "prerequisite_path_ids": [
+    "path_physics_bagrut5_00_placement"
+  ],
+  "placement_route": {
+    "from_placement": "path_physics_bagrut5_00_placement",
+    "band_min": 3,
+    "band_max": 3
+  },
+  "topics": [
+    {
+      "id": "t_mirror",
+      "titles": {
+        "he": "החזרה",
+        "en": "Reflection"
+      },
+      "emoji": "∿",
+      "level": 1,
+      "node_ids": [
+        "t_mirror_explanation",
+        "t_mirror_worked_example",
+        "t_mirror_guided_practice",
+        "t_mirror_independent_practice",
+        "t_mirror_quick_check"
+      ]
+    },
+    {
+      "id": "t_wave",
+      "titles": {
+        "he": "מהירות גל",
+        "en": "Wave speed"
+      },
+      "emoji": "∿",
+      "level": 2,
+      "node_ids": [
+        "t_wave_explanation",
+        "t_wave_worked_example",
+        "t_wave_guided_practice",
+        "t_wave_independent_practice",
+        "t_wave_quick_check"
+      ]
+    },
+    {
+      "id": "t_lens",
+      "titles": {
+        "he": "עדשה דקה",
+        "en": "Thin lens"
+      },
+      "emoji": "∿",
+      "level": 3,
+      "node_ids": [
+        "t_lens_explanation",
+        "t_lens_worked_example",
+        "t_lens_guided_practice",
+        "t_lens_independent_practice",
+        "t_lens_quick_check",
+        "t_end"
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "id": "t_mirror_explanation",
+      "type": "learn",
+      "title": "החזרה",
+      "body_he": "במראה מישורית זווית הפגיעה שווה לזווית ההחזרה. שתי הזוויות נמדדות מהניצב למראה, לא ממשטח המראה עצמו. אם קרן פוגעת ב־45 מעלות מהניצב, היא חוזרת ב־45 מעלות מהניצב בצד השני. דוגמה. זווית הפגיעה 45 מעלות. זווית ההחזרה גם היא 45 מעלות. הזווית בין הקרן הפוגעת לקרן המוחזרת היא 90 מעלות, כי 45 ועוד 45. טעות נפוצה היא לחסר מ־90 ולרשום 45 כאילו זו הייתה תוצאה של משלים, או לרשום 0 כאילו הקרן חוזרת על עקבותיה. השוויון הוא בין הפגיעה להחזרה. שתיהן 45 מעלות.",
+      "tile_role": "explanation",
+      "kind": "understanding"
+    },
+    {
+      "id": "t_mirror_worked_example",
+      "type": "learn",
+      "title": "החזרה: 2",
+      "body_he": "נתונה זווית ההחזרה ומחפשים את הפגיעה. ההחזרה היא 70 מעלות מהניצב. הפגיעה שווה לה, ולכן גם היא 70 מעלות. אין כאן שבירה לתוך חומר אחר, אז אין חוק סנל ואין שינוי זווית. טעות נפוצה היא לחשב 90 פחות 70 ולקבל 20, הזווית אל משטח המראה ולא אל הניצב, ולהחליף בין שתי ההגדרות. אם הפגיעה נמדדה מהניצב, גם ההחזרה נמדדת ממנו. עוד טעות היא להכפיל ל־140. התוצאה הסופית היא 70 מעלות. 70 מעלות מול הניצב נשארות 70 גם בהחזרה. 20 מעלות היה המשלים אל משטח המראה, וזה אינו הגודל שהשוויון מדבר עליו.",
+      "tile_role": "worked_example",
+      "kind": "understanding"
+    },
+    {
+      "id": "t_mirror_guided_practice",
+      "type": "practice",
+      "title": "החזרה: 3",
+      "body_he": "במראה מישורית, זווית הפגיעה שווה לזווית ההחזרה. זווית הפגיעה 30 מעלות. מה זווית ההחזרה?",
+      "tile_role": "guided_practice",
+      "kind": "understanding",
+      "choices": [
+        {
+          "id": "a",
+          "label": "30 מעלות"
+        },
+        {
+          "id": "b",
+          "label": "60 מעלות"
+        },
+        {
+          "id": "c",
+          "label": "0 מעלות"
+        }
+      ],
+      "correct": "a",
+      "feedback_ok": "נכון. הזוויות שוות.",
+      "feedback_try": "לא מחברים ל־90."
+    },
+    {
+      "id": "t_mirror_independent_practice",
+      "type": "practice",
+      "title": "החזרה: 4",
+      "body_he": "במראה מישורית, זווית הפגיעה שווה לזווית ההחזרה. זווית הפגיעה 30 מעלות. מה זווית ההחזרה?",
+      "tile_role": "independent_practice",
+      "kind": "understanding",
+      "choices": [
+        {
+          "id": "a",
+          "label": "30 מעלות"
+        },
+        {
+          "id": "b",
+          "label": "60 מעלות"
+        },
+        {
+          "id": "c",
+          "label": "0 מעלות"
+        }
+      ],
+      "correct": "a",
+      "feedback_ok": "נכון. הזוויות שוות.",
+      "feedback_try": "לא מחברים ל־90."
+    },
+    {
+      "id": "t_mirror_quick_check",
+      "type": "check",
+      "title": "החזרה: 5",
+      "body_he": "במראה מישורית, זווית הפגיעה שווה לזווית ההחזרה. זווית הפגיעה 30 מעלות. מה זווית ההחזרה?",
+      "tile_role": "quick_check",
+      "kind": "understanding",
+      "choices": [
+        {
+          "id": "a",
+          "label": "30 מעלות"
+        },
+        {
+          "id": "b",
+          "label": "60 מעלות"
+        },
+        {
+          "id": "c",
+          "label": "0 מעלות"
+        }
+      ],
+      "correct": "a",
+      "feedback_ok": "נכון. הזוויות שוות.",
+      "feedback_try": "לא מחברים ל־90."
+    },
+    {
+      "id": "t_wave_explanation",
+      "type": "learn",
+      "title": "מהירות גל",
+      "body_he": "מהירות גל שווה תדירות כפול אורך הגל. הרץ כפול מטר נותן מטר לשנייה. התדירות היא מספר המחזורים בשנייה, ואורך הגל הוא המרחק בין שיאים סמוכים. דוגמה. תדירות של 50 הרץ ואורך גל של 0.2 מטר. 50 כפול 0.2 שווה 10. המהירות היא 10 מטר לשנייה. אם התווך אינו משתנה, הגדלת התדירות מקצרת את אורך הגל באותו יחס, והמכפלה נשארת. טעות נפוצה היא לחלק 50 ב־0.2 ולקבל 250, או לחבר 50 ועוד 0.2. 250 היה מתקבל מחילוק, והנוסחה היא מכפלה. המהירות בדוגמה היא 10 מטר לשנייה.",
+      "tile_role": "explanation",
+      "kind": "understanding"
+    },
+    {
+      "id": "t_wave_worked_example",
+      "type": "learn",
+      "title": "מהירות גל: 2",
+      "body_he": "מוצאים תדירות מתוך מהירות ואורך גל. המהירות 12 מטר לשנייה ואורך הגל 3 מטר. התדירות היא 12 חלקי 3, כלומר 4 הרץ. בדיקה: 4 כפול 3 חוזר ל־12. בכל שנייה עוברים ארבעה אורכי גל. טעות נפוצה היא לכפול 12 ב־3 ולקבל 36, כאילו התדירות היא המכפלה. המכפלה של מהירות באורך גל אינה תדירות. עוד טעות היא לחסר 3 מ־12 ולרשום 9. התדירות הסופית היא 4 הרץ. 12 חלקי 3 הוא 4 הרץ. 4 כפול 3 מחזיר 12 מטר לשנייה. 36 אינו תדירות, כי מהירות ואורך גל אינם נכפלים זה בזה כדי לקבל הרץ.",
+      "tile_role": "worked_example",
+      "kind": "understanding"
+    },
+    {
+      "id": "t_wave_guided_practice",
+      "type": "practice",
+      "title": "מהירות גל: 3",
+      "body_he": "מהירות הגל שווה תדירות כפול אורך גל. תדירות 5 הרץ ואורך גל 2 מטר. מה המהירות?",
+      "tile_role": "guided_practice",
+      "kind": "understanding",
+      "choices": [
+        {
+          "id": "a",
+          "label": "10 מטר לשנייה"
+        },
+        {
+          "id": "b",
+          "label": "7 מטר לשנייה"
+        },
+        {
+          "id": "c",
+          "label": "2.5 מטר לשנייה"
+        }
+      ],
+      "correct": "a",
+      "feedback_ok": "נכון. 5×2 = 10.",
+      "feedback_try": "מכפלה של תדירות ואורך."
+    },
+    {
+      "id": "t_wave_independent_practice",
+      "type": "practice",
+      "title": "מהירות גל: 4",
+      "body_he": "מהירות הגל שווה תדירות כפול אורך גל. תדירות 5 הרץ ואורך גל 2 מטר. מה המהירות?",
+      "tile_role": "independent_practice",
+      "kind": "understanding",
+      "choices": [
+        {
+          "id": "a",
+          "label": "10 מטר לשנייה"
+        },
+        {
+          "id": "b",
+          "label": "7 מטר לשנייה"
+        },
+        {
+          "id": "c",
+          "label": "2.5 מטר לשנייה"
+        }
+      ],
+      "correct": "a",
+      "feedback_ok": "נכון. 5×2 = 10.",
+      "feedback_try": "מכפלה של תדירות ואורך."
+    },
+    {
+      "id": "t_wave_quick_check",
+      "type": "check",
+      "title": "מהירות גל: 5",
+      "body_he": "מהירות הגל שווה תדירות כפול אורך גל. תדירות 5 הרץ ואורך גל 2 מטר. מה המהירות?",
+      "tile_role": "quick_check",
+      "kind": "understanding",
+      "choices": [
+        {
+          "id": "a",
+          "label": "10 מטר לשנייה"
+        },
+        {
+          "id": "b",
+          "label": "7 מטר לשנייה"
+        },
+        {
+          "id": "c",
+          "label": "2.5 מטר לשנייה"
+        }
+      ],
+      "correct": "a",
+      "feedback_ok": "נכון. 5×2 = 10.",
+      "feedback_try": "מכפלה של תדירות ואורך."
+    },
+    {
+      "id": "t_lens_explanation",
+      "type": "learn",
+      "title": "עדשה דקה",
+      "body_he": "בעדשה מרכזת דקה יש שלוש קרניים שנוח לעקוב אחריהן. קרן המקבילה לציר הראשי נשברת ועוברת במוקד שאחרי העדשה. קרן שעוברת במרכז העדשה ממשיכה בלי לסטות. קרן שנכנסת דרך המוקד שלפני העדשה יוצאת במקביל לציר. דוגמה. קרן מגיעה במקביל לציר אל עדשה מרכזת. אחרי העדשה היא חולפת דרך המוקד, לא נשארת מקבילה ולא פונה אל המרכז בלבד. טעות נפוצה היא להחיל את כלל המרכז על הקרן המקבילה. המרכז מעביר בלי סטייה רק קרן שכבר מכוונת אליו. הקרן המקבילה הולכת אל המוקד.",
+      "tile_role": "explanation",
+      "kind": "understanding"
+    },
+    {
+      "id": "t_lens_worked_example",
+      "type": "learn",
+      "title": "עדשה דקה: 2",
+      "body_he": "הכלל ההפוך, על קרן אחרת. קרן שנכנסת דרך המוקד שלפני עדשה מרכזת יוצאת אחרי העדשה במקביל לציר הראשי. היא אינה עוברת גם במוקד השני, כי כלל המוקד כבר נוצל בכניסה. טעות נפוצה היא לומר שכל קרן, מכל כיוון, יוצאת דרך המוקד. קרן דרך המרכז אינה חייבת במוקד, וקרן מהמוקד יוצאת דווקא במקביל. עוד טעות היא לומר שהקרן נעצרת בעדשה. בדוגמה הזו הקרן יוצאת במקביל לציר. קרן מהמוקד יוצאת במקביל לציר, והיא אינה ממשיכה אל המוקד השני. כלל המוקד כבר שימש בכניסה, והיציאה ישרה ומקבילה.",
+      "tile_role": "worked_example",
+      "kind": "understanding"
+    },
+    {
+      "id": "t_lens_guided_practice",
+      "type": "practice",
+      "title": "עדשה דקה: 3",
+      "body_he": "בעדשה מרכזת, קרן מקבילה לציר עוברת אחרי העדשה דרך המוקד. קרן מקבילה לציר פוגעת בעדשה מרכזת. לאן היא ממשיכה?",
+      "tile_role": "guided_practice",
+      "kind": "understanding",
+      "choices": [
+        {
+          "id": "a",
+          "label": "דרך המוקד"
+        },
+        {
+          "id": "b",
+          "label": "בלי לסטות"
+        },
+        {
+          "id": "c",
+          "label": "אל המרכז בלבד"
+        }
+      ],
+      "correct": "a",
+      "feedback_ok": "נכון. קרן מקבילה נשברת אל המוקד.",
+      "feedback_try": "המרכז עצמו מעביר קרן בלי סטייה, לא את המקבילה."
+    },
+    {
+      "id": "t_lens_independent_practice",
+      "type": "practice",
+      "title": "עדשה דקה: 4",
+      "body_he": "בעדשה מרכזת, קרן מקבילה לציר עוברת אחרי העדשה דרך המוקד. קרן מקבילה לציר פוגעת בעדשה מרכזת. לאן היא ממשיכה?",
+      "tile_role": "independent_practice",
+      "kind": "understanding",
+      "choices": [
+        {
+          "id": "a",
+          "label": "דרך המוקד"
+        },
+        {
+          "id": "b",
+          "label": "בלי לסטות"
+        },
+        {
+          "id": "c",
+          "label": "אל המרכז בלבד"
+        }
+      ],
+      "correct": "a",
+      "feedback_ok": "נכון. קרן מקבילה נשברת אל המוקד.",
+      "feedback_try": "המרכז עצמו מעביר קרן בלי סטייה, לא את המקבילה."
+    },
+    {
+      "id": "t_lens_quick_check",
+      "type": "check",
+      "title": "עדשה דקה: 5",
+      "body_he": "בעדשה מרכזת, קרן מקבילה לציר עוברת אחרי העדשה דרך המוקד. קרן מקבילה לציר פוגעת בעדשה מרכזת. לאן היא ממשיכה?",
+      "tile_role": "quick_check",
+      "kind": "understanding",
+      "choices": [
+        {
+          "id": "a",
+          "label": "דרך המוקד"
+        },
+        {
+          "id": "b",
+          "label": "בלי לסטות"
+        },
+        {
+          "id": "c",
+          "label": "אל המרכז בלבד"
+        }
+      ],
+      "correct": "a",
+      "feedback_ok": "נכון. קרן מקבילה נשברת אל המוקד.",
+      "feedback_try": "המרכז עצמו מעביר קרן בלי סטייה, לא את המקבילה."
+    },
+    {
+      "id": "t_end",
+      "type": "celebrate",
+      "title": "סוף הדרך",
+      "body_he": "סיימת את דרך הגלים והאופטיקה."
+    }
+  ]
+}

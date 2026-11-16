@@ -1,0 +1,380 @@
+{
+  "id": "path_arabic_bagrut5_02_words",
+  "titles": {
+    "he": "מילים ומשפט קצר",
+    "en": "Words and a short sentence",
+    "ar": "كلمات وجملة قصيرة"
+  },
+  "blurbs": {
+    "he": "אחרי האותיות: מילים ומשפט קצר בספרותית, ומילת דיבור אחת. לא שאלון.",
+    "en": "After the letters: words and a short sentence in MSA, plus one spoken word.",
+    "ar": "بعد الحروف: كلمات وجملة قصيرة."
+  },
+  "subject": "arabic",
+  "group_ids": [
+    "adult"
+  ],
+  "emoji": "ب",
+  "explain_locale": "he",
+  "content_locale": "ar",
+  "estimated_minutes": 160,
+  "prerequisite_path_ids": [
+    "path_arabic_bagrut5_00_placement"
+  ],
+  "placement_route": {
+    "from_placement": "path_arabic_bagrut5_00_placement",
+    "band_min": 2,
+    "band_max": 3
+  },
+  "topics": [
+    {
+      "id": "t_hello",
+      "titles": {
+        "he": "שלום",
+        "en": "Hello"
+      },
+      "emoji": "ب",
+      "level": 1,
+      "node_ids": [
+        "t_hello_explanation",
+        "t_hello_worked_example",
+        "t_hello_guided_practice",
+        "t_hello_independent_practice",
+        "t_hello_quick_check"
+      ]
+    },
+    {
+      "id": "t_num",
+      "titles": {
+        "he": "מספרים",
+        "en": "Numbers"
+      },
+      "emoji": "ب",
+      "level": 2,
+      "node_ids": [
+        "t_num_explanation",
+        "t_num_worked_example",
+        "t_num_guided_practice",
+        "t_num_independent_practice",
+        "t_num_quick_check"
+      ]
+    },
+    {
+      "id": "t_sent",
+      "titles": {
+        "he": "משפט",
+        "en": "Sentence"
+      },
+      "emoji": "ب",
+      "level": 3,
+      "node_ids": [
+        "t_sent_explanation",
+        "t_sent_worked_example",
+        "t_sent_guided_practice",
+        "t_sent_independent_practice",
+        "t_sent_quick_check",
+        "t_end"
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "id": "t_hello_explanation",
+      "type": "learn",
+      "title": "שלום",
+      "body_he": "בספרותית ברכת הפתיחה הקצרה היא مرحبا. זו מילת נימוס, לא שם של חפץ ולא פועל. كتاب היא ספר, ו־المدرسة היא בית הספר. מי שמחליף ביניהן קורא ברכה כאילו הייתה רשימת שמות. בדיבור, השאלה كيفك שואלת מה שלומך. היא אינה תרגום של مرحبا, והיא אינה באה במקומה בתוך משפט ספרותי כתוב. דוגמה. בפתיחת מכתב כתוב مرحبا. הקורא מבין שנאמר שלום, ועדיין לא נאמר מה שלומו של מישהו ולא הוזכר ספר. טעות נפוצה היא לבחור ב־كتاب כי המילה קצרה ומוכרת מרשימת שמות, או לענות كيفك כשמבקשים את ברכת הספרותית. مرحبا היא שלום.",
+      "tile_role": "explanation",
+      "kind": "understanding",
+      "speak_text": "مرحبا",
+      "body_content": "مرحبا"
+    },
+    {
+      "id": "t_hello_worked_example",
+      "type": "learn",
+      "title": "שלום: 2",
+      "body_he": "מבדילים בין ברכה לשאלת שלום. מי שכותב مرحبا פותח בברכה. מי שאומר كيفك שואל לשלום, בדרך כלל בדיבור. אפשר לפגוש את שתיהן בזו אחר זו: קודם ברכה, אחר כך שאלה. הן לא מתחלפות בתרגום. דוגמה. השומע שומע كيفك. המשמעות הקרובה היא מה שלומך, לא שלום ולא ספר. טעות נפוצה היא לתרגם את كيفك ל־مرحبا כי שתיהן מופיעות בפתיחה, או לתרגם את مرحبا לספר. לכל מילה תפקיד אחר. كيفك היא שאלת שלום מדוברת. كيفك שואלת לשלום בדיבור, וمرحبا היא ברכת פתיחה. הן יכולות לבוא בזו אחר זו, והן אינן תרגום זו של זו.",
+      "tile_role": "worked_example",
+      "kind": "understanding",
+      "body_content": "مرحبا"
+    },
+    {
+      "id": "t_hello_guided_practice",
+      "type": "practice",
+      "title": "שלום: 3",
+      "body_he": "בספרותית אומרים مرحبا. בדיבור, לפי מאגר השאלות של המשרד, מופיע كيفك. איך אומרים שלום בספרותית?",
+      "tile_role": "guided_practice",
+      "kind": "understanding",
+      "choices": [
+        {
+          "id": "a",
+          "label": "مرحبا"
+        },
+        {
+          "id": "b",
+          "label": "كتاب"
+        },
+        {
+          "id": "c",
+          "label": "مدرسة"
+        }
+      ],
+      "correct": "a",
+      "feedback_ok": "נכון. مرحبا היא ברכה.",
+      "feedback_try": "كتاب היא ספר.",
+      "body_content": "مرحبا",
+      "speak_text": "مرحبا"
+    },
+    {
+      "id": "t_hello_independent_practice",
+      "type": "practice",
+      "title": "שלום: 4",
+      "body_he": "בספרותית אומרים مرحبا. בדיבור, לפי מאגר השאלות של המשרד, מופיע كيفك. איך אומרים שלום בספרותית?",
+      "tile_role": "independent_practice",
+      "kind": "understanding",
+      "choices": [
+        {
+          "id": "a",
+          "label": "مرحبا"
+        },
+        {
+          "id": "b",
+          "label": "كتاب"
+        },
+        {
+          "id": "c",
+          "label": "مدرسة"
+        }
+      ],
+      "correct": "a",
+      "feedback_ok": "נכון. مرحبا היא ברכה.",
+      "feedback_try": "كتاب היא ספר.",
+      "body_content": "مرحبا",
+      "speak_text": "مرحبا"
+    },
+    {
+      "id": "t_hello_quick_check",
+      "type": "check",
+      "title": "שלום: 5",
+      "body_he": "בספרותית אומרים مرحبا. בדיבור, לפי מאגר השאלות של המשרד, מופיע كيفك. איך אומרים שלום בספרותית?",
+      "tile_role": "quick_check",
+      "kind": "understanding",
+      "choices": [
+        {
+          "id": "a",
+          "label": "مرحبا"
+        },
+        {
+          "id": "b",
+          "label": "كتاب"
+        },
+        {
+          "id": "c",
+          "label": "مدرسة"
+        }
+      ],
+      "correct": "a",
+      "feedback_ok": "נכון. مرحبا היא ברכה.",
+      "feedback_try": "كتاب היא ספר.",
+      "body_content": "مرحبا",
+      "speak_text": "مرحبا"
+    },
+    {
+      "id": "t_num_explanation",
+      "type": "learn",
+      "title": "מספרים",
+      "body_he": "בספרותית واحد הוא המספר אחד, ו־اثنان הוא המספר שתיים. הן מילים שונות, לא צורות של אותה מילה. אחרי המספר בא שם העצם שסופרים. דוגמה. واحد كتاب נקרא ספר אחד. واحد אומר כמה, ו־كتاب אומר מה. אם מחליפים ל־اثنان, הכמות היא שתיים והחפץ נשאר ספר רק אם המילה הזו עדיין שם. טעות נפוצה היא לתרגם את واحد לשלוש כי המילה נשמעת לא מוכרת, או לערבב אותה עם اثنان. עוד טעות היא לחשוב ש־واحد היא בית, בגלל קרבה לצליל אחר. واحد הוא אחד.",
+      "tile_role": "explanation",
+      "kind": "understanding",
+      "body_content": "واحد"
+    },
+    {
+      "id": "t_num_worked_example",
+      "type": "learn",
+      "title": "מספרים: 2",
+      "body_he": "המספר שתיים לבדו. اثنان פירושו שתיים, לא אחד ולא שלוש. במשפט קצר כמו «יש לי اثنان» הכמות היא שתיים, גם אם לא נאמר ממה. טעות נפוצה היא להחזיר את התרגום של واحد כי שתי המילים נלמדו יחד. הסדר בלימוד אינו הסדר המספרי שלהן: واحد קודם במנייה, ו־اثنان הוא הצעד הבא. עוד טעות היא לתרגם למילת מקום. אין כאן בית ואין כאן ספר אלא אם נוספה מילה כזו. اثنان הוא שתיים. اثنان הוא שתיים גם בלי שם עצם אחריו. לא מחזירים אותו אל واحد רק כי שתי המילים נלמדו באותו שלב.",
+      "tile_role": "worked_example",
+      "kind": "understanding",
+      "body_content": "واحد"
+    },
+    {
+      "id": "t_num_guided_practice",
+      "type": "practice",
+      "title": "מספרים: 3",
+      "body_he": "אחד בספרותית הוא واحد. שתיים הוא اثنان. מה פירוש واحد?",
+      "tile_role": "guided_practice",
+      "kind": "understanding",
+      "choices": [
+        {
+          "id": "a",
+          "label": "אחד"
+        },
+        {
+          "id": "b",
+          "label": "שלוש"
+        },
+        {
+          "id": "c",
+          "label": "בית"
+        }
+      ],
+      "correct": "a",
+      "feedback_ok": "נכון. واحد הוא אחד.",
+      "feedback_try": "אל תערבבו עם اثنان.",
+      "body_content": "واحد"
+    },
+    {
+      "id": "t_num_independent_practice",
+      "type": "practice",
+      "title": "מספרים: 4",
+      "body_he": "אחד בספרותית הוא واحد. שתיים הוא اثنان. מה פירוש واحد?",
+      "tile_role": "independent_practice",
+      "kind": "understanding",
+      "choices": [
+        {
+          "id": "a",
+          "label": "אחד"
+        },
+        {
+          "id": "b",
+          "label": "שלוש"
+        },
+        {
+          "id": "c",
+          "label": "בית"
+        }
+      ],
+      "correct": "a",
+      "feedback_ok": "נכון. واحد הוא אחד.",
+      "feedback_try": "אל תערבבו עם اثنان.",
+      "body_content": "واحد"
+    },
+    {
+      "id": "t_num_quick_check",
+      "type": "check",
+      "title": "מספרים: 5",
+      "body_he": "אחד בספרותית הוא واحد. שתיים הוא اثنان. מה פירוש واحد?",
+      "tile_role": "quick_check",
+      "kind": "understanding",
+      "choices": [
+        {
+          "id": "a",
+          "label": "אחד"
+        },
+        {
+          "id": "b",
+          "label": "שלוש"
+        },
+        {
+          "id": "c",
+          "label": "בית"
+        }
+      ],
+      "correct": "a",
+      "feedback_ok": "נכון. واحد הוא אחד.",
+      "feedback_try": "אל תערבבו עם اثنان.",
+      "body_content": "واحد"
+    },
+    {
+      "id": "t_sent_explanation",
+      "type": "learn",
+      "title": "משפט",
+      "body_he": "هذا كتاب הוא משפט שמני: אין בו פועל. هذا פירושו זה, ו־كتاب פירושו ספר. יחד: זה ספר. הסדר דומה לסדר בעברית במשפט כזה, כי המצביע בא לפני הדבר. דוגמה. קוראים את שתי המילים משמאל לימין כערבית. קודם هذا, אחר כך كتاب. אין מילת «הוא» כתובה, והיא מובנת מתוך המשפט השמני. טעות נפוצה היא לתרגם את كتاب לבית, או את כל המשפט ל«אני תלמיד». אין כאן כינוי גוף ראשון ואין פועל. התרגום הוא זה ספר. זה ספר, במשפט בלי פועל ובלי מילת מקום. كتاب אינה בית, ואין במשפט כינוי של גוף ראשון.",
+      "tile_role": "explanation",
+      "kind": "understanding",
+      "body_content": "هذا كتاب"
+    },
+    {
+      "id": "t_sent_worked_example",
+      "type": "learn",
+      "title": "משפט: 2",
+      "body_he": "אותו דפוס עם שם אחר. هذا بيت פירושו זה בית. هذا נשאר «זה», ו־بيت היא בית, לא ספר. מי שהחליף בין كتاب ל־بيت החליף את החפץ, לא את המבנה. דוגמה. במשפט هذا بيت אין פועל, אין מילת מקום נוספת, ואין שלילה. הטענה כולה היא הזיהוי: הדבר הזה הוא בית. טעות נפוצה היא להוסיף «בבית» כאילו הופיעה في. في אינה במשפט. התרגום הסופי הוא זה בית. זה בית. هذا נשאר המצביע, וبيت מחליפה את הספר. לא מוסיפים «ב» כי في אינה כתובה.",
+      "tile_role": "worked_example",
+      "kind": "understanding",
+      "body_content": "هذا كتاب"
+    },
+    {
+      "id": "t_sent_guided_practice",
+      "type": "practice",
+      "title": "משפט: 3",
+      "body_he": "هذا كتاب הוא משפט שמני: זה ספר. מה פירוש هذا كتاب?",
+      "tile_role": "guided_practice",
+      "kind": "understanding",
+      "choices": [
+        {
+          "id": "a",
+          "label": "זה ספר"
+        },
+        {
+          "id": "b",
+          "label": "זה בית"
+        },
+        {
+          "id": "c",
+          "label": "אני תלמיד"
+        }
+      ],
+      "correct": "a",
+      "feedback_ok": "נכון. هذا זה, كتاب ספר.",
+      "feedback_try": "كتاب אינו בית.",
+      "body_content": "هذا كتاب"
+    },
+    {
+      "id": "t_sent_independent_practice",
+      "type": "practice",
+      "title": "משפט: 4",
+      "body_he": "هذا كتاب הוא משפט שמני: זה ספר. מה פירוש هذا كتاب?",
+      "tile_role": "independent_practice",
+      "kind": "understanding",
+      "choices": [
+        {
+          "id": "a",
+          "label": "זה ספר"
+        },
+        {
+          "id": "b",
+          "label": "זה בית"
+        },
+        {
+          "id": "c",
+          "label": "אני תלמיד"
+        }
+      ],
+      "correct": "a",
+      "feedback_ok": "נכון. هذا זה, كتاب ספר.",
+      "feedback_try": "كتاب אינו בית.",
+      "body_content": "هذا كتاب"
+    },
+    {
+      "id": "t_sent_quick_check",
+      "type": "check",
+      "title": "משפט: 5",
+      "body_he": "هذا كتاب הוא משפט שמני: זה ספר. מה פירוש هذا كتاب?",
+      "tile_role": "quick_check",
+      "kind": "understanding",
+      "choices": [
+        {
+          "id": "a",
+          "label": "זה ספר"
+        },
+        {
+          "id": "b",
+          "label": "זה בית"
+        },
+        {
+          "id": "c",
+          "label": "אני תלמיד"
+        }
+      ],
+      "correct": "a",
+      "feedback_ok": "נכון. هذا זה, كتاب ספר.",
+      "feedback_try": "كتاب אינו בית.",
+      "body_content": "هذا كتاب"
+    },
+    {
+      "id": "t_end",
+      "type": "celebrate",
+      "title": "סוף הדרך",
+      "body_he": "סיימת את דרך המילים."
+    }
+  ]
+}

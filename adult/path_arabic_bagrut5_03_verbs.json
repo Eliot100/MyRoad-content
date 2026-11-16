@@ -1,0 +1,380 @@
+{
+  "id": "path_arabic_bagrut5_03_verbs",
+  "titles": {
+    "he": "פועל",
+    "en": "The verb",
+    "ar": "الفعل"
+  },
+  "blurbs": {
+    "he": "פועל בהווה ובעבר, בספרותית, עם דוגמה מדוברת אחת.",
+    "en": "Present and past in MSA, plus one spoken form.",
+    "ar": "المضارع والماضي."
+  },
+  "subject": "arabic",
+  "group_ids": [
+    "adult"
+  ],
+  "emoji": "ك",
+  "explain_locale": "he",
+  "content_locale": "ar",
+  "estimated_minutes": 180,
+  "prerequisite_path_ids": [
+    "path_arabic_bagrut5_00_placement"
+  ],
+  "placement_route": {
+    "from_placement": "path_arabic_bagrut5_00_placement",
+    "band_min": 4,
+    "band_max": 4
+  },
+  "topics": [
+    {
+      "id": "t_pres",
+      "titles": {
+        "he": "הווה",
+        "en": "Present"
+      },
+      "emoji": "ك",
+      "level": 1,
+      "node_ids": [
+        "t_pres_explanation",
+        "t_pres_worked_example",
+        "t_pres_guided_practice",
+        "t_pres_independent_practice",
+        "t_pres_quick_check"
+      ]
+    },
+    {
+      "id": "t_past",
+      "titles": {
+        "he": "עבר",
+        "en": "Past"
+      },
+      "emoji": "ك",
+      "level": 2,
+      "node_ids": [
+        "t_past_explanation",
+        "t_past_worked_example",
+        "t_past_guided_practice",
+        "t_past_independent_practice",
+        "t_past_quick_check"
+      ]
+    },
+    {
+      "id": "t_spoken",
+      "titles": {
+        "he": "דיבור",
+        "en": "Spoken"
+      },
+      "emoji": "ك",
+      "level": 3,
+      "node_ids": [
+        "t_spoken_explanation",
+        "t_spoken_worked_example",
+        "t_spoken_guided_practice",
+        "t_spoken_independent_practice",
+        "t_spoken_quick_check",
+        "t_end"
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "id": "t_pres_explanation",
+      "type": "learn",
+      "title": "הווה",
+      "body_he": "يكتب הוא פועל בהווה, גוף שלישי יחיד זכר: הוא כותב. השורש كتب נושא את המשמעות של כתיבה, והקידומת ي מסמנת «הוא» בזמן הווה. בלי הקידומת זו אינה אותה צורה. דוגמה. هو يكتب رسالة נקרא: הוא כותב מכתב. هو הוא כינוי הגוף, يكتب הפועל בהווה, ו־رسالة המכתב. טעות נפוצה היא לקרוא את يكتب כעבר, «הוא כתב». העבר הקצר הוא كتب, בלי הקידומת. עוד טעות היא לתרגם «אני כותב». הגוף הראשון מקבל קידומת אחרת. يكتب הוא הוא כותב.",
+      "tile_role": "explanation",
+      "kind": "understanding",
+      "body_content": "يكتب"
+    },
+    {
+      "id": "t_pres_worked_example",
+      "type": "learn",
+      "title": "הווה: 2",
+      "body_he": "משווים לגוף אחר באותו זמן. هي تكتب היא היא כותבת. הקידומת השתנתה, והזמן נשאר הווה. يكتب עם הקידומת של גוף שלישי זכר אינו הופך לעבר רק כי השורש מוכר מהמִלה كتب. דוגמה. במשפט עם يكتب הפעולה מתרחשת עכשיו, לא אתמול. אם רוצים עבר, מורידים את הקידומת ומקבלים كتب. טעות נפוצה היא לתרגם את שתי הצורות לאותו זמן. הקידומת היא הסימן. يكتب נשאר הוא כותב. הקידומת של يكتب שומרת על הווה ועל גוף שלישי זכר. تكتب היא היא כותבת, וكتب בלי קידומת היא עבר.",
+      "tile_role": "worked_example",
+      "kind": "understanding",
+      "body_content": "يكتب"
+    },
+    {
+      "id": "t_pres_guided_practice",
+      "type": "practice",
+      "title": "הווה: 3",
+      "body_he": "يكتب הוא הוא כותב. הקידומת ي מסמנת גוף שלישי. מה פירוש يكتب?",
+      "tile_role": "guided_practice",
+      "kind": "understanding",
+      "choices": [
+        {
+          "id": "a",
+          "label": "הוא כותב"
+        },
+        {
+          "id": "b",
+          "label": "הוא כתב"
+        },
+        {
+          "id": "c",
+          "label": "אני כותב"
+        }
+      ],
+      "correct": "a",
+      "feedback_ok": "נכון. يكتب הוא הווה, גוף שלישי.",
+      "feedback_try": "كتب בלי י היא עבר.",
+      "body_content": "يكتب"
+    },
+    {
+      "id": "t_pres_independent_practice",
+      "type": "practice",
+      "title": "הווה: 4",
+      "body_he": "يكتب הוא הוא כותב. הקידומת ي מסמנת גוף שלישי. מה פירוש يكتب?",
+      "tile_role": "independent_practice",
+      "kind": "understanding",
+      "choices": [
+        {
+          "id": "a",
+          "label": "הוא כותב"
+        },
+        {
+          "id": "b",
+          "label": "הוא כתב"
+        },
+        {
+          "id": "c",
+          "label": "אני כותב"
+        }
+      ],
+      "correct": "a",
+      "feedback_ok": "נכון. يكتب הוא הווה, גוף שלישי.",
+      "feedback_try": "كتب בלי י היא עבר.",
+      "body_content": "يكتب"
+    },
+    {
+      "id": "t_pres_quick_check",
+      "type": "check",
+      "title": "הווה: 5",
+      "body_he": "يكتب הוא הוא כותב. הקידומת ي מסמנת גוף שלישי. מה פירוש يكتب?",
+      "tile_role": "quick_check",
+      "kind": "understanding",
+      "choices": [
+        {
+          "id": "a",
+          "label": "הוא כותב"
+        },
+        {
+          "id": "b",
+          "label": "הוא כתב"
+        },
+        {
+          "id": "c",
+          "label": "אני כותב"
+        }
+      ],
+      "correct": "a",
+      "feedback_ok": "נכון. يكتب הוא הווה, גוף שלישי.",
+      "feedback_try": "كتب בלי י היא עבר.",
+      "body_content": "يكتب"
+    },
+    {
+      "id": "t_past_explanation",
+      "type": "learn",
+      "title": "עבר",
+      "body_he": "كتب הוא עבר, גוף שלישי יחיד זכר: הוא כתב. אין קידומת לפני השורש. מי שמוסיף ي בהתחלה עובר להווה يكتب. דוגמה. كتب الطالب פירושו התלמיד כתב, כשהמילה השנייה היא הנושא. הפעולה הסתיימה. אין כאן «הוא כותב» ואין «היא כתבה». לנקבה בעבר יש סיומת, לא אותה צורה קצרה. טעות נפוצה היא לתרגם את كتب להווה כי המשמעות היא כתיבה, בלי להביט בזמן. המשמעות והזמן הם שני דברים. كتب הוא הוא כתב. كتب בלי קידומת הוא הוא כתב, לא הוא כותב. לנקבה בעבר יש סיומת, והצורה הקצרה הזו אינה היא כתבה.",
+      "tile_role": "explanation",
+      "kind": "understanding",
+      "body_content": "كتب"
+    },
+    {
+      "id": "t_past_worked_example",
+      "type": "learn",
+      "title": "עבר: 2",
+      "body_he": "שמים את העבר מול ההווה באותו שורש. كتب הוא הוא כתב. يكتب הוא הוא כותב. ההבדל הגלוי הוא הקידומת של ההווה. דוגמה. משפט שמסתיים ב־كتب מדווח על כתיבה שכבר קרתה. אי אפשר להחליף את התרגום ל«היא כתבה» בלי סיומת הנקבה. טעות נפוצה היא לבחור ב«הוא כותב» כי השורש זהה, או ב«היא כתבה» כי שמעו שהעבר לפעמים מסומן בסוף. בצורה הקצרה הזו הגוף הוא זכר יחיד. התרגום הוא הוא כתב. אותו שורש בשתי צורות: كتب עבר, يكتب הווה. התרגום הולך אחרי הקידומת, לא אחרי המשמעות לבדה.",
+      "tile_role": "worked_example",
+      "kind": "understanding",
+      "body_content": "كتب"
+    },
+    {
+      "id": "t_past_guided_practice",
+      "type": "practice",
+      "title": "עבר: 3",
+      "body_he": "كتب הוא הוא כתב. מה פירוש كتب?",
+      "tile_role": "guided_practice",
+      "kind": "understanding",
+      "choices": [
+        {
+          "id": "a",
+          "label": "הוא כתב"
+        },
+        {
+          "id": "b",
+          "label": "הוא כותב"
+        },
+        {
+          "id": "c",
+          "label": "היא כתבה"
+        }
+      ],
+      "correct": "a",
+      "feedback_ok": "נכון. كتب הוא עבר, הוא.",
+      "feedback_try": "ההווה הוא يكتب.",
+      "body_content": "كتب"
+    },
+    {
+      "id": "t_past_independent_practice",
+      "type": "practice",
+      "title": "עבר: 4",
+      "body_he": "كتب הוא הוא כתב. מה פירוש كتب?",
+      "tile_role": "independent_practice",
+      "kind": "understanding",
+      "choices": [
+        {
+          "id": "a",
+          "label": "הוא כתב"
+        },
+        {
+          "id": "b",
+          "label": "הוא כותב"
+        },
+        {
+          "id": "c",
+          "label": "היא כתבה"
+        }
+      ],
+      "correct": "a",
+      "feedback_ok": "נכון. كتب הוא עבר, הוא.",
+      "feedback_try": "ההווה הוא يكتب.",
+      "body_content": "كتب"
+    },
+    {
+      "id": "t_past_quick_check",
+      "type": "check",
+      "title": "עבר: 5",
+      "body_he": "كتب הוא הוא כתב. מה פירוש كتب?",
+      "tile_role": "quick_check",
+      "kind": "understanding",
+      "choices": [
+        {
+          "id": "a",
+          "label": "הוא כתב"
+        },
+        {
+          "id": "b",
+          "label": "הוא כותב"
+        },
+        {
+          "id": "c",
+          "label": "היא כתבה"
+        }
+      ],
+      "correct": "a",
+      "feedback_ok": "נכון. كتب הוא עבר, הוא.",
+      "feedback_try": "ההווה הוא يكتب.",
+      "body_content": "كتب"
+    },
+    {
+      "id": "t_spoken_explanation",
+      "type": "learn",
+      "title": "דיבור",
+      "body_he": "بدي היא צורת דיבור של רצון: אני רוצה. היא אינה פועל ספרותי, והיא אינה המילה كتاب. במאגר הדיבור רואים אותה בראש בקשה. דוגמה. بدي מים נשמע כדיבור: אני רוצה מים. אין כאן כתיבה ואין עבר. מי שכותב מכתב ספרותי יבחר בפועל אחר לאותו רצון. טעות נפוצה היא לתרגם את بدي ל«אני כתבתי» בגלל צליל קרוב לשורש הכתיבה, או לתרגם לספר. שלוש האותיות אינן كتاب. بدي היא אני רוצה. بدي פותחת בקשה מדוברת, אני רוצה, ואינה שם של ספר. كتاب נכתבת אחרת, ואין כאן דיווח על כתיבה בעבר.",
+      "tile_role": "explanation",
+      "kind": "understanding",
+      "speak_text": "بدي",
+      "body_content": "بدي"
+    },
+    {
+      "id": "t_spoken_worked_example",
+      "type": "learn",
+      "title": "דיבור: 2",
+      "body_he": "שומעים את بدي בתחילת תור דיבור. הדובר מבקש משהו, לא מדווח על כתיבה ולא מוסר שם של חפץ. דוגמה. אחרי بدي באה המילה של מה שרוצים, כמו מים. התרגום של הפתיחה נשאר אני רוצה, והמילה השנייה היא הדבר. טעות נפוצה היא לחפש את بدي במילון של פעלים ספרותיים בלבד ולקרוא אותה כעבר. זו צורת דיבור. המשמעות היא אני רוצה. אחרי بدي באה המילה של מה שרוצים. הפתיחה נשארת אני רוצה, והיא אינה נשלפת מטבלת העבר הספרותי ולא מספר.",
+      "tile_role": "worked_example",
+      "kind": "understanding",
+      "body_content": "بدي"
+    },
+    {
+      "id": "t_spoken_guided_practice",
+      "type": "practice",
+      "title": "דיבור: 3",
+      "body_he": "בדיבור, בדוגמאות של מאגר המשרד, בدي מסמן רצון: אני רוצה. מה קרוב ל־بدي?",
+      "tile_role": "guided_practice",
+      "kind": "understanding",
+      "choices": [
+        {
+          "id": "a",
+          "label": "אני רוצה"
+        },
+        {
+          "id": "b",
+          "label": "אני כתבתי"
+        },
+        {
+          "id": "c",
+          "label": "ספר"
+        }
+      ],
+      "correct": "a",
+      "feedback_ok": "נכון. بدي הוא צורת דיבור של רצון.",
+      "feedback_try": "זו אינה מילת ספר.",
+      "body_content": "بدي",
+      "speak_text": "بدي"
+    },
+    {
+      "id": "t_spoken_independent_practice",
+      "type": "practice",
+      "title": "דיבור: 4",
+      "body_he": "בדיבור, בדוגמאות של מאגר המשרד, בدي מסמן רצון: אני רוצה. מה קרוב ל־بدي?",
+      "tile_role": "independent_practice",
+      "kind": "understanding",
+      "choices": [
+        {
+          "id": "a",
+          "label": "אני רוצה"
+        },
+        {
+          "id": "b",
+          "label": "אני כתבתי"
+        },
+        {
+          "id": "c",
+          "label": "ספר"
+        }
+      ],
+      "correct": "a",
+      "feedback_ok": "נכון. بدي הוא צורת דיבור של רצון.",
+      "feedback_try": "זו אינה מילת ספר.",
+      "body_content": "بدي",
+      "speak_text": "بدي"
+    },
+    {
+      "id": "t_spoken_quick_check",
+      "type": "check",
+      "title": "דיבור: 5",
+      "body_he": "בדיבור, בדוגמאות של מאגר המשרד, בدي מסמן רצון: אני רוצה. מה קרוב ל־بدي?",
+      "tile_role": "quick_check",
+      "kind": "understanding",
+      "choices": [
+        {
+          "id": "a",
+          "label": "אני רוצה"
+        },
+        {
+          "id": "b",
+          "label": "אני כתבתי"
+        },
+        {
+          "id": "c",
+          "label": "ספר"
+        }
+      ],
+      "correct": "a",
+      "feedback_ok": "נכון. بدي הוא צורת דיבור של רצון.",
+      "feedback_try": "זו אינה מילת ספר.",
+      "body_content": "بدي",
+      "speak_text": "بدي"
+    },
+    {
+      "id": "t_end",
+      "type": "celebrate",
+      "title": "סוף הדרך",
+      "body_he": "סיימת את דרך הפועל."
+    }
+  ]
+}

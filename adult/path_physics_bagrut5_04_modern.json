@@ -1,0 +1,361 @@
+{
+  "id": "path_physics_bagrut5_04_modern",
+  "titles": {
+    "he": "קרינה וחומר",
+    "en": "Radiation and matter",
+    "ar": "إشعاع ومادة"
+  },
+  "blurbs": {
+    "he": "החלק המודרני בתוכנית: פוטון ורמות אנרגיה, בניסוח איכותי. בלי מעבדה.",
+    "en": "The modern part: photon and energy levels, qualitative. No lab.",
+    "ar": "الفوتون ومستويات الطاقة. بلا مختبر."
+  },
+  "subject": "physics",
+  "group_ids": [
+    "adult"
+  ],
+  "emoji": "ℏ",
+  "explain_locale": "he",
+  "content_locale": "he",
+  "estimated_minutes": 160,
+  "prerequisite_path_ids": [
+    "path_physics_bagrut5_00_placement"
+  ],
+  "placement_route": {
+    "from_placement": "path_physics_bagrut5_00_placement",
+    "band_min": 4,
+    "band_max": 8
+  },
+  "topics": [
+    {
+      "id": "t_photon",
+      "titles": {
+        "he": "פוטון",
+        "en": "Photon"
+      },
+      "emoji": "ℏ",
+      "level": 1,
+      "node_ids": [
+        "t_photon_explanation",
+        "t_photon_worked_example",
+        "t_photon_guided_practice",
+        "t_photon_independent_practice",
+        "t_photon_quick_check"
+      ]
+    },
+    {
+      "id": "t_photo",
+      "titles": {
+        "he": "אפקט פוטואלקטרי",
+        "en": "Photoelectric"
+      },
+      "emoji": "ℏ",
+      "level": 2,
+      "node_ids": [
+        "t_photo_explanation",
+        "t_photo_worked_example",
+        "t_photo_guided_practice",
+        "t_photo_independent_practice",
+        "t_photo_quick_check"
+      ]
+    },
+    {
+      "id": "t_level",
+      "titles": {
+        "he": "רמות",
+        "en": "Levels"
+      },
+      "emoji": "ℏ",
+      "level": 3,
+      "node_ids": [
+        "t_level_explanation",
+        "t_level_worked_example",
+        "t_level_guided_practice",
+        "t_level_independent_practice",
+        "t_level_quick_check",
+        "t_end"
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "id": "t_photon_explanation",
+      "type": "learn",
+      "title": "פוטון",
+      "body_he": "אנרגיית פוטון שווה קבוע פלאנק כפול התדירות. הקבוע אינו תלוי בעוצמת האור. אם התדירות גדלה פי 3, האנרגיה גדלה פי 3. העוצמה משנה כמה פוטונים מגיעים, לא את האנרגיה של כל אחד. דוגמה. פוטון בתדירות f נושא אנרגיה E. פוטון בתדירות 3f נושא 3E. אורך הגל קטן פי 3, כי מהירות האור קבועה והיא מכפלת התדירות באורך הגל. טעות נפוצה היא לחשוב שאור חזק יותר מעלה את אנרגיית הפוטון הבודד. מנורה חזקה באותו צבע פולטת יותר פוטונים מאותו סוג. כשהתדירות מוכפלת, אנרגיית כל פוטון מוכפלת.",
+      "tile_role": "explanation",
+      "kind": "understanding"
+    },
+    {
+      "id": "t_photon_worked_example",
+      "type": "learn",
+      "title": "פוטון: 2",
+      "body_he": "הולכים מהאנרגיה אל התדירות ואל אורך הגל. אם אנרגיית הפוטון הוכפלה, התדירות הוכפלה, כי E שווה h כפול f והקבוע h לא זז. מהירות האור c שווה f כפול אורך הגל. תדירות כפולה, באותה מהירות, מקצרת את אורך הגל לחצי. טעות נפוצה היא לומר שגם אורך הגל מוכפל. תדירות ואורך גל נעים בכיוונים הפוכים כשהמהירות קבועה. עוד טעות היא לקשור את ההכפלה לעוצמה. כאן השתנתה האנרגיה של פוטון אחד. התדירות כפולה ואורך הגל חצי. אנרגיה כפולה גוררת תדירות כפולה ואורך גל חצוי, כי מהירות האור נשארת. אורך הגל אינו גדל יחד עם התדירות.",
+      "tile_role": "worked_example",
+      "kind": "understanding"
+    },
+    {
+      "id": "t_photon_guided_practice",
+      "type": "practice",
+      "title": "פוטון: 3",
+      "body_he": "אנרגיית פוטון היא קבוע פלאנק כפול התדירות. אם התדירות מוכפלת, אנרגיית הפוטון?",
+      "tile_role": "guided_practice",
+      "kind": "understanding",
+      "choices": [
+        {
+          "id": "a",
+          "label": "מוכפלת"
+        },
+        {
+          "id": "b",
+          "label": "נשארת"
+        },
+        {
+          "id": "c",
+          "label": "יורדת לחצי"
+        }
+      ],
+      "correct": "a",
+      "feedback_ok": "נכון. E יחסית ל־f.",
+      "feedback_try": "הקבוע אינו משתנה."
+    },
+    {
+      "id": "t_photon_independent_practice",
+      "type": "practice",
+      "title": "פוטון: 4",
+      "body_he": "אנרגיית פוטון היא קבוע פלאנק כפול התדירות. אם התדירות מוכפלת, אנרגיית הפוטון?",
+      "tile_role": "independent_practice",
+      "kind": "understanding",
+      "choices": [
+        {
+          "id": "a",
+          "label": "מוכפלת"
+        },
+        {
+          "id": "b",
+          "label": "נשארת"
+        },
+        {
+          "id": "c",
+          "label": "יורדת לחצי"
+        }
+      ],
+      "correct": "a",
+      "feedback_ok": "נכון. E יחסית ל־f.",
+      "feedback_try": "הקבוע אינו משתנה."
+    },
+    {
+      "id": "t_photon_quick_check",
+      "type": "check",
+      "title": "פוטון: 5",
+      "body_he": "אנרגיית פוטון היא קבוע פלאנק כפול התדירות. אם התדירות מוכפלת, אנרגיית הפוטון?",
+      "tile_role": "quick_check",
+      "kind": "understanding",
+      "choices": [
+        {
+          "id": "a",
+          "label": "מוכפלת"
+        },
+        {
+          "id": "b",
+          "label": "נשארת"
+        },
+        {
+          "id": "c",
+          "label": "יורדת לחצי"
+        }
+      ],
+      "correct": "a",
+      "feedback_ok": "נכון. E יחסית ל־f.",
+      "feedback_try": "הקבוע אינו משתנה."
+    },
+    {
+      "id": "t_photo_explanation",
+      "type": "learn",
+      "title": "אפקט פוטואלקטרי",
+      "body_he": "באפקט פוטואלקטרי אלקטרונים נפלטים רק אם תדירות האור מגיעה לפחות לתדירות הסף של המתכת. מתחת לסף אין פליטה, גם אם האור חזק. העוצמה קובעת כמה אלקטרונים ייפלטו אחרי שהסף נחצה, לא אם הוא נחצה. דוגמה. תדירות הסף היא 5 כפול 10 בחזקת 14 הרץ, והאור שמאיר הוא 4 כפול 10 בחזקת 14 הרץ. התדירות נמוכה מהסף. גם אם מכפילים את העוצמה פי עשרה, לא נפלטים אלקטרונים. טעות נפוצה היא לקרב את המנורה או להגביר אותה ולצפות לפליטה. הקרבה מעלה עוצמה, לא תדירות. בדוגמה אין פליטה.",
+      "tile_role": "explanation",
+      "kind": "understanding"
+    },
+    {
+      "id": "t_photo_worked_example",
+      "type": "learn",
+      "title": "אפקט פוטואלקטרי: 2",
+      "body_he": "מעל הסף התמונה מתהפכת. אותו סף, 5 כפול 10 בחזקת 14 הרץ, ואור בתדירות גבוהה ממנו, גם אם הוא חלש. פליטה מתרחשת. אלקטרון בודד יכול לצאת, והאנרגיה הקינטית המרבית שלו היא h כפול ההפרש בין התדירות לסף. הגברת העוצמה תוסיף אלקטרונים, לא תחליף את הסף. טעות נפוצה היא לדרוש אור חזק כתנאי נוסף אחרי שהתדירות כבר מספיקה. התדירות היא הסף. בדוגמה הזו יש פליטה. מעל הסף יש פליטה גם כשהאור חלש. האנרגיה הקינטית המרבית נקבעת לפי עודף התדירות, והעוצמה רק מוסיפה אלקטרונים.",
+      "tile_role": "worked_example",
+      "kind": "understanding"
+    },
+    {
+      "id": "t_photo_guided_practice",
+      "type": "practice",
+      "title": "אפקט פוטואלקטרי: 3",
+      "body_he": "מתחת לתדירות סף אין פליטת אלקטרונים, גם אם האור חזק. תדירות מתחת לסף ואור חזק. האם נפלטים אלקטרונים?",
+      "tile_role": "guided_practice",
+      "kind": "understanding",
+      "choices": [
+        {
+          "id": "a",
+          "label": "לא"
+        },
+        {
+          "id": "b",
+          "label": "כן"
+        },
+        {
+          "id": "c",
+          "label": "רק אם המנורה קרובה"
+        }
+      ],
+      "correct": "a",
+      "feedback_ok": "נכון. הסף הוא בתדירות, לא בעוצמה.",
+      "feedback_try": "עוצמה אינה מחליפה תדירות סף."
+    },
+    {
+      "id": "t_photo_independent_practice",
+      "type": "practice",
+      "title": "אפקט פוטואלקטרי: 4",
+      "body_he": "מתחת לתדירות סף אין פליטת אלקטרונים, גם אם האור חזק. תדירות מתחת לסף ואור חזק. האם נפלטים אלקטרונים?",
+      "tile_role": "independent_practice",
+      "kind": "understanding",
+      "choices": [
+        {
+          "id": "a",
+          "label": "לא"
+        },
+        {
+          "id": "b",
+          "label": "כן"
+        },
+        {
+          "id": "c",
+          "label": "רק אם המנורה קרובה"
+        }
+      ],
+      "correct": "a",
+      "feedback_ok": "נכון. הסף הוא בתדירות, לא בעוצמה.",
+      "feedback_try": "עוצמה אינה מחליפה תדירות סף."
+    },
+    {
+      "id": "t_photo_quick_check",
+      "type": "check",
+      "title": "אפקט פוטואלקטרי: 5",
+      "body_he": "מתחת לתדירות סף אין פליטת אלקטרונים, גם אם האור חזק. תדירות מתחת לסף ואור חזק. האם נפלטים אלקטרונים?",
+      "tile_role": "quick_check",
+      "kind": "understanding",
+      "choices": [
+        {
+          "id": "a",
+          "label": "לא"
+        },
+        {
+          "id": "b",
+          "label": "כן"
+        },
+        {
+          "id": "c",
+          "label": "רק אם המנורה קרובה"
+        }
+      ],
+      "correct": "a",
+      "feedback_ok": "נכון. הסף הוא בתדירות, לא בעוצמה.",
+      "feedback_try": "עוצמה אינה מחליפה תדירות סף."
+    },
+    {
+      "id": "t_level_explanation",
+      "type": "learn",
+      "title": "רמות",
+      "body_he": "אטום פולט פוטון כשהוא יורד מרמת אנרגיה גבוהה לנמוכה. אנרגיית הפוטון שווה להפרש הרמות, לא לאחת הרמות לבדה. עלייה בין אותן רמות דורשת בליעה של פוטון באותה אנרגיה. דוגמה. רמה גבוהה של 5 אלקטרון־וולט ורמה נמוכה של 2. בירידה הפרש של 3 אלקטרון־וולט יוצא כפוטון. האטום נשאר אטום, רק במצב נמוך יותר. טעות נפוצה היא לומר שהאטום נעלם, או שהירידה בולעת פוטון. בליעה שייכת לעלייה. עוד טעות היא לחבר 5 ועוד 2. אנרגיית הפוטון כאן היא 3.",
+      "tile_role": "explanation",
+      "kind": "understanding"
+    },
+    {
+      "id": "t_level_worked_example",
+      "type": "learn",
+      "title": "רמות: 2",
+      "body_he": "אותן רמות, בכיוון העלייה. כדי לעלות מ־2 אלקטרון־וולט אל 5, האטום בולע פוטון של 3. פוטון של 1 אינו מספיק, כי אין רמת ביניים בדוגמה הזו, וההפרש חייב להתאים. פוטון של 4 גם הוא אינו נקלט במעבר הזה, כי יישאר עודף שאינו שווה להפרש. טעות נפוצה היא לחשוב שכל פוטון מעל ההפרש נקלט והעודף הופך לחום בתוך הכלל הפשוט של רמות. במעבר בין שתי רמות האנרגיה שווה להפרש. כאן נבלע פוטון של 3 אלקטרון־וולט. המעבר מ־2 אל 5 דורש בדיוק 3 אלקטרון־וולט. פוטון של 1 קטן מההפרש, ופוטון של 4 אינו שווה לו.",
+      "tile_role": "worked_example",
+      "kind": "understanding"
+    },
+    {
+      "id": "t_level_guided_practice",
+      "type": "practice",
+      "title": "רמות: 3",
+      "body_he": "אטום פולט פוטון כשהוא יורד מרמה גבוהה לנמוכה. הפרש הרמות הוא אנרגיית הפוטון. ירידה מרמה גבוהה לנמוכה. מה קורה לאנרגיה?",
+      "tile_role": "guided_practice",
+      "kind": "understanding",
+      "choices": [
+        {
+          "id": "a",
+          "label": "נפלט פוטון"
+        },
+        {
+          "id": "b",
+          "label": "נבלע פוטון בהכרח"
+        },
+        {
+          "id": "c",
+          "label": "האטום נעלם"
+        }
+      ],
+      "correct": "a",
+      "feedback_ok": "נכון. הפרש הרמות יוצא כפוטון.",
+      "feedback_try": "בליעה היא עלייה, לא ירידה."
+    },
+    {
+      "id": "t_level_independent_practice",
+      "type": "practice",
+      "title": "רמות: 4",
+      "body_he": "אטום פולט פוטון כשהוא יורד מרמה גבוהה לנמוכה. הפרש הרמות הוא אנרגיית הפוטון. ירידה מרמה גבוהה לנמוכה. מה קורה לאנרגיה?",
+      "tile_role": "independent_practice",
+      "kind": "understanding",
+      "choices": [
+        {
+          "id": "a",
+          "label": "נפלט פוטון"
+        },
+        {
+          "id": "b",
+          "label": "נבלע פוטון בהכרח"
+        },
+        {
+          "id": "c",
+          "label": "האטום נעלם"
+        }
+      ],
+      "correct": "a",
+      "feedback_ok": "נכון. הפרש הרמות יוצא כפוטון.",
+      "feedback_try": "בליעה היא עלייה, לא ירידה."
+    },
+    {
+      "id": "t_level_quick_check",
+      "type": "check",
+      "title": "רמות: 5",
+      "body_he": "אטום פולט פוטון כשהוא יורד מרמה גבוהה לנמוכה. הפרש הרמות הוא אנרגיית הפוטון. ירידה מרמה גבוהה לנמוכה. מה קורה לאנרגיה?",
+      "tile_role": "quick_check",
+      "kind": "understanding",
+      "choices": [
+        {
+          "id": "a",
+          "label": "נפלט פוטון"
+        },
+        {
+          "id": "b",
+          "label": "נבלע פוטון בהכרח"
+        },
+        {
+          "id": "c",
+          "label": "האטום נעלם"
+        }
+      ],
+      "correct": "a",
+      "feedback_ok": "נכון. הפרש הרמות יוצא כפוטון.",
+      "feedback_try": "בליעה היא עלייה, לא ירידה."
+    },
+    {
+      "id": "t_end",
+      "type": "celebrate",
+      "title": "סוף הדרך",
+      "body_he": "סיימת את דרך הקרינה והחומר."
+    }
+  ]
+}

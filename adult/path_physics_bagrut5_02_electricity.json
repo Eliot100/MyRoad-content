@@ -1,0 +1,361 @@
+{
+  "id": "path_physics_bagrut5_02_electricity",
+  "titles": {
+    "he": "חשמל",
+    "en": "Electricity",
+    "ar": "كهرباء"
+  },
+  "blurbs": {
+    "he": "זרם, חוק אום, ונגדים בטור. מגנטיות היא דרך נפרדת, לא שאלון מועתק.",
+    "en": "Current, Ohm's law, and resistors in series.",
+    "ar": "تيار وقانون أوم ومقاومات على التوالي."
+  },
+  "subject": "physics",
+  "group_ids": [
+    "adult"
+  ],
+  "emoji": "Ω",
+  "explain_locale": "he",
+  "content_locale": "he",
+  "estimated_minutes": 200,
+  "prerequisite_path_ids": [
+    "path_physics_bagrut5_00_placement"
+  ],
+  "placement_route": {
+    "from_placement": "path_physics_bagrut5_00_placement",
+    "band_min": 2,
+    "band_max": 2
+  },
+  "topics": [
+    {
+      "id": "t_ohm",
+      "titles": {
+        "he": "חוק אום",
+        "en": "Ohm's law"
+      },
+      "emoji": "Ω",
+      "level": 1,
+      "node_ids": [
+        "t_ohm_explanation",
+        "t_ohm_worked_example",
+        "t_ohm_guided_practice",
+        "t_ohm_independent_practice",
+        "t_ohm_quick_check"
+      ]
+    },
+    {
+      "id": "t_series",
+      "titles": {
+        "he": "טור",
+        "en": "Series"
+      },
+      "emoji": "Ω",
+      "level": 2,
+      "node_ids": [
+        "t_series_explanation",
+        "t_series_worked_example",
+        "t_series_guided_practice",
+        "t_series_independent_practice",
+        "t_series_quick_check"
+      ]
+    },
+    {
+      "id": "t_power",
+      "titles": {
+        "he": "הספק",
+        "en": "Power"
+      },
+      "emoji": "Ω",
+      "level": 3,
+      "node_ids": [
+        "t_power_explanation",
+        "t_power_worked_example",
+        "t_power_guided_practice",
+        "t_power_independent_practice",
+        "t_power_quick_check",
+        "t_end"
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "id": "t_ohm_explanation",
+      "type": "learn",
+      "title": "חוק אום",
+      "body_he": "חוק אום: המתח שווה הזרם כפול ההתנגדות. וולט שווה אמפר כפול אום. משלושת הגדלים, כל אחד הוא מנה או מכפלה של השניים האחרים. דוגמה. המתח 12 וולט והזרם 3 אמפר. ההתנגדות היא 12 חלקי 3, כלומר 4 אום. בדיקה: 3 כפול 4 חוזר ל־12. טעות נפוצה היא לכפול 12 ב־3 ולקבל 36, כאילו תמיד כופלים את שני המספרים הכתובים. כאן שניהם אינם הזרם וההתנגדות. עוד טעות היא לחבר 12 ועוד 3. המתח והזרם אינם נסכמים לאום. ההתנגדות בדוגמה היא 4 אום.",
+      "tile_role": "explanation",
+      "kind": "understanding"
+    },
+    {
+      "id": "t_ohm_worked_example",
+      "type": "learn",
+      "title": "חוק אום: 2",
+      "body_he": "מוצאים זרם. המתח 9 וולט וההתנגדות 3 אום. הזרם הוא 9 חלקי 3, כלומר 3 אמפר. בדיקה לפי החוק: 3 אמפר כפול 3 אום שווים 9 וולט. טעות נפוצה היא לכפול 9 ב־3 ולקבל 27 וולט, שזה מתח חדש ולא הזרם. עוד טעות היא לחסר ולרשום 6. אום אינו נגרע מוולט. הזרם הסופי הוא 3 אמפר. 9 וולט חלקי 3 אום הם 3 אמפר. 3 כפול 3 מחזיר 9, אז החוק סגור. 27 היה מכפלה מיותרת, ו־6 היה חיסור של יחידות שונות. אי אפשר לחסר וולט מאום, והזרם נשאר 3 אמפר.",
+      "tile_role": "worked_example",
+      "kind": "understanding"
+    },
+    {
+      "id": "t_ohm_guided_practice",
+      "type": "practice",
+      "title": "חוק אום: 3",
+      "body_he": "המתח שווה זרם כפול התנגדות. זרם 2 אמפר והתנגדות 4 אום. מה המתח?",
+      "tile_role": "guided_practice",
+      "kind": "understanding",
+      "choices": [
+        {
+          "id": "a",
+          "label": "8 וולט"
+        },
+        {
+          "id": "b",
+          "label": "2 וולט"
+        },
+        {
+          "id": "c",
+          "label": "6 וולט"
+        }
+      ],
+      "correct": "a",
+      "feedback_ok": "נכון. V = IR = 8.",
+      "feedback_try": "מכפלה של זרם והתנגדות."
+    },
+    {
+      "id": "t_ohm_independent_practice",
+      "type": "practice",
+      "title": "חוק אום: 4",
+      "body_he": "המתח שווה זרם כפול התנגדות. זרם 2 אמפר והתנגדות 4 אום. מה המתח?",
+      "tile_role": "independent_practice",
+      "kind": "understanding",
+      "choices": [
+        {
+          "id": "a",
+          "label": "8 וולט"
+        },
+        {
+          "id": "b",
+          "label": "2 וולט"
+        },
+        {
+          "id": "c",
+          "label": "6 וולט"
+        }
+      ],
+      "correct": "a",
+      "feedback_ok": "נכון. V = IR = 8.",
+      "feedback_try": "מכפלה של זרם והתנגדות."
+    },
+    {
+      "id": "t_ohm_quick_check",
+      "type": "check",
+      "title": "חוק אום: 5",
+      "body_he": "המתח שווה זרם כפול התנגדות. זרם 2 אמפר והתנגדות 4 אום. מה המתח?",
+      "tile_role": "quick_check",
+      "kind": "understanding",
+      "choices": [
+        {
+          "id": "a",
+          "label": "8 וולט"
+        },
+        {
+          "id": "b",
+          "label": "2 וולט"
+        },
+        {
+          "id": "c",
+          "label": "6 וולט"
+        }
+      ],
+      "correct": "a",
+      "feedback_ok": "נכון. V = IR = 8.",
+      "feedback_try": "מכפלה של זרם והתנגדות."
+    },
+    {
+      "id": "t_series_explanation",
+      "type": "learn",
+      "title": "טור",
+      "body_he": "נגדים בטור יושבים זה אחרי זה על אותו מסלול זרם. ההתנגדות הכוללת היא סכום ההתנגדויות, והזרם זהה בכל אחד. דוגמה. 4 אום, 7 אום ו־9 אום בטור. 4 ועוד 7 הם 11, ועוד 9 הם 20. הסכום הוא 20 אום. אם המתח על השרשרת הוא 20 וולט, הזרם הוא 1 אמפר, ועל הנגד של 4 אום נופלים 4 וולט. טעות נפוצה היא לחשב כמו חיבור במקביל, מכפלה חלקי סכום. ל־2 אום ו־3 אום החישוב הזה נותן 1.2, וזה נכון למקביל ולא לטור. בטור של 4, 7 ו־9 התשובה היא 20 אום.",
+      "tile_role": "explanation",
+      "kind": "understanding"
+    },
+    {
+      "id": "t_series_worked_example",
+      "type": "learn",
+      "title": "טור: 2",
+      "body_he": "שני נגדים בטור, ואחד מהם קטן. 10 אום בטור עם 0.5 אום. הסכום הוא 10.5 אום. הנגד הקטן אינו מבטל את הגדול, כי בטור הזרם חייב לעבור בשניהם. טעות נפוצה היא להתעלם מ־0.5 ולרשום 10, או לחשב נוסחת מקביל: 10 כפול 0.5 חלקי 10.5, בערך 0.48 אום. במקביל אכן מתקבל פחות מהקטן, ובטור מתקבל יותר מהגדול. כאן החיבור הוא טור. ההתנגדות הכוללת היא 10.5 אום. בטור הזרם עובר גם ב־10 וגם בחצי האום, ולכן הסכום 10.5 גדול מהנגד הגדול. נוסחת המקביל אינה שייכת לחיבור הזה.",
+      "tile_role": "worked_example",
+      "kind": "understanding"
+    },
+    {
+      "id": "t_series_guided_practice",
+      "type": "practice",
+      "title": "טור: 3",
+      "body_he": "בטור, ההתנגדות הכוללת היא סכום ההתנגדויות. 2 אום בטור עם 3 אום. מה הסכום?",
+      "tile_role": "guided_practice",
+      "kind": "understanding",
+      "choices": [
+        {
+          "id": "a",
+          "label": "5 אום"
+        },
+        {
+          "id": "b",
+          "label": "6 אום"
+        },
+        {
+          "id": "c",
+          "label": "1.2 אום"
+        }
+      ],
+      "correct": "a",
+      "feedback_ok": "נכון. 2+3 = 5.",
+      "feedback_try": "בטור מחברים."
+    },
+    {
+      "id": "t_series_independent_practice",
+      "type": "practice",
+      "title": "טור: 4",
+      "body_he": "בטור, ההתנגדות הכוללת היא סכום ההתנגדויות. 2 אום בטור עם 3 אום. מה הסכום?",
+      "tile_role": "independent_practice",
+      "kind": "understanding",
+      "choices": [
+        {
+          "id": "a",
+          "label": "5 אום"
+        },
+        {
+          "id": "b",
+          "label": "6 אום"
+        },
+        {
+          "id": "c",
+          "label": "1.2 אום"
+        }
+      ],
+      "correct": "a",
+      "feedback_ok": "נכון. 2+3 = 5.",
+      "feedback_try": "בטור מחברים."
+    },
+    {
+      "id": "t_series_quick_check",
+      "type": "check",
+      "title": "טור: 5",
+      "body_he": "בטור, ההתנגדות הכוללת היא סכום ההתנגדויות. 2 אום בטור עם 3 אום. מה הסכום?",
+      "tile_role": "quick_check",
+      "kind": "understanding",
+      "choices": [
+        {
+          "id": "a",
+          "label": "5 אום"
+        },
+        {
+          "id": "b",
+          "label": "6 אום"
+        },
+        {
+          "id": "c",
+          "label": "1.2 אום"
+        }
+      ],
+      "correct": "a",
+      "feedback_ok": "נכון. 2+3 = 5.",
+      "feedback_try": "בטור מחברים."
+    },
+    {
+      "id": "t_power_explanation",
+      "type": "learn",
+      "title": "הספק",
+      "body_he": "הספק חשמלי שווה מתח כפול זרם. וולט כפול אמפר נותן ואט, שהוא ג'ול לשנייה. דוגמה. מתח של 12 וולט וזרם של 0.5 אמפר. 12 כפול חצי שווה 6. ההספק הוא 6 ואט. בדקה כזו המעגל מוסר 360 ג'ול, כי 6 כפול 60, אבל ההספק עצמו נשאר 6 ואט. טעות נפוצה היא לחלק 12 ב־0.5 ולקבל 24, שזה ההתנגדות באום לפי חוק אום, לא ההספק. עוד טעות היא לחבר 12 ועוד 0.5. ההספק בדוגמה הוא 6 ואט. 12 כפול חצי הוא 6 ואט, לא 24 אום. 24 היה מתח חלקי זרם, כלומר התנגדות, וההספק הוא דווקא המכפלה.",
+      "tile_role": "explanation",
+      "kind": "understanding"
+    },
+    {
+      "id": "t_power_worked_example",
+      "type": "learn",
+      "title": "הספק: 2",
+      "body_he": "זרם גדול יותר. מתח של 5 וולט וזרם של 4 אמפר. 5 כפול 4 שווה 20. ההספק הוא 20 ואט. ההתנגדות של אותו צרכן היא 5 חלקי 4, כלומר 1.25 אום, וזה מספר אחר. אפשר לבדוק גם דרך זרם בריבוע כפול התנגדות: 16 כפול 1.25 שווה 20. שני המסלולים נפגשים. טעות נפוצה היא לחלק 5 ב־4 ולעצור ב־1.25, או לחבר 5 ועוד 4 ולקבל 9. ההספק הסופי הוא 20 ואט. 5 כפול 4 הוא 20 ואט. 1.25 אום הוא המתח חלקי הזרם, ובדיקה שנייה: 16 כפול 1.25 חוזר אל אותם 20 ואט.",
+      "tile_role": "worked_example",
+      "kind": "understanding"
+    },
+    {
+      "id": "t_power_guided_practice",
+      "type": "practice",
+      "title": "הספק: 3",
+      "body_he": "ההספק שווה מתח כפול זרם. מתח 3 וולט וזרם 2 אמפר. מה ההספק?",
+      "tile_role": "guided_practice",
+      "kind": "understanding",
+      "choices": [
+        {
+          "id": "a",
+          "label": "6 ואט"
+        },
+        {
+          "id": "b",
+          "label": "1.5 ואט"
+        },
+        {
+          "id": "c",
+          "label": "5 ואט"
+        }
+      ],
+      "correct": "a",
+      "feedback_ok": "נכון. P = VI = 6.",
+      "feedback_try": "מכפלה, לא מנה."
+    },
+    {
+      "id": "t_power_independent_practice",
+      "type": "practice",
+      "title": "הספק: 4",
+      "body_he": "ההספק שווה מתח כפול זרם. מתח 3 וולט וזרם 2 אמפר. מה ההספק?",
+      "tile_role": "independent_practice",
+      "kind": "understanding",
+      "choices": [
+        {
+          "id": "a",
+          "label": "6 ואט"
+        },
+        {
+          "id": "b",
+          "label": "1.5 ואט"
+        },
+        {
+          "id": "c",
+          "label": "5 ואט"
+        }
+      ],
+      "correct": "a",
+      "feedback_ok": "נכון. P = VI = 6.",
+      "feedback_try": "מכפלה, לא מנה."
+    },
+    {
+      "id": "t_power_quick_check",
+      "type": "check",
+      "title": "הספק: 5",
+      "body_he": "ההספק שווה מתח כפול זרם. מתח 3 וולט וזרם 2 אמפר. מה ההספק?",
+      "tile_role": "quick_check",
+      "kind": "understanding",
+      "choices": [
+        {
+          "id": "a",
+          "label": "6 ואט"
+        },
+        {
+          "id": "b",
+          "label": "1.5 ואט"
+        },
+        {
+          "id": "c",
+          "label": "5 ואט"
+        }
+      ],
+      "correct": "a",
+      "feedback_ok": "נכון. P = VI = 6.",
+      "feedback_try": "מכפלה, לא מנה."
+    },
+    {
+      "id": "t_end",
+      "type": "celebrate",
+      "title": "סוף הדרך",
+      "body_he": "סיימת את דרך החשמל."
+    }
+  ]
+}

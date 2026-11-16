@@ -1,0 +1,361 @@
+{
+  "id": "path_physics_bagrut5_01_mechanics",
+  "titles": {
+    "he": "מכניקה",
+    "en": "Mechanics",
+    "ar": "ميكانيكا"
+  },
+  "blurbs": {
+    "he": "קינמטיקה, חוקי ניוטון ואנרגיה. לפי תוכנית 5 יחידות, בלי מעבדה.",
+    "en": "Kinematics, Newton's laws, and energy. No lab.",
+    "ar": "حركة وقوانين نيوتن وطاقة."
+  },
+  "subject": "physics",
+  "group_ids": [
+    "adult"
+  ],
+  "emoji": "Φ",
+  "explain_locale": "he",
+  "content_locale": "he",
+  "estimated_minutes": 240,
+  "prerequisite_path_ids": [
+    "path_physics_bagrut5_00_placement"
+  ],
+  "placement_route": {
+    "from_placement": "path_physics_bagrut5_00_placement",
+    "band_min": 1,
+    "band_max": 1
+  },
+  "topics": [
+    {
+      "id": "t_kin",
+      "titles": {
+        "he": "תנועה קצובה",
+        "en": "Constant velocity"
+      },
+      "emoji": "Φ",
+      "level": 1,
+      "node_ids": [
+        "t_kin_explanation",
+        "t_kin_worked_example",
+        "t_kin_guided_practice",
+        "t_kin_independent_practice",
+        "t_kin_quick_check"
+      ]
+    },
+    {
+      "id": "t_newton",
+      "titles": {
+        "he": "החוק השני",
+        "en": "Second law"
+      },
+      "emoji": "Φ",
+      "level": 2,
+      "node_ids": [
+        "t_newton_explanation",
+        "t_newton_worked_example",
+        "t_newton_guided_practice",
+        "t_newton_independent_practice",
+        "t_newton_quick_check"
+      ]
+    },
+    {
+      "id": "t_energy",
+      "titles": {
+        "he": "אנרגיה קינטית",
+        "en": "Kinetic energy"
+      },
+      "emoji": "Φ",
+      "level": 3,
+      "node_ids": [
+        "t_energy_explanation",
+        "t_energy_worked_example",
+        "t_energy_guided_practice",
+        "t_energy_independent_practice",
+        "t_energy_quick_check",
+        "t_end"
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "id": "t_kin_explanation",
+      "type": "learn",
+      "title": "תנועה קצובה",
+      "body_he": "בתנועה במהירות קבועה הדרך שווה המהירות כפול הזמן. אין כאן תאוצה, ולכן אין איבר של חצי תאוצה כפול זמן בריבוע. היחידות: מטר לשנייה כפול שנייה נותן מטר. דוגמה. מהירות של 6 מטר לשנייה במשך 5 שניות. 6 כפול 5 שווה 30. הגוף עובר 30 מטר. בכל שנייה נוספת מתווספים עוד 6 מטר, לא עוד 5. טעות נפוצה היא לחבר 6 ועוד 5 ולקבל 11, או לחלק 6 ב־5 ולקבל 1.2. 11 מטר היו מתאימים לחיבור של גדלים שונים, והמנה היא זמן או מספר בלי המשמעות של דרך. הדרך בדוגמה היא 30 מטר.",
+      "tile_role": "explanation",
+      "kind": "understanding"
+    },
+    {
+      "id": "t_kin_worked_example",
+      "type": "learn",
+      "title": "תנועה קצובה: 2",
+      "body_he": "הופכים את הנוסחה כשידועה הדרך. גוף נע במהירות קבועה ועבר 90 מטר ב־15 שניות. המהירות היא 90 חלקי 15, כלומר 6 מטר לשנייה. בדיקה: 6 כפול 15 חוזר ל־90. טעות נפוצה היא לכפול 90 ב־15 ולקבל דרך עצומה, או לחבר 90 ועוד 15. כשהזמן במכנה מתקבלת מהירות. עוד טעות היא לחלק 15 ב־90 ולקבל שישית מטר לשנייה, היפוך של המנה. המהירות הסופית היא 6 מטר לשנייה. 90 חלקי 15 הוא 6 מטר לשנייה. הכפל 90 כפול 15 אינו מהירות, והיפוך השבר נותן זמן של קטע בן מטר, לא את מהירות הגוף.",
+      "tile_role": "worked_example",
+      "kind": "understanding"
+    },
+    {
+      "id": "t_kin_guided_practice",
+      "type": "practice",
+      "title": "תנועה קצובה: 3",
+      "body_he": "במהירות קבועה, הדרך היא מהירות כפול זמן. מהירות 4 מטר לשנייה במשך 3 שניות. מה הדרך?",
+      "tile_role": "guided_practice",
+      "kind": "understanding",
+      "choices": [
+        {
+          "id": "a",
+          "label": "12 מטר"
+        },
+        {
+          "id": "b",
+          "label": "7 מטר"
+        },
+        {
+          "id": "c",
+          "label": "1.3 מטר"
+        }
+      ],
+      "correct": "a",
+      "feedback_ok": "נכון. 4×3 = 12.",
+      "feedback_try": "מכפלה, לא סכום."
+    },
+    {
+      "id": "t_kin_independent_practice",
+      "type": "practice",
+      "title": "תנועה קצובה: 4",
+      "body_he": "במהירות קבועה, הדרך היא מהירות כפול זמן. מהירות 4 מטר לשנייה במשך 3 שניות. מה הדרך?",
+      "tile_role": "independent_practice",
+      "kind": "understanding",
+      "choices": [
+        {
+          "id": "a",
+          "label": "12 מטר"
+        },
+        {
+          "id": "b",
+          "label": "7 מטר"
+        },
+        {
+          "id": "c",
+          "label": "1.3 מטר"
+        }
+      ],
+      "correct": "a",
+      "feedback_ok": "נכון. 4×3 = 12.",
+      "feedback_try": "מכפלה, לא סכום."
+    },
+    {
+      "id": "t_kin_quick_check",
+      "type": "check",
+      "title": "תנועה קצובה: 5",
+      "body_he": "במהירות קבועה, הדרך היא מהירות כפול זמן. מהירות 4 מטר לשנייה במשך 3 שניות. מה הדרך?",
+      "tile_role": "quick_check",
+      "kind": "understanding",
+      "choices": [
+        {
+          "id": "a",
+          "label": "12 מטר"
+        },
+        {
+          "id": "b",
+          "label": "7 מטר"
+        },
+        {
+          "id": "c",
+          "label": "1.3 מטר"
+        }
+      ],
+      "correct": "a",
+      "feedback_ok": "נכון. 4×3 = 12.",
+      "feedback_try": "מכפלה, לא סכום."
+    },
+    {
+      "id": "t_newton_explanation",
+      "type": "learn",
+      "title": "החוק השני",
+      "body_he": "החוק השני של ניוטון: הכוח השקול שווה מסה כפול תאוצה. הכוח בניוטון כשהמסה בקילוגרם והתאוצה במטר לשנייה בריבוע. זה מכפלה, לא סכום. דוגמה. מסה של 5 קילוגרם ותאוצה של 2 מטר לשנייה בריבוע. 5 כפול 2 שווה 10. הכוח השקול הוא 10 ניוטון בכיוון התאוצה. אם שני כוחות פועלים והשקול הוא 10, אין צורך שכל כוח לחוד יהיה 10. טעות נפוצה היא לחבר 5 ועוד 2 ולקבל 7, או לחלק 5 ב־2 ולקבל 2.5. 7 ניוטון אינם המכפלה. התשובה היא 10 ניוטון.",
+      "tile_role": "explanation",
+      "kind": "understanding"
+    },
+    {
+      "id": "t_newton_worked_example",
+      "type": "learn",
+      "title": "החוק השני: 2",
+      "body_he": "מוצאים תאוצה מתוך כוח ומסה. כוח שקול של 20 ניוטון פועל על מסה של 4 קילוגרם. התאוצה היא 20 חלקי 4, כלומר 5 מטר לשנייה בריבוע, בכיוון הכוח. בדיקה: 4 כפול 5 חוזר ל־20. טעות נפוצה היא לכפול 20 ב־4 ולקבל 80, שזה היה נכון רק אם חיפשו כוח ממסה ותאוצה והמספרים היו אחרים. כאן הכוח ידוע. עוד טעות היא לחסר מסה מכוח ולרשום 16. ניוטון וקילוגרם אינם נחסרים. התאוצה הסופית היא 5 מטר לשנייה בריבוע. 20 חלקי 4 הוא 5 מטר לשנייה בריבוע. 4 כפול 5 מחזיר את 20 הניוטון, והחיסור 16 מערבב יחידות שאינן נחסרות.",
+      "tile_role": "worked_example",
+      "kind": "understanding"
+    },
+    {
+      "id": "t_newton_guided_practice",
+      "type": "practice",
+      "title": "החוק השני: 3",
+      "body_he": "החוק השני: הכוח השקול שווה מסה כפול תאוצה. מסה 2 קילוגרם ותאוצה 3 מטר לשנייה בריבוע. מה הכוח השקול?",
+      "tile_role": "guided_practice",
+      "kind": "understanding",
+      "choices": [
+        {
+          "id": "a",
+          "label": "6 ניוטון"
+        },
+        {
+          "id": "b",
+          "label": "5 ניוטון"
+        },
+        {
+          "id": "c",
+          "label": "1.5 ניוטון"
+        }
+      ],
+      "correct": "a",
+      "feedback_ok": "נכון. F = ma = 6.",
+      "feedback_try": "מסה כפול תאוצה."
+    },
+    {
+      "id": "t_newton_independent_practice",
+      "type": "practice",
+      "title": "החוק השני: 4",
+      "body_he": "החוק השני: הכוח השקול שווה מסה כפול תאוצה. מסה 2 קילוגרם ותאוצה 3 מטר לשנייה בריבוע. מה הכוח השקול?",
+      "tile_role": "independent_practice",
+      "kind": "understanding",
+      "choices": [
+        {
+          "id": "a",
+          "label": "6 ניוטון"
+        },
+        {
+          "id": "b",
+          "label": "5 ניוטון"
+        },
+        {
+          "id": "c",
+          "label": "1.5 ניוטון"
+        }
+      ],
+      "correct": "a",
+      "feedback_ok": "נכון. F = ma = 6.",
+      "feedback_try": "מסה כפול תאוצה."
+    },
+    {
+      "id": "t_newton_quick_check",
+      "type": "check",
+      "title": "החוק השני: 5",
+      "body_he": "החוק השני: הכוח השקול שווה מסה כפול תאוצה. מסה 2 קילוגרם ותאוצה 3 מטר לשנייה בריבוע. מה הכוח השקול?",
+      "tile_role": "quick_check",
+      "kind": "understanding",
+      "choices": [
+        {
+          "id": "a",
+          "label": "6 ניוטון"
+        },
+        {
+          "id": "b",
+          "label": "5 ניוטון"
+        },
+        {
+          "id": "c",
+          "label": "1.5 ניוטון"
+        }
+      ],
+      "correct": "a",
+      "feedback_ok": "נכון. F = ma = 6.",
+      "feedback_try": "מסה כפול תאוצה."
+    },
+    {
+      "id": "t_energy_explanation",
+      "type": "learn",
+      "title": "אנרגיה קינטית",
+      "body_he": "אנרגיה קינטית היא חצי המסה כפול המהירות בריבוע. הריבוע על המהירות בלבד, ואחר כך כופלים בחצי המסה. היחידה היא ג'ול. דוגמה. מסה 4 קילוגרם ומהירות 2 מטר לשנייה. המהירות בריבוע היא 4. חצי המסה הוא 2. 2 כפול 4 שווה 8. האנרגיה הקינטית היא 8 ג'ול. אם המהירות מוכפלת והמסה נשארת, האנרגיה גדלה פי 4, לא פי 2. טעות נפוצה היא לשכוח את הריבוע ולחשב חצי כפול 4 כפול 2, כלומר 4, או לשכוח את החצי ולחשב 4 כפול 4, כלומר 16. כאן יש גם חצי וגם ריבוע. התשובה היא 8 ג'ול.",
+      "tile_role": "explanation",
+      "kind": "understanding"
+    },
+    {
+      "id": "t_energy_worked_example",
+      "type": "learn",
+      "title": "אנרגיה קינטית: 2",
+      "body_he": "מסה קטנה ומהירות גדולה. מסה של 1 קילוגרם ומהירות של 10 מטר לשנייה. המהירות בריבוע היא 100. חצי המסה הוא חצי. חצי כפול 100 שווה 50. האנרגיה הקינטית היא 50 ג'ול. טעות נפוצה היא לחשב חצי כפול 1 כפול 10 ולקבל 5, בלי הריבוע, או 1 כפול 100 ולקבל 100 בלי החצי. עוד טעות היא לחבר 1 ועוד 10. המהירות נכנסת בריבוע כי העבודה שצברה את המהירות גדלה עם המהירות עצמה. התשובה הסופית היא 50 ג'ול. המהירות 10 עולה בריבוע ל־100, וחצי הקילוגרם מותיר 50 ג'ול. בלי הריבוע היו 5, ובלי החצי היו 100.",
+      "tile_role": "worked_example",
+      "kind": "understanding"
+    },
+    {
+      "id": "t_energy_guided_practice",
+      "type": "practice",
+      "title": "אנרגיה קינטית: 3",
+      "body_he": "אנרגיה קינטית היא חצי מסה כפול מהירות בריבוע. מסה 2 קילוגרם ומהירות 3 מטר לשנייה. מה האנרגיה הקינטית?",
+      "tile_role": "guided_practice",
+      "kind": "understanding",
+      "choices": [
+        {
+          "id": "a",
+          "label": "9 ג'ול"
+        },
+        {
+          "id": "b",
+          "label": "6 ג'ול"
+        },
+        {
+          "id": "c",
+          "label": "18 ג'ול"
+        }
+      ],
+      "correct": "a",
+      "feedback_ok": "נכון. 0.5×2×9 = 9.",
+      "feedback_try": "ריבוע המהירות, ואז חצי המסה."
+    },
+    {
+      "id": "t_energy_independent_practice",
+      "type": "practice",
+      "title": "אנרגיה קינטית: 4",
+      "body_he": "אנרגיה קינטית היא חצי מסה כפול מהירות בריבוע. מסה 2 קילוגרם ומהירות 3 מטר לשנייה. מה האנרגיה הקינטית?",
+      "tile_role": "independent_practice",
+      "kind": "understanding",
+      "choices": [
+        {
+          "id": "a",
+          "label": "9 ג'ול"
+        },
+        {
+          "id": "b",
+          "label": "6 ג'ול"
+        },
+        {
+          "id": "c",
+          "label": "18 ג'ול"
+        }
+      ],
+      "correct": "a",
+      "feedback_ok": "נכון. 0.5×2×9 = 9.",
+      "feedback_try": "ריבוע המהירות, ואז חצי המסה."
+    },
+    {
+      "id": "t_energy_quick_check",
+      "type": "check",
+      "title": "אנרגיה קינטית: 5",
+      "body_he": "אנרגיה קינטית היא חצי מסה כפול מהירות בריבוע. מסה 2 קילוגרם ומהירות 3 מטר לשנייה. מה האנרגיה הקינטית?",
+      "tile_role": "quick_check",
+      "kind": "understanding",
+      "choices": [
+        {
+          "id": "a",
+          "label": "9 ג'ול"
+        },
+        {
+          "id": "b",
+          "label": "6 ג'ול"
+        },
+        {
+          "id": "c",
+          "label": "18 ג'ול"
+        }
+      ],
+      "correct": "a",
+      "feedback_ok": "נכון. 0.5×2×9 = 9.",
+      "feedback_try": "ריבוע המהירות, ואז חצי המסה."
+    },
+    {
+      "id": "t_end",
+      "type": "celebrate",
+      "title": "סוף הדרך",
+      "body_he": "סיימת את דרך המכניקה."
+    }
+  ]
+}

@@ -1,0 +1,208 @@
+{
+  "series": [
+    {
+      "id": "english",
+      "title": "אנגלית 5 יחידות",
+      "roads": [
+        {
+          "id": "path_english_bagrut5_00_placement",
+          "title": "מבדק רמה לאנגלית",
+          "source": "main:path_english_bagrut5_00_placement.json"
+        },
+        {
+          "id": "path_english_bagrut5_01_zero",
+          "title": "מאפס",
+          "source": "main:path_english_bagrut5_01_zero.json"
+        },
+        {
+          "id": "path_english_bagrut5_02_present",
+          "title": "הווה ויום יום",
+          "source": "main:path_english_bagrut5_02_present.json"
+        },
+        {
+          "id": "path_english_bagrut5_03_time",
+          "title": "זמן וסיפור",
+          "source": "main:path_english_bagrut5_03_time.json"
+        },
+        {
+          "id": "path_english_bagrut5_04_accuracy",
+          "title": "דיוק",
+          "source": "main:path_english_bagrut5_04_accuracy.json"
+        },
+        {
+          "id": "path_english_bagrut5_05_module_e",
+          "title": "שאלון E",
+          "source": "main:path_english_bagrut5_05_module_e.json"
+        },
+        {
+          "id": "path_english_bagrut5_06_module_g",
+          "title": "שאלון G",
+          "source": "main:path_english_bagrut5_06_module_g.json"
+        },
+        {
+          "id": "path_english_bagrut5_07_literature_oral",
+          "title": "ספרות ודיבור",
+          "source": "main:path_english_bagrut5_07_literature_oral.json"
+        },
+        {
+          "id": "path_english_bagrut5_08_exam",
+          "title": "בחינה מלאה",
+          "source": "main:path_english_bagrut5_08_exam.json"
+        }
+      ]
+    },
+    {
+      "id": "math",
+      "title": "מתמטיקה 5 יחידות",
+      "roads": [
+        {
+          "id": "path_math_bagrut5_00_placement",
+          "title": "מבדק פתיחה",
+          "source": "main:path_math_bagrut5_00_placement.json"
+        },
+        {
+          "id": "path_math_bagrut5_01_algebra",
+          "title": "אלגברה",
+          "source": "main:path_math_bagrut5_01_algebra.json"
+        },
+        {
+          "id": "path_math_bagrut5_02_geometry",
+          "title": "גיאומטריה אוקלידית",
+          "source": "main:path_math_bagrut5_02_geometry.json"
+        },
+        {
+          "id": "path_math_bagrut5_03_trig",
+          "title": "טריגונומטריה במישור",
+          "source": "main:path_math_bagrut5_03_trig.json"
+        },
+        {
+          "id": "path_math_bagrut5_04_sequences",
+          "title": "סדרות ואינדוקציה",
+          "source": "main:path_math_bagrut5_04_sequences.json"
+        },
+        {
+          "id": "path_math_bagrut5_05_probability",
+          "title": "הסתברות",
+          "source": "main:path_math_bagrut5_05_probability.json"
+        },
+        {
+          "id": "path_math_bagrut5_06_functions",
+          "title": "פונקציות ונגזרת",
+          "source": "main:path_math_bagrut5_06_functions.json"
+        },
+        {
+          "id": "path_math_bagrut5_07_extrema",
+          "title": "חקירה ונקודות קיצון",
+          "source": "main:path_math_bagrut5_07_extrema.json"
+        },
+        {
+          "id": "path_math_bagrut5_08_integrals",
+          "title": "אינטגרלים ושטחים",
+          "source": "main:path_math_bagrut5_08_integrals.json"
+        },
+        {
+          "id": "path_math_bagrut5_09_analytic",
+          "title": "גיאומטריה אנליטית",
+          "source": "main:path_math_bagrut5_09_analytic.json"
+        },
+        {
+          "id": "path_math_bagrut5_10_vectors",
+          "title": "וקטורים וטריגונומטריה במרחב",
+          "source": "main:path_math_bagrut5_10_vectors.json"
+        },
+        {
+          "id": "path_math_bagrut5_11_complex",
+          "title": "מספרים מרוכבים",
+          "source": "main:path_math_bagrut5_11_complex.json"
+        },
+        {
+          "id": "path_math_bagrut5_12_exp_log",
+          "title": "מעריכית, לוגריתם וגידול",
+          "source": "main:path_math_bagrut5_12_exp_log.json"
+        },
+        {
+          "id": "path_math_bagrut5_13_exam",
+          "title": "בחינת סיום",
+          "source": "main:path_math_bagrut5_13_exam.json"
+        }
+      ]
+    },
+    {
+      "id": "arabic",
+      "title": "ערבית 5 יחידות",
+      "roads": [
+        {
+          "id": "path_arabic_bagrut5_00_placement",
+          "title": "מבדק רמה לערבית",
+          "source": "supergrok-picks-2026-11-05:path_arabic_bagrut5_00_placement.json"
+        },
+        {
+          "id": "path_arabic_bagrut5_01_script",
+          "title": "ערבית מאפס",
+          "source": "supergrok-picks-2026-11-05:path_arabic_bagrut5_01_script.json"
+        },
+        {
+          "id": "path_arabic_bagrut5_02_words",
+          "title": "מילים ומשפט קצר",
+          "source": "supergrok-picks-2026-11-05:path_arabic_bagrut5_02_words.json"
+        },
+        {
+          "id": "path_arabic_bagrut5_03_verbs",
+          "title": "פועל",
+          "source": "supergrok-picks-2026-11-05:path_arabic_bagrut5_03_verbs.json"
+        },
+        {
+          "id": "path_arabic_bagrut5_04_reading",
+          "title": "קריאה קצרה",
+          "source": "supergrok-picks-2026-11-05:path_arabic_bagrut5_04_reading.json"
+        },
+        {
+          "id": "path_arabic_bagrut5_05_exam",
+          "title": "לקראת בחינה",
+          "source": "supergrok-picks-2026-11-05:path_arabic_bagrut5_05_exam.json"
+        }
+      ]
+    },
+    {
+      "id": "physics",
+      "title": "פיזיקה 5 יחידות",
+      "roads": [
+        {
+          "id": "path_physics_bagrut5_00_placement",
+          "title": "מבדק רמה בפיזיקה",
+          "source": "supergrok-picks-2026-11-05:path_physics_bagrut5_00_placement.json"
+        },
+        {
+          "id": "path_physics_bagrut5_01_mechanics",
+          "title": "מכניקה",
+          "source": "supergrok-picks-2026-11-05:path_physics_bagrut5_01_mechanics.json"
+        },
+        {
+          "id": "path_physics_bagrut5_02_electricity",
+          "title": "חשמל",
+          "source": "supergrok-picks-2026-11-05:path_physics_bagrut5_02_electricity.json"
+        },
+        {
+          "id": "path_physics_bagrut5_03_waves",
+          "title": "גלים ואופטיקה",
+          "source": "supergrok-picks-2026-11-05:path_physics_bagrut5_03_waves.json"
+        },
+        {
+          "id": "path_physics_bagrut5_04_modern",
+          "title": "קרינה וחומר",
+          "source": "supergrok-picks-2026-11-05:path_physics_bagrut5_04_modern.json"
+        },
+        {
+          "id": "path_physics_bagrut5_05_magnetism",
+          "title": "מגנטיות",
+          "source": "supergrok-picks-2026-11-05:path_physics_bagrut5_05_magnetism.json"
+        },
+        {
+          "id": "path_physics_bagrut5_lab",
+          "title": "מעבדה",
+          "source": "supergrok-picks-2026-11-05:path_physics_bagrut5_lab.json"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,380 @@
+{
+  "id": "path_arabic_bagrut5_05_exam",
+  "titles": {
+    "he": "לקראת בחינה",
+    "en": "Toward the exam",
+    "ar": "نحو الامتحان"
+  },
+  "blurbs": {
+    "he": "סוגי משימה: קריאה, משפט, ודיבור. בלי שאלה שהועתקה משאלון.",
+    "en": "Task types: reading, a sentence, and speaking. No copied item.",
+    "ar": "قراءة وجملة وكلام. بلا سؤال منسوخ."
+  },
+  "subject": "arabic",
+  "group_ids": [
+    "adult"
+  ],
+  "emoji": "ه",
+  "explain_locale": "he",
+  "content_locale": "ar",
+  "estimated_minutes": 200,
+  "prerequisite_path_ids": [
+    "path_arabic_bagrut5_00_placement"
+  ],
+  "placement_route": {
+    "from_placement": "path_arabic_bagrut5_00_placement",
+    "band_min": 6,
+    "band_max": 8
+  },
+  "topics": [
+    {
+      "id": "t_readq",
+      "titles": {
+        "he": "שאלת קריאה",
+        "en": "Reading question"
+      },
+      "emoji": "ه",
+      "level": 1,
+      "node_ids": [
+        "t_readq_explanation",
+        "t_readq_worked_example",
+        "t_readq_guided_practice",
+        "t_readq_independent_practice",
+        "t_readq_quick_check"
+      ]
+    },
+    {
+      "id": "t_write",
+      "titles": {
+        "he": "משפט כתוב",
+        "en": "A written sentence"
+      },
+      "emoji": "ه",
+      "level": 2,
+      "node_ids": [
+        "t_write_explanation",
+        "t_write_worked_example",
+        "t_write_guided_practice",
+        "t_write_independent_practice",
+        "t_write_quick_check"
+      ]
+    },
+    {
+      "id": "t_oral",
+      "titles": {
+        "he": "תור דיבור",
+        "en": "A spoken turn"
+      },
+      "emoji": "ه",
+      "level": 3,
+      "node_ids": [
+        "t_oral_explanation",
+        "t_oral_worked_example",
+        "t_oral_guided_practice",
+        "t_oral_independent_practice",
+        "t_oral_quick_check",
+        "t_end"
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "id": "t_readq_explanation",
+      "type": "learn",
+      "title": "שאלת קריאה",
+      "body_he": "בשאלת קריאה התשובה כתובה במשפט, לא במאגר המילים הכללי. מחפשים את מילת השאלה ואת המילה שעונה עליה. דוגמה. القلم على المكتب פירושו העט על השולחן המשרדי. القلم הוא העט, على היא על, ו־المكتب הוא השולחן. לשאלה איפה העט עונים: על השולחן. לא עונים «בתיק» אם התיק אינו כתוב. טעות נפוצה היא לנחש מקום סביר ללימודים במקום לקרוא את المكتب. המילה הכתובה קובעת. העט על השולחן. القلم على المكتب: העט על השולחן. על נשארת على, והמקום נקרא מהמילה הכתובה, לא מניחוש של תיק או כיתה.",
+      "tile_role": "explanation",
+      "kind": "understanding",
+      "body_content": "الكتاب على الطاولة"
+    },
+    {
+      "id": "t_readq_worked_example",
+      "type": "learn",
+      "title": "שאלת קריאה: 2",
+      "body_he": "משפט מקום אחר. الولد في الحديقة פירושו הילד בגן. الولد הוא הילד, في היא ב־, ו־الحديقة היא הגן. לשאלה איפה הילד התשובה היא בגן. דוגמה. המילה האחרונה היא המקום, כמו במשפטי في הקודמים, אבל המקום אינו הבית ואינו השולחן. טעות נפוצה היא להעתיק מקום ממשפט שנקרא קודם. כל משפט עומד בפני עצמו. הילד בגן. الولد في الحديقة: הילד בגן. الحديقة אינה البيت ואינה الطاولة. כל משפט נותן את המקום שנכתב בו, לא מקום ממשפט קודם.",
+      "tile_role": "worked_example",
+      "kind": "understanding",
+      "body_content": "الكتاب على الطاولة"
+    },
+    {
+      "id": "t_readq_guided_practice",
+      "type": "practice",
+      "title": "שאלת קריאה: 3",
+      "body_he": "שואלים איפה, מי, ולמה. התשובה נמצאת במשפט, לא מנחשים. במשפט الكتاب على الطاولة, איפה הספר?",
+      "tile_role": "guided_practice",
+      "kind": "understanding",
+      "choices": [
+        {
+          "id": "a",
+          "label": "על השולחן"
+        },
+        {
+          "id": "b",
+          "label": "על הכיסא"
+        },
+        {
+          "id": "c",
+          "label": "בתיק"
+        }
+      ],
+      "correct": "a",
+      "feedback_ok": "נכון. على الطاولة הוא על השולחן.",
+      "feedback_try": "המילה الطاولة היא השולחן.",
+      "body_content": "الكتاب على الطاولة"
+    },
+    {
+      "id": "t_readq_independent_practice",
+      "type": "practice",
+      "title": "שאלת קריאה: 4",
+      "body_he": "שואלים איפה, מי, ולמה. התשובה נמצאת במשפט, לא מנחשים. במשפט الكتاب على الطاولة, איפה הספר?",
+      "tile_role": "independent_practice",
+      "kind": "understanding",
+      "choices": [
+        {
+          "id": "a",
+          "label": "על השולחן"
+        },
+        {
+          "id": "b",
+          "label": "על הכיסא"
+        },
+        {
+          "id": "c",
+          "label": "בתיק"
+        }
+      ],
+      "correct": "a",
+      "feedback_ok": "נכון. على الطاولة הוא על השולחן.",
+      "feedback_try": "המילה الطاولة היא השולחן.",
+      "body_content": "الكتاب على الطاولة"
+    },
+    {
+      "id": "t_readq_quick_check",
+      "type": "check",
+      "title": "שאלת קריאה: 5",
+      "body_he": "שואלים איפה, מי, ולמה. התשובה נמצאת במשפט, לא מנחשים. במשפט الكتاب على الطاولة, איפה הספר?",
+      "tile_role": "quick_check",
+      "kind": "understanding",
+      "choices": [
+        {
+          "id": "a",
+          "label": "על השולחן"
+        },
+        {
+          "id": "b",
+          "label": "על הכיסא"
+        },
+        {
+          "id": "c",
+          "label": "בתיק"
+        }
+      ],
+      "correct": "a",
+      "feedback_ok": "נכון. على الطاولة הוא על השולחן.",
+      "feedback_try": "המילה الطاولة היא השולחן.",
+      "body_content": "الكتاب على الطاولة"
+    },
+    {
+      "id": "t_write_explanation",
+      "type": "learn",
+      "title": "משפט כתוב",
+      "body_he": "أنا طالب הוא משפט שמני קצר: אני תלמיד. أنا היא אני, והמילה השנייה היא תלמיד. אין כאן «אתה» ואין «מורה». כינוי הגוף קובע מי מדבר. דוגמה. הדובר אומר על עצמו שהוא תלמיד. התרגום שומר על גוף ראשון. טעות נפוצה היא לתרגם את أنا ל«אתה» כי שני הכינויים קצרים ומופיעים יחד בשיעור, או להחליף תלמיד במורה. המורה היא מילה אחרת. أنا פותחת בגוף ראשון, והמשפט הוא אני תלמיד. أنا طالب הוא אני תלמיד. أنا אינה أنت, וطالب אינה מורה. הכינוי והשם נקראים שניהם.",
+      "tile_role": "explanation",
+      "kind": "understanding",
+      "body_content": "أنا طالب"
+    },
+    {
+      "id": "t_write_worked_example",
+      "type": "learn",
+      "title": "משפט כתוב: 2",
+      "body_he": "כינוי אחר ושם אחר. أنت עם המילה למורה פירושו אתה מורה, לא אני תלמיד. أنت היא אתה. דוגמה. מי שפונה לבן שיח ואומר أنت אינו מדבר על עצמו. הטעות להחליף ל־أنا הופכת את הפונה למדובר. טעות נפוצה היא לתרגם כל משפט שמני קצר ל«אני תלמיד» כי זה המשפט הראשון שנלמד. הכינוי והשם שניהם נקראים. כאן הפונים הוא אתה, והתפקיד הוא מורה. أنت מחליפה את הגוף הראשון, והשם שאחריה קובע את התפקיד. לא מתרגמים כל משפט שמני קצר אל אני תלמיד.",
+      "tile_role": "worked_example",
+      "kind": "understanding",
+      "body_content": "أنا طالب"
+    },
+    {
+      "id": "t_write_guided_practice",
+      "type": "practice",
+      "title": "משפט כתוב: 3",
+      "body_he": "משפט שמני קצר: أنا طالب. אני תלמיד. מה פירוש أنا طالب?",
+      "tile_role": "guided_practice",
+      "kind": "understanding",
+      "choices": [
+        {
+          "id": "a",
+          "label": "אני תלמיד"
+        },
+        {
+          "id": "b",
+          "label": "אתה תלמיד"
+        },
+        {
+          "id": "c",
+          "label": "אני מורה"
+        }
+      ],
+      "correct": "a",
+      "feedback_ok": "נכון. أنا אני, طالب תלמיד.",
+      "feedback_try": "أنت הוא אתה.",
+      "body_content": "أنا طالب"
+    },
+    {
+      "id": "t_write_independent_practice",
+      "type": "practice",
+      "title": "משפט כתוב: 4",
+      "body_he": "משפט שמני קצר: أنا طالب. אני תלמיד. מה פירוש أنا طالب?",
+      "tile_role": "independent_practice",
+      "kind": "understanding",
+      "choices": [
+        {
+          "id": "a",
+          "label": "אני תלמיד"
+        },
+        {
+          "id": "b",
+          "label": "אתה תלמיד"
+        },
+        {
+          "id": "c",
+          "label": "אני מורה"
+        }
+      ],
+      "correct": "a",
+      "feedback_ok": "נכון. أنا אני, طالب תלמיד.",
+      "feedback_try": "أنت הוא אתה.",
+      "body_content": "أنا طالب"
+    },
+    {
+      "id": "t_write_quick_check",
+      "type": "check",
+      "title": "משפט כתוב: 5",
+      "body_he": "משפט שמני קצר: أنا طالب. אני תלמיד. מה פירוש أنا طالب?",
+      "tile_role": "quick_check",
+      "kind": "understanding",
+      "choices": [
+        {
+          "id": "a",
+          "label": "אני תלמיד"
+        },
+        {
+          "id": "b",
+          "label": "אתה תלמיד"
+        },
+        {
+          "id": "c",
+          "label": "אני מורה"
+        }
+      ],
+      "correct": "a",
+      "feedback_ok": "נכון. أنا אני, طالب תלמיד.",
+      "feedback_try": "أنت הוא אתה.",
+      "body_content": "أنا طالب"
+    },
+    {
+      "id": "t_oral_explanation",
+      "type": "learn",
+      "title": "תור דיבור",
+      "body_he": "פותחים תור דיבור בשם ובברכה, לא ברשימת דקדוק ולא בשתיקה. המבנה: اسمي, אחר כך השם, ואחר כך كيفك. اسمي פירושה שמי, ו־كيفك שואלת מה שלומך. דוגמה. اسمي ואז שם פרטי, ואז كيفك, נשמע כפתיחה: אומרים איך קוראים לי ושואלים לשלום. אין כאן שאלון מועתק ואין ציון. טעות נפוצה היא לפתוח בהטיה של פועל מהשיעור הקודם, או לשתוק כי לא בטוחים בהטיה. הפתיחה המדוברת הזו אינה תרגיל דקדוק. היא שם וברכה. اسمי ואחר כך השם, ואחר כך كيفك, היא פתיחה שלמה. אין צורך להטות פועל לפני שמציגים את השם ושואלים לשלום.",
+      "tile_role": "explanation",
+      "kind": "understanding",
+      "speak_text": "كيفك",
+      "body_content": "كيفك"
+    },
+    {
+      "id": "t_oral_worked_example",
+      "type": "learn",
+      "title": "תור דיבור: 2",
+      "body_he": "אותה פתיחה עם שם אחר. אומרים اسمي, אומרים את השם ליילה, ומוסיפים كيفك. המשמעות: שמי ליילה, מה שלומך. השם מתחלף מאדם לאדם, והמסגרת נשארת. דוגמה. מי שדילג על اسمي ואמר רק كيفك שאל לשלום בלי להציג את עצמו. זו שאלה, לא פתיחה מלאה לפי המבנה הזה. טעות נפוצה היא להחליף את كيفك ברשימת מילים כתובות. בתור דיבור אומרים שם וברכה. הפתיחה היא שמי ליילה, מה שלומך. שמי ליילה ואחר כך שאלת השלום סוגרים פתיחה. كيفك לבדה שואלת בלי להציג שם, והמבנה כאן כולל את שני החלקים.",
+      "tile_role": "worked_example",
+      "kind": "understanding",
+      "body_content": "كيفك"
+    },
+    {
+      "id": "t_oral_guided_practice",
+      "type": "practice",
+      "title": "תור דיבור: 3",
+      "body_he": "פותחים בדיבור בשם ובברכה. הדוגמה המקורית: أنا اسمي سامع, كيفك. מה מתאים לפתיחת דיבור?",
+      "tile_role": "guided_practice",
+      "kind": "understanding",
+      "choices": [
+        {
+          "id": "a",
+          "label": "اسمي وברכה"
+        },
+        {
+          "id": "b",
+          "label": "רשימת דקדוק"
+        },
+        {
+          "id": "c",
+          "label": "שקט"
+        }
+      ],
+      "correct": "a",
+      "feedback_ok": "נכון. אומרים שם וברכה.",
+      "feedback_try": "אין כאן שאלון בעל פה מועתק.",
+      "body_content": "كيفك",
+      "speak_text": "كيفك"
+    },
+    {
+      "id": "t_oral_independent_practice",
+      "type": "practice",
+      "title": "תור דיבור: 4",
+      "body_he": "פותחים בדיבור בשם ובברכה. הדוגמה המקורית: أنا اسمي سامع, كيفك. מה מתאים לפתיחת דיבור?",
+      "tile_role": "independent_practice",
+      "kind": "understanding",
+      "choices": [
+        {
+          "id": "a",
+          "label": "اسمي وברכה"
+        },
+        {
+          "id": "b",
+          "label": "רשימת דקדוק"
+        },
+        {
+          "id": "c",
+          "label": "שקט"
+        }
+      ],
+      "correct": "a",
+      "feedback_ok": "נכון. אומרים שם וברכה.",
+      "feedback_try": "אין כאן שאלון בעל פה מועתק.",
+      "body_content": "كيفك",
+      "speak_text": "كيفك"
+    },
+    {
+      "id": "t_oral_quick_check",
+      "type": "check",
+      "title": "תור דיבור: 5",
+      "body_he": "פותחים בדיבור בשם ובברכה. הדוגמה המקורית: أنا اسمي سامع, كيفك. מה מתאים לפתיחת דיבור?",
+      "tile_role": "quick_check",
+      "kind": "understanding",
+      "choices": [
+        {
+          "id": "a",
+          "label": "اسمي وברכה"
+        },
+        {
+          "id": "b",
+          "label": "רשימת דקדוק"
+        },
+        {
+          "id": "c",
+          "label": "שקט"
+        }
+      ],
+      "correct": "a",
+      "feedback_ok": "נכון. אומרים שם וברכה.",
+      "feedback_try": "אין כאן שאלון בעל פה מועתק.",
+      "body_content": "كيفك",
+      "speak_text": "كيفك"
+    },
+    {
+      "id": "t_end",
+      "type": "celebrate",
+      "title": "סוף הדרך",
+      "body_he": "סיימת את הדרך לקראת הבחינה. זה אינו ציון משרד."
+    }
+  ]
+}
