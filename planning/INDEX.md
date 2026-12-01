@@ -24,6 +24,7 @@
 | Math 3 units (מתמטיקה 3 יח"ל) bagrut from zero (P15) | [math-bagrut3-from-zero.md](./math-bagrut3-from-zero.md) | Math / מתמטיקה | 3 יח"ל, new program: 35172 + 35371 + 35372 (weights and durations unverified) | planning |
 | Economics (כלכלה) bagrut from zero (P16) | [economics-bagrut-from-zero.md](./economics-bagrut-from-zero.md) | Economics / כלכלה | 2 יח"ל inside the 5-unit social-sciences cluster; paper 063281 (code, structure and 70% weight unverified); not מינהל וכלכלה | planning |
 | Sociology (סוציולוגיה) bagrut from zero (P17) | [sociology-bagrut-from-zero.md](./sociology-bagrut-from-zero.md) | Sociology / סוציולוגיה | 2 יח"ל inside the 5-unit social-sciences cluster; paper 065261 + internal 065273 (codes and structure unverified) | planning |
+| Pilot self-assessment and learning-method content gaps (desktop pilot) | [pilot-self-assessment-and-methods-gaps.md](./pilot-self-assessment-and-methods-gaps.md) | Cross-cutting / פיילוט המחשב | Item pools for before/after and spaced warmup on existing roads; no new JSON in this pass | planning |
 
 
 ### 2026-11-11 batch (overnight)
@@ -58,3 +59,8 @@ CS correction recorded in the outline: unit 5 exam choices are computational mod
 Picked **YAEL** over **CS bagrut5**: NITE YAEL format/scores/about pages all returned HTTP 200 with concrete structure; MoE CS deep links probed in this pass redirected to the pop home or returned 403, so a CS outline would have required inventing curriculum detail.
 
 Rules reminder: Markdown only here; never path JSON; platform must not load this folder as paths (loader discovers content via `*.json` rglob only).
+
+### 2026-12-02 (pilot daily)
+
+Added a planning inventory of content gaps for the desktop pilot's three guiding principles (complete materials, longitudinal self-assessment, effective methods). No path JSON. Does not touch AMIRNET PR #55, and does not change Math 5-unit decisions or invent stages. Recommended next content step: a reserved item pool for English road 01.
+
