@@ -25,6 +25,7 @@
 | Economics (כלכלה) bagrut from zero (P16) | [economics-bagrut-from-zero.md](./economics-bagrut-from-zero.md) | Economics / כלכלה | 2 יח"ל inside the 5-unit social-sciences cluster; paper 063281 (code, structure and 70% weight unverified); not מינהל וכלכלה | planning |
 | Sociology (סוציולוגיה) bagrut from zero (P17) | [sociology-bagrut-from-zero.md](./sociology-bagrut-from-zero.md) | Sociology / סוציולוגיה | 2 יח"ל inside the 5-unit social-sciences cluster; paper 065261 + internal 065273 (codes and structure unverified) | planning |
 | Pilot self-assessment and learning-method content gaps (desktop pilot) | [pilot-self-assessment-and-methods-gaps.md](./pilot-self-assessment-and-methods-gaps.md) | Cross-cutting / פיילוט המחשב | Item pools for before/after and spaced warmup on existing roads; no new JSON in this pass | planning |
+| Reserved self-assessment items for English roads 01 and 02 | [pilot-reserved-items-english-01-02.md](./pilot-reserved-items-english-01-02.md) | English / אנגלית 5 יח' (roads 01-02) | 3 before/after + 6 spaced-warmup items per road; planning only, no path JSON | planning |
 
 
 ### 2026-11-11 batch (overnight)
@@ -63,4 +64,9 @@ Rules reminder: Markdown only here; never path JSON; platform must not load this
 ### 2026-12-02 (pilot daily)
 
 Added a planning inventory of content gaps for the desktop pilot's three guiding principles (complete materials, longitudinal self-assessment, effective methods). No path JSON. Does not touch AMIRNET PR #55, and does not change Math 5-unit decisions or invent stages. Recommended next content step: a reserved item pool for English road 01.
+
+
+### 2026-12-02 (pilot daily, second pass)
+
+Added reserved before/after and spaced-warmup item pools for English bagrut 5-unit roads 01 and 02. Markdown only; no path JSON. Items were checked for zero stem or filled-sentence overlap with English roads 00, 01 and 02 on main.
 
