@@ -26,6 +26,7 @@
 | Sociology (סוציולוגיה) bagrut from zero (P17) | [sociology-bagrut-from-zero.md](./sociology-bagrut-from-zero.md) | Sociology / סוציולוגיה | 2 יח"ל inside the 5-unit social-sciences cluster; paper 065261 + internal 065273 (codes and structure unverified) | planning |
 | Pilot self-assessment and learning-method content gaps (desktop pilot) | [pilot-self-assessment-and-methods-gaps.md](./pilot-self-assessment-and-methods-gaps.md) | Cross-cutting / פיילוט המחשב | Item pools for before/after and spaced warmup on existing roads; no new JSON in this pass | planning |
 | Reserved self-assessment items for English roads 01 and 02 | [pilot-reserved-items-english-01-02.md](./pilot-reserved-items-english-01-02.md) | English / אנגלית 5 יח' (roads 01-02) | 3 before/after + 6 spaced-warmup items per road; planning only, no path JSON | planning |
+| Reserved self-assessment items for English road 03 | [pilot-reserved-items-english-03.md](./pilot-reserved-items-english-03.md) | English / אנגלית 5 יח' (road 03) | 3 before/after + 6 spaced-warmup items; planning only, no path JSON | planning |
 
 
 ### 2026-11-11 batch (overnight)
@@ -70,3 +71,6 @@ Added a planning inventory of content gaps for the desktop pilot's three guiding
 
 Added reserved before/after and spaced-warmup item pools for English bagrut 5-unit roads 01 and 02. Markdown only; no path JSON. Items were checked for zero stem or filled-sentence overlap with English roads 00, 01 and 02 on main.
 
+### 2026-12-03
+
+Added a reserved before/after and spaced-warmup item pool for English bagrut 5-unit road 03 (time and story), same structure as roads 01 and 02. Markdown only; no path JSON. Zero stem or filled-sentence overlap with English roads 00 to 08 on main and with the 01-02 pool.
