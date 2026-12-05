@@ -24,6 +24,11 @@
 | Math 3 units (מתמטיקה 3 יח"ל) bagrut from zero (P15) | [math-bagrut3-from-zero.md](./math-bagrut3-from-zero.md) | Math / מתמטיקה | 3 יח"ל, new program: 35172 + 35371 + 35372 (weights and durations unverified) | planning |
 | Economics (כלכלה) bagrut from zero (P16) | [economics-bagrut-from-zero.md](./economics-bagrut-from-zero.md) | Economics / כלכלה | 2 יח"ל inside the 5-unit social-sciences cluster; paper 063281 (code, structure and 70% weight unverified); not מינהל וכלכלה | planning |
 | Sociology (סוציולוגיה) bagrut from zero (P17) | [sociology-bagrut-from-zero.md](./sociology-bagrut-from-zero.md) | Sociology / סוציולוגיה | 2 יח"ל inside the 5-unit social-sciences cluster; paper 065261 + internal 065273 (codes and structure unverified) | planning |
+| Pilot self-assessment and learning-method content gaps (desktop pilot) | [pilot-self-assessment-and-methods-gaps.md](./pilot-self-assessment-and-methods-gaps.md) | Cross-cutting / פיילוט המחשב | Item pools for before/after and spaced warmup on existing roads; no new JSON in this pass | planning |
+| Reserved self-assessment items for English roads 01 and 02 | [pilot-reserved-items-english-01-02.md](./pilot-reserved-items-english-01-02.md) | English / אנגלית 5 יח' (roads 01-02) | 3 before/after + 6 spaced-warmup items per road; planning only, no path JSON | planning |
+| Reserved self-assessment items for English road 03 | [pilot-reserved-items-english-03.md](./pilot-reserved-items-english-03.md) | English / אנגלית 5 יח' (road 03) | 3 before/after + 6 spaced-warmup items; planning only, no path JSON | planning |
+| Reserved self-assessment items for English road 04 | [pilot-reserved-items-english-04.md](./pilot-reserved-items-english-04.md) | English / אנגלית 5 יח' (road 04) | 3 before/after + 6 spaced-warmup items; planning only, no path JSON | planning |
+| Reserved self-assessment items for English road 05 | [pilot-reserved-items-english-05.md](./pilot-reserved-items-english-05.md) | English / אנגלית 5 יח' (road 05) | 3 before/after on one new passage + 6 spaced-warmup items; planning only, no path JSON | planning |
 
 
 ### 2026-11-11 batch (overnight)
@@ -58,3 +63,24 @@ CS correction recorded in the outline: unit 5 exam choices are computational mod
 Picked **YAEL** over **CS bagrut5**: NITE YAEL format/scores/about pages all returned HTTP 200 with concrete structure; MoE CS deep links probed in this pass redirected to the pop home or returned 403, so a CS outline would have required inventing curriculum detail.
 
 Rules reminder: Markdown only here; never path JSON; platform must not load this folder as paths (loader discovers content via `*.json` rglob only).
+
+### 2026-12-02 (pilot daily)
+
+Added a planning inventory of content gaps for the desktop pilot's three guiding principles (complete materials, longitudinal self-assessment, effective methods). No path JSON. Does not touch AMIRNET PR #55, and does not change Math 5-unit decisions or invent stages. Recommended next content step: a reserved item pool for English road 01.
+
+
+### 2026-12-02 (pilot daily, second pass)
+
+Added reserved before/after and spaced-warmup item pools for English bagrut 5-unit roads 01 and 02. Markdown only; no path JSON. Items were checked for zero stem or filled-sentence overlap with English roads 00, 01 and 02 on main.
+
+### 2026-12-03
+
+Added a reserved before/after and spaced-warmup item pool for English bagrut 5-unit road 03 (time and story), same structure as roads 01 and 02. Markdown only; no path JSON. Zero stem or filled-sentence overlap with English roads 00 to 08 on main and with the 01-02 pool.
+
+### 2026-12-04
+
+Added a reserved before/after and spaced-warmup item pool for English bagrut 5-unit road 04 (accuracy), same structure as roads 01 to 03. Markdown only; no path JSON. Zero stem or filled-sentence overlap with English roads 00 to 08 on main and with the 01-03 pools.
+
+### 2026-12-05
+
+Added a reserved before/after and spaced-warmup item pool for English bagrut 5-unit road 05 (Module E reading), same structure as roads 01 to 04, with new original passages. Markdown only; no path JSON. Zero sentence overlap with English roads 00 to 08 on main and with the 01-04 pools.
