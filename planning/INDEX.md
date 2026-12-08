@@ -32,6 +32,7 @@
 | Reserved self-assessment items for English road 06 | [pilot-reserved-items-english-06.md](./pilot-reserved-items-english-06.md) | English / אנגלית 5 יח' (road 06) | 3 before/after (writer's purpose, reason vs definition or repeat, closing sentence) + 6 spaced-warmup items; planning only, no path JSON | planning |
 | Reserved self-assessment items for English road 07 | [pilot-reserved-items-english-07.md](./pilot-reserved-items-english-07.md) | English / אנגלית 5 יח' (road 07) | 3 before/after (what changes in a story, poem image, reason from the text vs outside fact or author guess) + 6 spaced-warmup items; text only, no speaking items (no audio field); planning only, no path JSON | planning |
 | Reserved self-assessment items for English road 08 | [pilot-reserved-items-english-08.md](./pilot-reserved-items-english-08.md) | English / אנגלית 5 יח' (road 08) | 3 before/after (main idea of a two-sided change, supported inference vs overreach, where accuracy counts and length vs range) + 6 spaced-warmup items; completes the 01 to 08 pools; planning only, no path JSON | planning |
+| Summary of reserved self-assessment pools, English roads 01 to 08 | [pilot-reserved-items-english-summary.md](./pilot-reserved-items-english-summary.md) | English / אנגלית 5 יח' (roads 01-08) | Item ids, can_do, gap, intervals, isomorphic map, fields for later platform use; planning only | planning |
 
 
 ### 2026-11-11 batch (overnight)
@@ -99,3 +100,7 @@ Added a reserved before/after and spaced-warmup item pool for English bagrut 5-u
 ### 2026-12-08
 
 Added a reserved before/after and spaced-warmup item pool for English bagrut 5-unit road 08 (full exam), same structure as roads 01 to 07, with new original passages. Scoring items use only the rules the road itself teaches. This completes reserved pools for teaching roads 01 to 08. Markdown only; no path JSON. Zero sentence overlap with English roads 00 to 08 on main and with the 01-07 pools.
+
+### 2026-12-08 evening (leftover-usage pass)
+
+Added a summary of all reserved English pools 01 to 08 (72 items: ids, can_do, gap, intervals, isomorphic map), shaped for later platform use. Doc 12 (MyRoad PR #260) is still not approved, so nothing was implemented. No path JSON.
