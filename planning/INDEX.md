@@ -104,3 +104,7 @@ Added a reserved before/after and spaced-warmup item pool for English bagrut 5-u
 ### 2026-12-08 evening (leftover-usage pass)
 
 Added a summary of all reserved English pools 01 to 08 (72 items: ids, can_do, gap, intervals, isomorphic map), shaped for later platform use. Doc 12 (MyRoad PR #260) is still not approved, so nothing was implemented. No path JSON.
+
+### 2026-12-09
+
+Added a reserved before/after and spaced-warmup item pool for the Hebrew lashon road (planning/pilot-reserved-items-hebrew-lashon.md): 9 items, 3 before/after and 6 isomorphic warmups (2 each at 1/3/7 days) on connectors in reading, number gender agreement and register. Drafted by SuperGrok, reviewed and fixed by hand: two register items that changed meaning were replaced. Markdown only; no path JSON (the lashon road is still a planning outline).
