@@ -33,6 +33,7 @@
 | Reserved self-assessment items for English road 07 | [pilot-reserved-items-english-07.md](./pilot-reserved-items-english-07.md) | English / אנגלית 5 יח' (road 07) | 3 before/after (what changes in a story, poem image, reason from the text vs outside fact or author guess) + 6 spaced-warmup items; text only, no speaking items (no audio field); planning only, no path JSON | planning |
 | Reserved self-assessment items for English road 08 | [pilot-reserved-items-english-08.md](./pilot-reserved-items-english-08.md) | English / אנגלית 5 יח' (road 08) | 3 before/after (main idea of a two-sided change, supported inference vs overreach, where accuracy counts and length vs range) + 6 spaced-warmup items; completes the 01 to 08 pools; planning only, no path JSON | planning |
 | Summary of reserved self-assessment pools, English roads 01 to 08 | [pilot-reserved-items-english-summary.md](./pilot-reserved-items-english-summary.md) | English / אנגלית 5 יח' (roads 01-08) | Item ids, can_do, gap, intervals, isomorphic map, fields for later platform use; planning only | planning |
+| Reserved self-assessment items for History | [pilot-reserved-items-history.md](./pilot-reserved-items-history.md) | History / היסטוריה | 3 before/after (chronology, cause in interwar Europe, short original source) + 6 spaced-warmup items, all in Hebrew; planning only, no path JSON | planning |
 
 
 ### 2026-11-11 batch (overnight)
@@ -110,3 +111,8 @@ Added a summary of all reserved English pools 01 to 08 (72 items: ids, can_do, g
 Added a reserved before/after and spaced-warmup item pool for the Hebrew lashon road (planning/pilot-reserved-items-hebrew-lashon.md): 9 items, 3 before/after and 6 isomorphic warmups (2 each at 1/3/7 days) on connectors in reading, number gender agreement and register. Drafted by SuperGrok, reviewed and fixed by hand: two register items that changed meaning were replaced. Markdown only; no path JSON (the lashon road is still a planning outline).
 
 Also added, after review, reserved pools for civics and psychometric quantitative, plus a reviewer checklist (commit 98957a2). Then added locally fixed reserved pools for English 3-4 units, psychometric verbal, and literature. Planning Markdown only. No path JSON. No merge.
+
+
+### 2026-12-10
+
+Added a reserved before/after and spaced-warmup item pool for history (planning/pilot-reserved-items-history.md): 9 items in Hebrew, 3 before/after and 6 isomorphic warmups (2 each at 1/3/7 days) on chronology, causes in interwar Europe and short original sources. Rebuilt from the 2026-12-09 SuperGrok draft, which failed review (English text, order bodies equal to the answer, fake source attributions, weak isomorphism). Markdown only; no path JSON.
