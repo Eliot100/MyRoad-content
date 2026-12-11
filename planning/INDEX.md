@@ -34,6 +34,7 @@
 | Reserved self-assessment items for English road 08 | [pilot-reserved-items-english-08.md](./pilot-reserved-items-english-08.md) | English / אנגלית 5 יח' (road 08) | 3 before/after (main idea of a two-sided change, supported inference vs overreach, where accuracy counts and length vs range) + 6 spaced-warmup items; completes the 01 to 08 pools; planning only, no path JSON | planning |
 | Summary of reserved self-assessment pools, English roads 01 to 08 | [pilot-reserved-items-english-summary.md](./pilot-reserved-items-english-summary.md) | English / אנגלית 5 יח' (roads 01-08) | Item ids, can_do, gap, intervals, isomorphic map, fields for later platform use; planning only | planning |
 | Reserved self-assessment items for History | [pilot-reserved-items-history.md](./pilot-reserved-items-history.md) | History / היסטוריה | 3 before/after (chronology, cause in interwar Europe, short original source) + 6 spaced-warmup items, all in Hebrew; planning only, no path JSON | planning |
+| Reserved self-assessment items for Geography | [pilot-reserved-items-geography.md](./pilot-reserved-items-geography.md) | Geography / גאוגרפיה | 3 before/after (map direction, human-environment link, comparing water solutions) + 6 spaced-warmup items, all in Hebrew; planning only, no path JSON | planning |
 
 
 ### 2026-11-11 batch (overnight)
@@ -116,3 +117,8 @@ Also added, after review, reserved pools for civics and psychometric quantitativ
 ### 2026-12-10
 
 Added a reserved before/after and spaced-warmup item pool for history (planning/pilot-reserved-items-history.md): 9 items in Hebrew, 3 before/after and 6 isomorphic warmups (2 each at 1/3/7 days) on chronology, causes in interwar Europe and short original sources. Rebuilt from the 2026-12-09 SuperGrok draft, which failed review (English text, order bodies equal to the answer, fake source attributions, weak isomorphism). Markdown only; no path JSON.
+
+
+### 2026-12-11
+
+Added a reserved before/after and spaced-warmup item pool for geography (planning/pilot-reserved-items-geography.md): 9 items in Hebrew, 3 before/after and 6 isomorphic warmups (2 each at 1/3/7 days) on map direction, human-environment links and comparing ways to get water. Rebuilt from the 2026-12-09 SuperGrok draft, which failed review (English text, bodies that repeated the answer, an inverted twin, letter imbalance 3/5/1, thin feedback). Markdown only; no path JSON.
