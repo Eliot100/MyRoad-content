@@ -35,6 +35,7 @@
 | Summary of reserved self-assessment pools, English roads 01 to 08 | [pilot-reserved-items-english-summary.md](./pilot-reserved-items-english-summary.md) | English / אנגלית 5 יח' (roads 01-08) | Item ids, can_do, gap, intervals, isomorphic map, fields for later platform use; planning only | planning |
 | Reserved self-assessment items for History | [pilot-reserved-items-history.md](./pilot-reserved-items-history.md) | History / היסטוריה | 3 before/after (chronology, cause in interwar Europe, short original source) + 6 spaced-warmup items, all in Hebrew; planning only, no path JSON | planning |
 | Reserved self-assessment items for Geography | [pilot-reserved-items-geography.md](./pilot-reserved-items-geography.md) | Geography / גאוגרפיה | 3 before/after (map direction, human-environment link, comparing water solutions) + 6 spaced-warmup items, all in Hebrew; planning only, no path JSON | planning |
+| Reserved self-assessment items for Tanakh | [pilot-reserved-items-tanakh.md](./pilot-reserved-items-tanakh.md) | Tanakh / תנ"ך | 3 before/after (central idea in early Genesis, two clashing values in patriarch stories, comparing two characters' responses) + 6 spaced-warmup items, all in Hebrew; planning only, no path JSON | planning |
 
 
 ### 2026-11-11 batch (overnight)
@@ -122,3 +123,4 @@ Added a reserved before/after and spaced-warmup item pool for history (planning/
 ### 2026-12-11
 
 Added a reserved before/after and spaced-warmup item pool for geography (planning/pilot-reserved-items-geography.md): 9 items in Hebrew, 3 before/after and 6 isomorphic warmups (2 each at 1/3/7 days) on map direction, human-environment links and comparing ways to get water. Rebuilt from the 2026-12-09 SuperGrok draft, which failed review (English text, bodies that repeated the answer, an inverted twin, letter imbalance 3/5/1, thin feedback). Markdown only; no path JSON.
+Added a reserved before/after and spaced-warmup item pool for Tanakh (planning/pilot-reserved-items-tanakh.md): 9 items in Hebrew, 3 before/after and 6 isomorphic warmups (2 each at 1/3/7 days) on the central idea of early Genesis stories, two clashing values in patriarch stories and comparing two characters' responses. Stories are retold in original wording, no verse quotes, all chapters from the outline lists. Rebuilt from the 2026-12-09 SuperGrok draft, which failed review (English text, bodies that repeated the answer, non-biblical and out-of-scope items, letter imbalance 3/4/2, thin feedback). Markdown only; no path JSON.
